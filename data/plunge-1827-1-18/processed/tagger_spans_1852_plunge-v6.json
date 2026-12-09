@@ -22,9 +22,9 @@
   {
    "row_id": "0101_R1",
    "hash": {
-    "baptism": "4ab85d31163b",
-    "parents": "678e69ab2308",
-    "godparents": "7214d6ad58aa"
+    "baptism": "fb52cdde33f6",
+    "parents": "91c265e635e5",
+    "godparents": "d8b3528da6bb"
    },
    "spans": [
     {
@@ -41,7 +41,7 @@
      "s": 124,
      "e": 146,
      "text": "людвикомъ Монът водомъ",
-     "conf": 0.9753
+     "conf": 0.9789
     },
     {
      "col": "baptism",
@@ -49,7 +49,7 @@
      "s": 175,
      "e": 184,
      "text": "Іо-поу оъ",
-     "conf": 0.8417
+     "conf": 0.9831
     },
     {
      "col": "parents",
@@ -57,7 +57,7 @@
      "s": 0,
      "e": 3,
      "text": "янъ",
-     "conf": 0.9586
+     "conf": 0.9544
     },
     {
      "col": "parents",
@@ -65,7 +65,7 @@
      "s": 4,
      "e": 10,
      "text": "Шнащія",
-     "conf": 0.9954
+     "conf": 0.9955
     },
     {
      "col": "parents",
@@ -73,7 +73,7 @@
      "s": 16,
      "e": 24,
      "text": "Барбарвъ",
-     "conf": 0.9723
+     "conf": 0.9861
     },
     {
      "col": "parents",
@@ -81,31 +81,259 @@
      "s": 33,
      "e": 40,
      "text": "Китіавй",
-     "conf": 0.9427
+     "conf": 0.9931
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 41,
+     "e": 50,
+     "text": "Шлейніовъ",
+     "conf": 0.9485
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 59,
+     "e": 80,
+     "text": "1852 года Января Гдня",
+     "conf": 0.7803
     },
     {
      "col": "parents",
      "field": "VILLAGE",
-     "s": 432,
-     "e": 441,
-     "text": "Лукнянахъ",
-     "conf": 0.9758
+     "s": 96,
+     "e": 103,
+     "text": "Тлозахъ",
+     "conf": 0.9904
     },
     {
      "col": "godparents",
      "field": "GODFATHER",
-     "s": 19,
-     "e": 31,
+     "s": 20,
+     "e": 32,
      "text": "Каржъ Руннсъ",
-     "conf": 0.9739
+     "conf": 0.9932
     },
     {
      "col": "godparents",
      "field": "GODMOTHER",
-     "s": 177,
-     "e": 189,
-     "text": "Петреонемю П",
-     "conf": 0.617
+     "s": 33,
+     "e": 47,
+     "text": "Анною еронма Ш",
+     "conf": 0.6509
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 47,
+     "e": 60,
+     "text": "лейня суругою",
+     "conf": 0.854
+    }
+   ]
+  },
+  {
+   "row_id": "0101_R1b",
+   "hash": {
+    "baptism": "b859c7165c01",
+    "parents": "f7e5dbfd8e27",
+    "godparents": "7694299ad72a"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 61,
+     "text": "Ивъсяча восемсотъ пятьдесятъ вто аго года Января у нораго дня",
+     "conf": 0.9997
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 126,
+     "e": 147,
+     "text": "Людвикомъ  Монтвигомъ",
+     "conf": 0.9908
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 173,
+     "e": 193,
+     "text": "Ви обрядами таинства",
+     "conf": 0.8132
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 2,
+     "e": 12,
+     "text": "Марціянныъ",
+     "conf": 0.9841
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 23,
+     "e": 34,
+     "text": "Шалту овной",
+     "conf": 0.995
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 35,
+     "e": 42,
+     "text": "Дутіовъ",
+     "conf": 0.977
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 76,
+     "e": 100,
+     "text": "1852. года Ян варя 2 дня",
+     "conf": 0.9989
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 121,
+     "e": 139,
+     "text": "Винъ -ни Мардосахъ",
+     "conf": 0.7399
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 29,
+     "e": 38,
+     "text": "мржъ мисъ",
+     "conf": 0.9533
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 42,
+     "e": 52,
+     "text": "нихою ента",
+     "conf": 0.6088
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 53,
+     "e": 68,
+     "text": "скаго супругоко",
+     "conf": 0.903
+    }
+   ]
+  },
+  {
+   "row_id": "0101_R1c",
+   "hash": {
+    "baptism": "df464339eb3f",
+    "parents": "6d3d866dc26f",
+    "godparents": "c2dfbf158646"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 65,
+     "text": "Тыаяча восміотъ пятьдесять втоц наго года Января ныъ трстьяго дня",
+     "conf": 1.0
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 128,
+     "e": 151,
+     "text": "Людви комъ Монтеви домъ",
+     "conf": 0.989
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 175,
+     "e": 179,
+     "text": "Анна",
+     "conf": 0.9964
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Крестьянъ",
+     "conf": 1.0
+    },
+    {
+     "col": "parents",
+     "field": "FATHER",
+     "s": 10,
+     "e": 20,
+     "text": "Фран миска",
+     "conf": 0.9947
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 23,
+     "e": 29,
+     "text": "Маріян",
+     "conf": 0.9981
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 40,
+     "e": 45,
+     "text": "Сымай",
+     "conf": 0.9541
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 46,
+     "e": 51,
+     "text": "ніовъ",
+     "conf": 0.5407
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 89,
+     "e": 123,
+     "text": "1852 гоЯнваря тре- Трово тьяго дня",
+     "conf": 0.9878
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 149,
+     "e": 158,
+     "text": "Лукнянахъ",
+     "conf": 0.9876
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 28,
+     "e": 41,
+     "text": "Шгнацій Поцсъ",
+     "conf": 0.996
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 46,
+     "e": 61,
+     "text": "Петреонемю Педг",
+     "conf": 0.9532
     }
    ]
   },
@@ -682,9 +910,9 @@
   {
    "row_id": "0102_R1",
    "hash": {
-    "baptism": "ea9e1c03af0b",
-    "parents": "3b2ccc66e60b",
-    "godparents": "6c90e3e13b46"
+    "baptism": "684a2026961c",
+    "parents": "1795d6fe55f9",
+    "godparents": "59b796421fe3"
    },
    "spans": [
     {
@@ -698,10 +926,10 @@
     {
      "col": "baptism",
      "field": "PRIEST",
-     "s": 117,
+     "s": 107,
      "e": 140,
-     "text": "Лювикомъ Монтви черо мъ",
-     "conf": 0.981
+     "text": "окаго Кс. Лювикомъ Монтви черо мъ",
+     "conf": 0.8412
     },
     {
      "col": "baptism",
@@ -709,71 +937,373 @@
      "s": 163,
      "e": 172,
      "text": "Петронеля",
-     "conf": 0.9644
+     "conf": 0.9981
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 0,
+     "e": 19,
+     "text": "янки АнВойцѣховской",
+     "conf": 0.6492
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 50,
+     "e": 75,
+     "text": "1852 года двѣнадамаго дня",
+     "conf": 0.9947
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 91,
+     "e": 101,
+     "text": "Ретовпреих",
+     "conf": 0.8455
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 15,
+     "e": 37,
+     "text": "яню: мержнъ Пальшемитъ",
+     "conf": 0.8236
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 38,
+     "e": 46,
+     "text": "Бардарог",
+     "conf": 0.7158
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 58,
+     "e": 71,
+     "text": "вскаго пругою",
+     "conf": 0.8995
+    }
+   ]
+  },
+  {
+   "row_id": "0102_R1b",
+   "hash": {
+    "baptism": "d2b2f2cf2354",
+    "parents": "23238fc7bf37",
+    "godparents": "c57f9cb52f41"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 54,
+     "text": "восемсотъ нятъ дѣеять вто раго года Янватятьнодкато ня",
+     "conf": 0.9999
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 121,
+     "e": 142,
+     "text": "Викентіемъ Шуревичемъ",
+     "conf": 0.9898
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 165,
+     "e": 171,
+     "text": "и янна",
+     "conf": 0.8231
     },
     {
      "col": "parents",
      "field": "ESTATE",
      "s": 0,
-     "e": 4,
-     "text": "янки",
-     "conf": 0.9639
+     "e": 9,
+     "text": "Крсстьянъ",
+     "conf": 1.0
     },
     {
      "col": "parents",
      "field": "FATHER",
-     "s": 5,
-     "e": 18,
-     "text": "АнВойцѣховско",
-     "conf": 0.701
-    },
-    {
-     "col": "parents",
-     "field": "BIRTH_DATE",
-     "s": 189,
-     "e": 224,
-     "text": "1852. годаЯнваря тятьнад катаго дня",
-     "conf": 0.9296
+     "s": 10,
+     "e": 20,
+     "text": "Казимержка",
+     "conf": 0.9971
     },
     {
      "col": "parents",
      "field": "MOTHER",
-     "s": 128,
-     "e": 135,
+     "s": 23,
+     "e": 30,
      "text": "Розаміе",
-     "conf": 0.9218
+     "conf": 0.9978
     },
     {
      "col": "parents",
      "field": "MAIDEN",
-     "s": 147,
-     "e": 158,
+     "s": 42,
+     "e": 53,
      "text": "Рием ковной",
-     "conf": 0.6403
+     "conf": 0.989
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 54,
+     "e": 61,
+     "text": "Балѣсіо",
+     "conf": 0.8127
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 84,
+     "e": 119,
+     "text": "1852. годаЯнваря тятьнад катаго дня",
+     "conf": 0.9987
     },
     {
      "col": "parents",
      "field": "VILLAGE",
-     "s": 563,
-     "e": 575,
-     "text": "Рорвшитагомъ",
-     "conf": 0.9864
+     "s": 139,
+     "e": 150,
+     "text": "Нарвойнсяхъ",
+     "conf": 0.9761
     },
     {
      "col": "godparents",
      "field": "GODFATHER",
-     "s": 27,
-     "e": 37,
-     "text": "Пальшемитъ",
-     "conf": 0.9892
+     "s": 30,
+     "e": 49,
+     "text": "Фронцишскъ Баоьшисъ",
+     "conf": 0.998
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 53,
+     "e": 61,
+     "text": "Елонорою",
+     "conf": 0.9963
     },
     {
      "col": "godparents",
      "field": "GM_STATUS",
-     "s": 135,
+     "s": 62,
+     "e": 85,
+     "text": "Доминика имка супругоюо",
+     "conf": 0.9828
+    }
+   ]
+  },
+  {
+   "row_id": "0102_R1c",
+   "hash": {
+    "baptism": "23d02a248f14",
+    "parents": "5c9ff7be3ea5",
+    "godparents": "add19a74daf8"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 51,
+     "text": "касяча восемсотъ пятодесятъ вто шестьна дцатаго дня",
+     "conf": 0.9999
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 120,
      "e": 143,
-     "text": "Доминика",
-     "conf": 0.5473
+     "text": "Винентіемъ Маркевиѣ елъ",
+     "conf": 0.9855
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 167,
+     "e": 179,
+     "text": "нахъ агнешка",
+     "conf": 0.9114
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Крестьянъ",
+     "conf": 1.0
+    },
+    {
+     "col": "parents",
+     "field": "FATHER",
+     "s": 10,
+     "e": 17,
+     "text": "Игнація",
+     "conf": 0.9965
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 21,
+     "e": 25,
+     "text": "Еввъ",
+     "conf": 0.9833
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 37,
+     "e": 46,
+     "text": "Законныхъ",
+     "conf": 0.8512
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 74,
+     "e": 110,
+     "text": "1852. года Января шестьнадцатаго дня",
+     "conf": 0.9986
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 130,
+     "e": 140,
+     "text": "Кумевскаго",
+     "conf": 0.8534
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 30,
+     "e": 44,
+     "text": "Інгефъ Поціосъ",
+     "conf": 0.9973
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 48,
+     "e": 58,
+     "text": "Катаржиною",
+     "conf": 0.9966
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 59,
+     "e": 78,
+     "text": "Анмона гом супругою",
+     "conf": 0.938
+    }
+   ]
+  },
+  {
+   "row_id": "0102_R1d",
+   "hash": {
+    "baptism": "e9b257c62255",
+    "parents": "a59c345f6f24",
+    "godparents": "26fdcdee9d98"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 67,
+     "text": "Тыаячо восемсотъ тять десятъ вто раго года Янва ря Семнадцата годня",
+     "conf": 1.0
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 133,
+     "e": 158,
+     "text": "Виненъ тіемъ Марчеви чемъ",
+     "conf": 0.9854
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Крестьянъ",
+     "conf": 1.0
+    },
+    {
+     "col": "parents",
+     "field": "FATHER",
+     "s": 10,
+     "e": 18,
+     "text": "Анто -на",
+     "conf": 0.9802
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 21,
+     "e": 25,
+     "text": "Евыъ",
+     "conf": 0.9922
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 38,
+     "e": 47,
+     "text": "Руніовной",
+     "conf": 0.9945
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 48,
+     "e": 56,
+     "text": "Іониковъ",
+     "conf": 0.9917
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 97,
+     "e": 121,
+     "text": "1852 го да Январа 17 дня",
+     "conf": 0.9987
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 144,
+     "e": 156,
+     "text": "Рорвшитагомъ",
+     "conf": 0.9876
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 34,
+     "e": 52,
+     "text": "ами ніхъ Ваинорюсъ",
+     "conf": 0.9597
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 57,
+     "e": 79,
+     "text": "Верониконо Іоефа Санок",
+     "conf": 0.8335
     }
    ]
   },
@@ -1440,9 +1970,9 @@
   {
    "row_id": "0103_R4",
    "hash": {
-    "baptism": "607524bbba60",
+    "baptism": "10418f94723f",
     "parents": "38c3bd8b73b9",
-    "godparents": "7340a2710c6c"
+    "godparents": "b55a1228595e"
    },
    "spans": [
     {
@@ -1459,15 +1989,15 @@
      "s": 142,
      "e": 164,
      "text": "Виненніемъ Шуревиче мъ",
-     "conf": 0.9884
+     "conf": 0.988
     },
     {
      "col": "baptism",
      "field": "CHILD",
-     "s": 175,
-     "e": 183,
-     "text": "Младенец",
-     "conf": 0.6685
+     "s": 195,
+     "e": 200,
+     "text": "иотръ",
+     "conf": 0.9919
     },
     {
      "col": "parents",
@@ -1531,7 +2061,7 @@
      "s": 31,
      "e": 46,
      "text": "Іозефъ Туховски",
-     "conf": 0.998
+     "conf": 0.9979
     },
     {
      "col": "godparents",
@@ -1539,7 +2069,7 @@
      "s": 50,
      "e": 59,
      "text": "Маріянною",
-     "conf": 0.9954
+     "conf": 0.995
     },
     {
      "col": "godparents",
@@ -1547,33 +2077,33 @@
      "s": 60,
      "e": 88,
      "text": "Игнація Бержанскаго Супругою",
-     "conf": 0.9788
+     "conf": 0.9701
     }
    ]
   },
   {
    "row_id": "0103_R5",
    "hash": {
-    "baptism": "8a008b6e09cb",
+    "baptism": "dd793e41200c",
     "parents": "3d6858df55dd",
-    "godparents": "cf6ae950aa39"
+    "godparents": "4049057d62cb"
    },
    "spans": [
     {
      "col": "baptism",
      "field": "BAPT_DATE",
-     "s": 60,
-     "e": 71,
-     "text": "раго года Я",
-     "conf": 0.5573
+     "s": 0,
+     "e": 55,
+     "text": "Тасяча восемсотъ раго года Янва ря тридцать перваго дня",
+     "conf": 0.9999
     },
     {
      "col": "baptism",
      "field": "PRIEST",
-     "s": 166,
-     "e": 188,
-     "text": "Виненіемъ Млъ хевисемъ",
-     "conf": 0.9048
+     "s": 120,
+     "e": 145,
+     "text": "Ко Виненіемъ Млъ хевисемъ",
+     "conf": 0.9493
     },
     {
      "col": "parents",
@@ -1626,26 +2156,26 @@
     {
      "col": "godparents",
      "field": "GODFATHER",
-     "s": 35,
-     "e": 51,
+     "s": 23,
+     "e": 39,
      "text": "ІоЗефъ Суебалисъ",
-     "conf": 0.9961
+     "conf": 0.9955
     },
     {
      "col": "godparents",
      "field": "GODMOTHER",
-     "s": 56,
-     "e": 70,
+     "s": 44,
+     "e": 58,
      "text": "АнТирконтовною",
-     "conf": 0.9917
+     "conf": 0.9912
     },
     {
      "col": "godparents",
      "field": "GM_STATUS",
-     "s": 71,
-     "e": 79,
+     "s": 59,
+     "e": 67,
      "text": "Дѣ вицею",
-     "conf": 0.9969
+     "conf": 0.997
     }
    ]
   },
@@ -5020,9 +5550,9 @@
   {
    "row_id": "0107_R3",
    "hash": {
-    "baptism": "e8504f30fcf2",
-    "parents": "aca71ccba638",
-    "godparents": "c5c15696a7fe"
+    "baptism": "c127b066b14d",
+    "parents": "29ee2f7b6d47",
+    "godparents": "b60f92273410"
    },
    "spans": [
     {
@@ -5039,7 +5569,7 @@
      "s": 127,
      "e": 149,
      "text": "Людви колоъ Монтвидомъ",
-     "conf": 0.9839
+     "conf": 0.988
     },
     {
      "col": "baptism",
@@ -5047,7 +5577,7 @@
      "s": 173,
      "e": 177,
      "text": "Анна",
-     "conf": 0.9246
+     "conf": 0.9965
     },
     {
      "col": "parents",
@@ -5071,7 +5601,7 @@
      "s": 19,
      "e": 26,
      "text": "Бенигны",
-     "conf": 0.9976
+     "conf": 0.9977
     },
     {
      "col": "parents",
@@ -5079,15 +5609,15 @@
      "s": 38,
      "e": 49,
      "text": "Дитутовичей",
-     "conf": 0.9934
+     "conf": 0.9948
     },
     {
      "col": "parents",
      "field": "SURNAME",
      "s": 50,
-     "e": 56,
-     "text": "Гассов",
-     "conf": 0.4908
+     "e": 62,
+     "text": "Гассовичо въ",
+     "conf": 0.7924
     },
     {
      "col": "parents",
@@ -5095,7 +5625,15 @@
      "s": 99,
      "e": 121,
      "text": "1852. года Марта 8 дня",
-     "conf": 0.9515
+     "conf": 0.999
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 140,
+     "e": 148,
+     "text": "Шар кяхъ",
+     "conf": 0.9926
     },
     {
      "col": "godparents",
@@ -5103,7 +5641,7 @@
      "s": 31,
      "e": 52,
      "text": "Фелиціянъ КоЗло вскіи",
-     "conf": 0.9955
+     "conf": 0.9964
     },
     {
      "col": "godparents",
@@ -5111,7 +5649,7 @@
      "s": 56,
      "e": 75,
      "text": "Монихою Піотровскою",
-     "conf": 0.952
+     "conf": 0.99
     },
     {
      "col": "godparents",
@@ -5119,7 +5657,121 @@
      "s": 76,
      "e": 83,
      "text": "дѣвицею",
-     "conf": 0.7789
+     "conf": 0.9994
+    }
+   ]
+  },
+  {
+   "row_id": "0107_R3b",
+   "hash": {
+    "baptism": "ec9204c6efe3",
+    "parents": "89884ef94b26",
+    "godparents": "d759e6e24a6c"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 59,
+     "text": "сяча восемсотъ пЯтьдеѣсятв вто раго года Марта девятаго дня",
+     "conf": 1.0
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 121,
+     "e": 140,
+     "text": "Людвикомъ Монтвидом",
+     "conf": 0.9005
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 153,
+     "e": 162,
+     "text": "Питронеля",
+     "conf": 0.9951
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Крсстьянъ",
+     "conf": 1.0
+    },
+    {
+     "col": "parents",
+     "field": "FATHER",
+     "s": 10,
+     "e": 16,
+     "text": "Іозеда",
+     "conf": 0.997
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 19,
+     "e": 25,
+     "text": "Емимій",
+     "conf": 0.9982
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 38,
+     "e": 50,
+     "text": "Гедгоядовнай",
+     "conf": 0.9914
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 51,
+     "e": 60,
+     "text": "Будовховъ",
+     "conf": 0.9873
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 98,
+     "e": 120,
+     "text": "1852. года Мар та ддня",
+     "conf": 0.999
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 134,
+     "e": 151,
+     "text": "Дерв Плуннянскаго",
+     "conf": 0.5901
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 31,
+     "e": 52,
+     "text": "Дама-стро зы Амксндра",
+     "conf": 0.987
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 57,
+     "e": 77,
+     "text": "Петронемно Пбонавною",
+     "conf": 0.9936
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 78,
+     "e": 84,
+     "text": "ДДг вю",
+     "conf": 0.9333
     }
    ]
   },
@@ -5688,9 +6340,9 @@
   {
    "row_id": "0108_R2",
    "hash": {
-    "baptism": "35c23a6806da",
-    "parents": "f315edd05f42",
-    "godparents": "9773b3705c79"
+    "baptism": "90d301ae31cd",
+    "parents": "563da3837b10",
+    "godparents": "e0519f6e19b1"
    },
    "spans": [
     {
@@ -5707,7 +6359,7 @@
      "s": 127,
      "e": 150,
      "text": "Яюдвикомъ МониѣвиМа змъ",
-     "conf": 0.9833
+     "conf": 0.9856
     },
     {
      "col": "baptism",
@@ -5715,7 +6367,7 @@
      "s": 178,
      "e": 182,
      "text": "Лонъ",
-     "conf": 0.8991
+     "conf": 0.9927
     },
     {
      "col": "parents",
@@ -5747,7 +6399,7 @@
      "s": 41,
      "e": 54,
      "text": "Сресбалю вной",
-     "conf": 0.9839
+     "conf": 0.9847
     },
     {
      "col": "parents",
@@ -5755,7 +6407,7 @@
      "s": 55,
      "e": 64,
      "text": "Ясинскихъ",
-     "conf": 0.9687
+     "conf": 0.9894
     },
     {
      "col": "parents",
@@ -5763,15 +6415,15 @@
      "s": 101,
      "e": 121,
      "text": "1852 года рта 15 дня",
-     "conf": 0.9572
+     "conf": 0.9987
     },
     {
      "col": "parents",
      "field": "VILLAGE",
-     "s": 499,
-     "e": 507,
-     "text": "Капсу-Съ",
-     "conf": 0.9686
+     "s": 143,
+     "e": 153,
+     "text": "Шиласодахъ",
+     "conf": 0.9926
     },
     {
      "col": "godparents",
@@ -5779,7 +6431,7 @@
      "s": 31,
      "e": 48,
      "text": "вонъ Путраментасъ",
-     "conf": 0.9291
+     "conf": 0.9473
     },
     {
      "col": "godparents",
@@ -5787,7 +6439,7 @@
      "s": 52,
      "e": 71,
      "text": "Теодорою Алимовного",
-     "conf": 0.9313
+     "conf": 0.9889
     },
     {
      "col": "godparents",
@@ -5795,7 +6447,235 @@
      "s": 72,
      "e": 79,
      "text": "девицею",
-     "conf": 0.7469
+     "conf": 0.9994
+    }
+   ]
+  },
+  {
+   "row_id": "0108_R2b",
+   "hash": {
+    "baptism": "e91a026ddc75",
+    "parents": "fe3a8ca2680a",
+    "godparents": "3cb6a998b9f0"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 66,
+     "text": "Твсяча восемсотъ пятьдесятъ вто раго года Марта шестьнадцатаго дня",
+     "conf": 1.0
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 132,
+     "e": 145,
+     "text": "Виненніемъ Шу",
+     "conf": 0.8802
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 169,
+     "e": 177,
+     "text": "Маріянна",
+     "conf": 0.9986
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Кристьянъ",
+     "conf": 0.9999
+    },
+    {
+     "col": "parents",
+     "field": "FATHER",
+     "s": 10,
+     "e": 17,
+     "text": "Іозедса",
+     "conf": 0.9959
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 21,
+     "e": 28,
+     "text": "Гамлоды",
+     "conf": 0.9982
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 42,
+     "e": 53,
+     "text": "Венцковномъ",
+     "conf": 0.9929
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 54,
+     "e": 62,
+     "text": "Мончговъ",
+     "conf": 0.9917
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 99,
+     "e": 123,
+     "text": "1852. года Марта 16. дня",
+     "conf": 0.9989
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 141,
+     "e": 155,
+     "text": "Теешрблаи цяхъ",
+     "conf": 0.994
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 31,
+     "e": 48,
+     "text": "Казимермъ Мончисъ",
+     "conf": 0.9979
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 52,
+     "e": 61,
+     "text": "Маріянною",
+     "conf": 0.9972
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 63,
+     "e": 83,
+     "text": "Белявскаго Супругоко",
+     "conf": 0.9737
+    }
+   ]
+  },
+  {
+   "row_id": "0108_R2c",
+   "hash": {
+    "baptism": "7695454b3440",
+    "parents": "b717c48fe088",
+    "godparents": "c17bbe771573"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 60,
+     "text": "сяча восемотъ тятьдесять вшораго года Марта Семнадцатаго дня",
+     "conf": 0.9999
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 124,
+     "e": 148,
+     "text": "Лдви-род комъ Монтвидоми",
+     "conf": 0.8806
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 159,
+     "e": 167,
+     "text": "Маріянна",
+     "conf": 0.9965
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Крестьянъ",
+     "conf": 1.0
+    },
+    {
+     "col": "parents",
+     "field": "FATHER",
+     "s": 10,
+     "e": 20,
+     "text": "Авгутѣиина",
+     "conf": 0.9979
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 23,
+     "e": 29,
+     "text": "Іашуми",
+     "conf": 0.9972
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 41,
+     "e": 52,
+     "text": "Свруто вной",
+     "conf": 0.99
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 53,
+     "e": 63,
+     "text": "Платакіовъ",
+     "conf": 0.984
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 98,
+     "e": 124,
+     "text": "1852. года Карта 17 съ дня",
+     "conf": 0.9983
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 144,
+     "e": 152,
+     "text": "Капсу-Съ",
+     "conf": 0.9875
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 34,
+     "e": 51,
+     "text": "Ввпріянъ Крникисъ",
+     "conf": 0.9758
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 52,
+     "e": 60,
+     "text": "Моріянтя",
+     "conf": 0.8118
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 61,
+     "e": 70,
+     "text": "Супреусаю",
+     "conf": 0.8426
     }
    ]
   },
@@ -5998,8 +6878,8 @@
   {
    "row_id": "0109_L4",
    "hash": {
-    "baptism": "466262dd4e4a",
-    "parents": "b003618c0ec6",
+    "baptism": "ee84c3588d70",
+    "parents": "b169ac9bb961",
     "godparents": "7a023f079e36"
    },
    "spans": [
@@ -6017,7 +6897,15 @@
      "s": 130,
      "e": 152,
      "text": "Винцентіемъ Шу ревшемъ",
-     "conf": 0.9857
+     "conf": 0.9885
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 179,
+     "e": 183,
+     "text": "Анна",
+     "conf": 0.9967
     },
     {
      "col": "parents",
@@ -6033,7 +6921,7 @@
      "s": 12,
      "e": 22,
      "text": "Феранцшики",
-     "conf": 0.9882
+     "conf": 0.9881
     },
     {
      "col": "parents",
@@ -6041,7 +6929,7 @@
      "s": 23,
      "e": 33,
      "text": "Вайтковныъ",
-     "conf": 0.6935
+     "conf": 0.6917
     },
     {
      "col": "parents",
@@ -6049,7 +6937,15 @@
      "s": 60,
      "e": 84,
      "text": "1852. года Марта -20 дня",
-     "conf": 0.9599
+     "conf": 0.98
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 99,
+     "e": 110,
+     "text": "Плун гянахъ",
+     "conf": 0.8965
     },
     {
      "col": "godparents",
@@ -6065,7 +6961,7 @@
      "s": 56,
      "e": 69,
      "text": "о Шелутовноно",
-     "conf": 0.9342
+     "conf": 0.9341
     },
     {
      "col": "godparents",
@@ -6080,96 +6976,88 @@
   {
    "row_id": "0109_L5",
    "hash": {
-    "baptism": "17bf806d939f",
-    "parents": "4874d9c78995",
-    "godparents": "7fceac05b1e4"
+    "baptism": "ee017ff8958b",
+    "parents": "8b9dc44001f6",
+    "godparents": "1dc04f92abf2"
    },
    "spans": [
     {
      "col": "baptism",
      "field": "BAPT_DATE",
      "s": 0,
-     "e": 11,
-     "text": "на девица и",
-     "conf": 0.7222
-    },
-    {
-     "col": "baptism",
-     "field": "CHILD",
-     "s": 240,
-     "e": 246,
-     "text": "Іозедъ",
-     "conf": 0.9776
+     "e": 71,
+     "text": "Твсяча восемсотъ нятьдѣсятъ вшо раго года Марта даадцамъ Чтвуе таго дня",
+     "conf": 1.0
     },
     {
      "col": "baptism",
      "field": "PRIEST",
-     "s": 190,
-     "e": 198,
-     "text": "двиссомъ",
-     "conf": 0.5697
+     "s": 132,
+     "e": 156,
+     "text": "Кслюдвиссомъ Монъ видомъ",
+     "conf": 0.9693
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 186,
+     "e": 192,
+     "text": "Іозедъ",
+     "conf": 0.9956
     },
     {
      "col": "parents",
      "field": "ESTATE",
      "s": 0,
-     "e": 2,
-     "text": "дѣ",
-     "conf": 0.9011
-    },
-    {
-     "col": "parents",
-     "field": "TOWNSHIP",
-     "s": 3,
-     "e": 47,
-     "text": "стечкн Плун гянахъ тогожъ -Прмхода Крестьяен",
-     "conf": 0.7958
+     "e": 10,
+     "text": "Крестьяенъ",
+     "conf": 1.0
     },
     {
      "col": "parents",
      "field": "FATHER",
-     "s": 47,
-     "e": 56,
-     "text": "ъ Іозедса",
-     "conf": 0.8441
+     "s": 11,
+     "e": 18,
+     "text": "Іозедса",
+     "conf": 0.9971
     },
     {
      "col": "parents",
      "field": "MOTHER",
-     "s": 59,
-     "e": 67,
+     "s": 21,
+     "e": 29,
      "text": "маріянны",
-     "conf": 0.9972
+     "conf": 0.9979
     },
     {
      "col": "parents",
      "field": "MAIDEN",
-     "s": 78,
-     "e": 88,
+     "s": 40,
+     "e": 50,
      "text": "Іониховной",
-     "conf": 0.9966
+     "conf": 0.9962
     },
     {
      "col": "parents",
      "field": "SURNAME",
-     "s": 89,
-     "e": 99,
+     "s": 51,
+     "e": 61,
      "text": "Лявбартовъ",
      "conf": 0.9896
     },
     {
      "col": "parents",
      "field": "BIRTH_DATE",
-     "s": 137,
-     "e": 160,
+     "s": 99,
+     "e": 122,
      "text": "1852. года Марта24. дня",
      "conf": 0.9989
     },
     {
      "col": "parents",
      "field": "VILLAGE",
-     "s": 180,
-     "e": 189,
+     "s": 142,
+     "e": 151,
      "text": "Яздаимгяъ",
      "conf": 0.9924
     },
@@ -6179,23 +7067,23 @@
      "s": 20,
      "e": 34,
      "text": "Іочедъ Іоникаъ",
-     "conf": 0.9974
+     "conf": 0.9975
     },
     {
      "col": "godparents",
      "field": "GODMOTHER",
      "s": 38,
-     "e": 57,
-     "text": "Евого Антона Іоника",
-     "conf": 0.8635
+     "e": 56,
+     "text": "Евого Антона Іоник",
+     "conf": 0.7353
     },
     {
      "col": "godparents",
      "field": "GM_STATUS",
-     "s": 58,
+     "s": 56,
      "e": 60,
-     "text": "су",
-     "conf": 0.856
+     "text": "а су",
+     "conf": 0.8429
     }
    ]
   },
@@ -6292,9 +7180,9 @@
   {
    "row_id": "0109_R2",
    "hash": {
-    "baptism": "e35131f3c1de",
-    "parents": "0bdf35b5ac53",
-    "godparents": "58f3b159e424"
+    "baptism": "44513caa8def",
+    "parents": "637fbc25638d",
+    "godparents": "48b74fc9be48"
    },
    "spans": [
     {
@@ -6311,7 +7199,7 @@
      "s": 131,
      "e": 151,
      "text": "Людвикомъ Контыидомъ",
-     "conf": 0.9805
+     "conf": 0.9839
     },
     {
      "col": "baptism",
@@ -6319,7 +7207,7 @@
      "s": 176,
      "e": 180,
      "text": "Анна",
-     "conf": 0.9337
+     "conf": 0.9969
     },
     {
      "col": "parents",
@@ -6331,43 +7219,35 @@
     },
     {
      "col": "parents",
-     "field": "FATHER",
+     "field": "MOTHER",
      "s": 11,
+     "e": 20,
+     "text": "Петронели",
+     "conf": 0.9877
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 21,
      "e": 32,
-     "text": "Петронели Басцьсіовны",
-     "conf": 0.5779
+     "text": "Басцьсіовны",
+     "conf": 0.767
     },
     {
      "col": "parents",
      "field": "BIRTH_DATE",
-     "s": 230,
-     "e": 253,
-     "text": "1852. года Марта 26. ня",
-     "conf": 0.9984
-    },
-    {
-     "col": "parents",
-     "field": "MOTHER",
-     "s": 164,
-     "e": 173,
-     "text": "Петронеми",
-     "conf": 0.9654
-    },
-    {
-     "col": "parents",
-     "field": "MAIDEN",
-     "s": 186,
-     "e": 198,
-     "text": "Друнгиловнои",
-     "conf": 0.9679
+     "s": 58,
+     "e": 77,
+     "text": "1852 года на 25 дня",
+     "conf": 0.9908
     },
     {
      "col": "parents",
      "field": "VILLAGE",
-     "s": 275,
-     "e": 286,
-     "text": "Плун тогомъ",
-     "conf": 0.9647
+     "s": 106,
+     "e": 122,
+     "text": "Ояксня-Евою нахъ",
+     "conf": 0.8513
     },
     {
      "col": "godparents",
@@ -6375,7 +7255,7 @@
      "s": 31,
      "e": 44,
      "text": "Геронимъ Лусъ",
-     "conf": 0.9813
+     "conf": 0.9775
     },
     {
      "col": "godparents",
@@ -6383,15 +7263,121 @@
      "s": 45,
      "e": 55,
      "text": "Боровскоюо",
-     "conf": 0.7318
+     "conf": 0.9284
     },
     {
      "col": "godparents",
      "field": "GM_STATUS",
-     "s": 131,
-     "e": 137,
+     "s": 56,
+     "e": 63,
+     "text": "девицею",
+     "conf": 0.9953
+    }
+   ]
+  },
+  {
+   "row_id": "0109_R2b",
+   "hash": {
+    "baptism": "009fa4fedeb3",
+    "parents": "3f8fcb096bc3",
+    "godparents": "2840829bb84f"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 66,
+     "text": "ляча восемсотъ тятьдесять втнораго года Марта двадцать шестаго дня",
+     "conf": 0.9999
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 128,
+     "e": 151,
+     "text": "Людвикомъ го Монтвидомъ",
+     "conf": 0.9899
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 179,
+     "e": 190,
+     "text": "Алсксандеръ",
+     "conf": 0.986
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Крестьянъ",
+     "conf": 1.0
+    },
+    {
+     "col": "parents",
+     "field": "FATHER",
+     "s": 10,
+     "e": 16,
+     "text": "Антона",
+     "conf": 0.9971
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 19,
+     "e": 28,
+     "text": "Петронеми",
+     "conf": 0.998
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 41,
+     "e": 53,
+     "text": "Друнгиловнои",
+     "conf": 0.9786
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 85,
+     "e": 108,
+     "text": "1852. года Марта 26. ня",
+     "conf": 0.9989
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 130,
+     "e": 141,
+     "text": "Плун тогомъ",
+     "conf": 0.9652
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 20,
+     "e": 38,
+     "text": "Марьіянъ Прикшнасъ",
+     "conf": 0.9968
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 42,
+     "e": 65,
+     "text": "Антониною Сымайшіовноюо",
+     "conf": 0.979
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 66,
+     "e": 72,
      "text": "дѣвиею",
-     "conf": 0.661
+     "conf": 0.9992
     }
    ]
   },
@@ -6512,9 +7498,9 @@
   {
    "row_id": "0110_L1",
    "hash": {
-    "baptism": "7f3d1a6c0b75",
+    "baptism": "c994d6bcde9a",
     "parents": "684059a4a922",
-    "godparents": "87e8f31bd1c9"
+    "godparents": "aea7fcf2e2e9"
    },
    "spans": [
     {
@@ -6531,7 +7517,7 @@
      "s": 128,
      "e": 149,
      "text": "Викентіемъ Шуревичемъ",
-     "conf": 0.9841
+     "conf": 0.985
     },
     {
      "col": "baptism",
@@ -6539,7 +7525,7 @@
      "s": 172,
      "e": 180,
      "text": "Маріянна",
-     "conf": 0.998
+     "conf": 0.9988
     },
     {
      "col": "parents",
@@ -6603,7 +7589,7 @@
      "s": 30,
      "e": 47,
      "text": "Николам вернотасъ",
-     "conf": 0.9954
+     "conf": 0.9953
     },
     {
      "col": "godparents",
@@ -6611,7 +7597,7 @@
      "s": 51,
      "e": 59,
      "text": "Р8гаміею",
-     "conf": 0.9973
+     "conf": 0.9972
     },
     {
      "col": "godparents",
@@ -6619,39 +7605,39 @@
      "s": 60,
      "e": 77,
      "text": "Яна Стоня Супругю",
-     "conf": 0.9568
+     "conf": 0.9422
     }
    ]
   },
   {
    "row_id": "0110_L2",
    "hash": {
-    "baptism": "ebdbd026eaea",
+    "baptism": "6340adde3a02",
     "parents": "8be657602c31",
-    "godparents": "4a51f74c63ba"
+    "godparents": "2354c56319f2"
    },
    "spans": [
     {
      "col": "baptism",
      "field": "BAPT_DATE",
      "s": 0,
-     "e": 79,
-     "text": "таинетва Апрѣль Твъсяча восемсотъ пятьдессятъ вто раго года Апрля третньяго дня",
+     "e": 63,
+     "text": "Твъсяча восемсотъ пятьдессятъ вто раго года Апрля третньяго дня",
      "conf": 0.9999
     },
     {
      "col": "baptism",
      "field": "PRIEST",
-     "s": 140,
-     "e": 166,
+     "s": 124,
+     "e": 150,
      "text": "Людви- род комъ Монтвидомъ",
      "conf": 0.9876
     },
     {
      "col": "baptism",
      "field": "CHILD",
-     "s": 194,
-     "e": 204,
+     "s": 178,
+     "e": 188,
      "text": "Францишекъ",
      "conf": 0.9976
     },
@@ -6693,7 +7679,7 @@
      "s": 52,
      "e": 62,
      "text": "Бамь сіовъ",
-     "conf": 0.7953
+     "conf": 0.7954
     },
     {
      "col": "parents",
@@ -6714,26 +7700,26 @@
     {
      "col": "godparents",
      "field": "GODFATHER",
-     "s": 29,
-     "e": 47,
+     "s": 22,
+     "e": 40,
      "text": "Снтони Бержсоненій",
-     "conf": 0.9973
+     "conf": 0.997
     },
     {
      "col": "godparents",
      "field": "GODMOTHER",
-     "s": 52,
-     "e": 68,
+     "s": 45,
+     "e": 61,
      "text": "Анною Якумѣ внон",
-     "conf": 0.9875
+     "conf": 0.9876
     },
     {
      "col": "godparents",
      "field": "GM_STATUS",
-     "s": 69,
-     "e": 74,
+     "s": 62,
+     "e": 67,
      "text": "вицею",
-     "conf": 0.9809
+     "conf": 0.9815
     }
    ]
   },
@@ -15096,9 +16082,9 @@
   {
    "row_id": "0122_R1",
    "hash": {
-    "baptism": "df4b8ce7ac36",
-    "parents": "76c91fd46088",
-    "godparents": "3b1907869821"
+    "baptism": "2c4ab6e84953",
+    "parents": "17cd26a8b40c",
+    "godparents": "02637506947e"
    },
    "spans": [
     {
@@ -15115,7 +16101,7 @@
      "s": 132,
      "e": 152,
      "text": "Виконтѣмъ Муревичемъ",
-     "conf": 0.9749
+     "conf": 0.9805
     },
     {
      "col": "baptism",
@@ -15123,7 +16109,7 @@
      "s": 178,
      "e": 191,
      "text": "анна марія на",
-     "conf": 0.8177
+     "conf": 0.9761
     },
     {
      "col": "parents",
@@ -15131,7 +16117,7 @@
      "s": 0,
      "e": 3,
      "text": "янъ",
-     "conf": 0.9857
+     "conf": 0.9858
     },
     {
      "col": "parents",
@@ -15139,7 +16125,7 @@
      "s": 4,
      "e": 14,
      "text": "Стапислава",
-     "conf": 0.9948
+     "conf": 0.9949
     },
     {
      "col": "parents",
@@ -15147,7 +16133,7 @@
      "s": 17,
      "e": 24,
      "text": "Барбары",
-     "conf": 0.9826
+     "conf": 0.9845
     },
     {
      "col": "parents",
@@ -15155,7 +16141,7 @@
      "s": 25,
      "e": 35,
      "text": "Ассовскимъ",
-     "conf": 0.9341
+     "conf": 0.9411
     },
     {
      "col": "parents",
@@ -15163,7 +16149,7 @@
      "s": 36,
      "e": 44,
      "text": "Лаивсовъ",
-     "conf": 0.7414
+     "conf": 0.9541
     },
     {
      "col": "parents",
@@ -15171,15 +16157,15 @@
      "s": 83,
      "e": 116,
      "text": "1852 года Іюмя двдцатъ семаго дна",
-     "conf": 0.8748
+     "conf": 0.9851
     },
     {
      "col": "parents",
      "field": "VILLAGE",
-     "s": 276,
-     "e": 286,
-     "text": "интовянахъ",
-     "conf": 0.9505
+     "s": 127,
+     "e": 136,
+     "text": "гимбуцянъ",
+     "conf": 0.9814
     },
     {
      "col": "godparents",
@@ -15187,7 +16173,7 @@
      "s": 30,
      "e": 43,
      "text": "Янъ Янковскій",
-     "conf": 0.9961
+     "conf": 0.9967
     },
     {
      "col": "godparents",
@@ -15195,15 +16181,129 @@
      "s": 47,
      "e": 56,
      "text": "Марняпочо",
-     "conf": 0.9451
+     "conf": 0.9871
     },
     {
      "col": "godparents",
      "field": "GM_STATUS",
      "s": 57,
-     "e": 83,
-     "text": "Антона Бѣлявскаво супругою",
-     "conf": 0.8998
+     "e": 84,
+     "text": "Антона Бѣлявскаво супругоюм",
+     "conf": 0.9871
+    }
+   ]
+  },
+  {
+   "row_id": "0122_R1b",
+   "hash": {
+    "baptism": "756868f1f546",
+    "parents": "809383758115",
+    "godparents": "b47141b8dd08"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 65,
+     "text": "Тыяча Восемъ сотъ Пятьдѣсятъ Втораго года вгля двадпатъ оемаго дн",
+     "conf": 0.9999
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 125,
+     "e": 143,
+     "text": "матеутомъ Шымикомъ",
+     "conf": 0.9862
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 171,
+     "e": 183,
+     "text": "Игацы савата",
+     "conf": 0.8155
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Крестьянъ",
+     "conf": 1.0
+    },
+    {
+     "col": "parents",
+     "field": "FATHER",
+     "s": 10,
+     "e": 18,
+     "text": "Игпащаго",
+     "conf": 0.991
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 21,
+     "e": 31,
+     "text": "франъцишки",
+     "conf": 0.98
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 32,
+     "e": 43,
+     "text": "Орло ве кой",
+     "conf": 0.8944
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 44,
+     "e": 52,
+     "text": "Якусмовъ",
+     "conf": 0.796
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 87,
+     "e": 110,
+     "text": "1852. года Іюма 28. дня",
+     "conf": 0.999
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 122,
+     "e": 132,
+     "text": "интовянахъ",
+     "conf": 0.9759
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 31,
+     "e": 49,
+     "text": "Викторъ Япумевичъъ",
+     "conf": 0.9961
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 53,
+     "e": 63,
+     "text": "Елионорого",
+     "conf": 0.9641
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 64,
+     "e": 101,
+     "text": "крестьямима францимка сложа супругого",
+     "conf": 0.9905
     }
    ]
   },
@@ -16912,9 +18012,9 @@
   {
    "row_id": "0125_R1",
    "hash": {
-    "baptism": "2f106e10c944",
-    "parents": "4325640f1d26",
-    "godparents": "b7212572b1d9"
+    "baptism": "96247c92426c",
+    "parents": "c82def7b84f1",
+    "godparents": "ba83af640449"
    },
    "spans": [
     {
@@ -16931,7 +18031,7 @@
      "s": 125,
      "e": 146,
      "text": "Викентіемъ Шуревичемъ",
-     "conf": 0.9843
+     "conf": 0.988
     },
     {
      "col": "baptism",
@@ -16939,7 +18039,7 @@
      "s": 172,
      "e": 191,
      "text": "Пгодовика Катаржина",
-     "conf": 0.8753
+     "conf": 0.9865
     },
     {
      "col": "parents",
@@ -16963,7 +18063,7 @@
      "s": 20,
      "e": 31,
      "text": "Ка парприны",
-     "conf": 0.951
+     "conf": 0.9559
     },
     {
      "col": "parents",
@@ -16971,15 +18071,15 @@
      "s": 43,
      "e": 55,
      "text": "Судовичевной",
-     "conf": 0.9893
+     "conf": 0.994
     },
     {
      "col": "parents",
      "field": "SURNAME",
-     "s": 68,
+     "s": 56,
      "e": 70,
-     "text": "въ",
-     "conf": 0.8993
+     "text": "Береспевичо въ",
+     "conf": 0.7495
     },
     {
      "col": "parents",
@@ -16987,15 +18087,15 @@
      "s": 107,
      "e": 131,
      "text": "1852 года явгуста 19 дня",
-     "conf": 0.9047
+     "conf": 0.9978
     },
     {
      "col": "parents",
      "field": "VILLAGE",
-     "s": 311,
-     "e": 319,
-     "text": "Прусламъ",
-     "conf": 0.983
+     "s": 150,
+     "e": 161,
+     "text": "миигоанцкхъ",
+     "conf": 0.9894
     },
     {
      "col": "godparents",
@@ -17003,7 +18103,7 @@
      "s": 31,
      "e": 44,
      "text": "Іозпръ Бутило",
-     "conf": 0.9975
+     "conf": 0.9982
     },
     {
      "col": "godparents",
@@ -17011,7 +18111,7 @@
      "s": 48,
      "e": 60,
      "text": "фракцин коіо",
-     "conf": 0.8908
+     "conf": 0.9713
     },
     {
      "col": "godparents",
@@ -17019,7 +18119,121 @@
      "s": 61,
      "e": 87,
      "text": "Іозефа Гуето вича супругоо",
-     "conf": 0.8039
+     "conf": 0.9843
+    }
+   ]
+  },
+  {
+   "row_id": "0125_R1b",
+   "hash": {
+    "baptism": "de574d84c149",
+    "parents": "8cea26dbd2b0",
+    "godparents": "3d732294fb44"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 72,
+     "text": "Тыаяча Восемсотъ. Пятъдесятъ Втари го года Авгема двадщатъ четвяртаго дн",
+     "conf": 0.9999
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 131,
+     "e": 148,
+     "text": "Матеднам Шымйкомъ",
+     "conf": 0.9859
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 174,
+     "e": 182,
+     "text": "Тео дора",
+     "conf": 0.995
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Крестьанъ",
+     "conf": 1.0
+    },
+    {
+     "col": "parents",
+     "field": "FATHER",
+     "s": 10,
+     "e": 15,
+     "text": "Адама",
+     "conf": 0.9969
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 19,
+     "e": 29,
+     "text": "Анаста зый",
+     "conf": 0.9574
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 42,
+     "e": 53,
+     "text": "Приммонтной",
+     "conf": 0.8871
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 54,
+     "e": 64,
+     "text": "Сталокковъ",
+     "conf": 0.9675
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 101,
+     "e": 108,
+     "text": "24. дня",
+     "conf": 0.9913
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 136,
+     "e": 144,
+     "text": "Прусламъ",
+     "conf": 0.9929
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 31,
+     "e": 45,
+     "text": "Іосефъ Грицісъ",
+     "conf": 0.998
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 49,
+     "e": 61,
+     "text": "КаТаржриноіо",
+     "conf": 0.9905
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 62,
+     "e": 91,
+     "text": "2о зефра Туковскаго су пруого",
+     "conf": 0.9781
     }
    ]
   },
@@ -17466,9 +18680,9 @@
   {
    "row_id": "0126_R1",
    "hash": {
-    "baptism": "13a590e7a2c6",
-    "parents": "3d1854138661",
-    "godparents": "413c5c03d2fe"
+    "baptism": "d843073f4432",
+    "parents": "82ddcb311eb3",
+    "godparents": "3ea3fb644934"
    },
    "spans": [
     {
@@ -17485,7 +18699,7 @@
      "s": 120,
      "e": 140,
      "text": "Викентіемъ Шуревичмъ",
-     "conf": 0.9878
+     "conf": 0.9898
     },
     {
      "col": "baptism",
@@ -17493,7 +18707,7 @@
      "s": 167,
      "e": 175,
      "text": "Лодовика",
-     "conf": 0.9693
+     "conf": 0.9986
     },
     {
      "col": "parents",
@@ -17525,7 +18739,7 @@
      "s": 43,
      "e": 52,
      "text": "Бутко ной",
-     "conf": 0.9894
+     "conf": 0.9896
     },
     {
      "col": "parents",
@@ -17533,7 +18747,7 @@
      "s": 53,
      "e": 63,
      "text": "Тыльвиковъ",
-     "conf": 0.9809
+     "conf": 0.9868
     },
     {
      "col": "parents",
@@ -17541,15 +18755,15 @@
      "s": 100,
      "e": 124,
      "text": "1852 года Снта бра 1. дн",
-     "conf": 0.9337
+     "conf": 0.9964
     },
     {
      "col": "parents",
      "field": "VILLAGE",
-     "s": 452,
-     "e": 463,
-     "text": "Тарвки няхъ",
-     "conf": 0.9885
+     "s": 144,
+     "e": 154,
+     "text": "Нарвойшахъ",
+     "conf": 0.9879
     },
     {
      "col": "godparents",
@@ -17557,7 +18771,7 @@
      "s": 31,
      "e": 50,
      "text": "Антоній Тыль викасъ",
-     "conf": 0.9947
+     "conf": 0.9951
     },
     {
      "col": "godparents",
@@ -17565,7 +18779,7 @@
      "s": 54,
      "e": 63,
      "text": "Барбароіо",
-     "conf": 0.9704
+     "conf": 0.988
     },
     {
      "col": "godparents",
@@ -17573,7 +18787,219 @@
      "s": 64,
      "e": 92,
      "text": "азимѣрыяа Салевича Супругоіо",
-     "conf": 0.7259
+     "conf": 0.9585
+    }
+   ]
+  },
+  {
+   "row_id": "0126_R1b",
+   "hash": {
+    "baptism": "96692e682d34",
+    "parents": "6bc3a5dbdb77",
+    "godparents": "b83330239f52"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 65,
+     "text": "Тнгяи восемтъпятьднятого год второго года Смтя Рря. втгоугого дня",
+     "conf": 0.9999
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 136,
+     "e": 158,
+     "text": "Викентіімъ Меуревииемъ",
+     "conf": 0.9897
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 184,
+     "e": 196,
+     "text": "Анна Барбара",
+     "conf": 0.9798
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Крестянки",
+     "conf": 0.9994
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 10,
+     "e": 29,
+     "text": "о ирщам Гавриповиче",
+     "conf": 0.8057
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 29,
+     "e": 33,
+     "text": "впай",
+     "conf": 0.5377
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 77,
+     "e": 104,
+     "text": "1852. го да Ситября. 2. дня",
+     "conf": 0.9953
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 116,
+     "e": 126,
+     "text": "Орубайцялъ",
+     "conf": 0.992
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 28,
+     "e": 47,
+     "text": "ЯннеПетрв брыщевичъ",
+     "conf": 0.9898
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 51,
+     "e": 58,
+     "text": "уршулею",
+     "conf": 0.9847
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 59,
+     "e": 81,
+     "text": "Винщента Кскя супругою",
+     "conf": 0.9417
+    }
+   ]
+  },
+  {
+   "row_id": "0126_R1c",
+   "hash": {
+    "baptism": "20955f77445c",
+    "parents": "16de0fd12ef0",
+    "godparents": "be531d5587a5"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 62,
+     "text": "Тиысяга восемнетъ пятьдесятъ варого ида, Сентябра третояго зня",
+     "conf": 0.9999
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 129,
+     "e": 149,
+     "text": "Мате ушомъ Шимеикомъ",
+     "conf": 0.9911
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 178,
+     "e": 194,
+     "text": "Антони Кенстантв",
+     "conf": 0.974
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Крестьянъ",
+     "conf": 1.0
+    },
+    {
+     "col": "parents",
+     "field": "FATHER",
+     "s": 10,
+     "e": 16,
+     "text": "Іосефа",
+     "conf": 0.9974
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 19,
+     "e": 23,
+     "text": "Анны",
+     "conf": 0.9981
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 34,
+     "e": 49,
+     "text": "Ман. щевичевнай",
+     "conf": 0.9338
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 50,
+     "e": 58,
+     "text": "Іониковъ",
+     "conf": 0.9561
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 98,
+     "e": 129,
+     "text": "1852 года Снтя бря третьяго дня",
+     "conf": 0.9979
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 142,
+     "e": 153,
+     "text": "Тарвки няхъ",
+     "conf": 0.99
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 21,
+     "e": 51,
+     "text": "Дварвнинъ канстанты Монцев ичв",
+     "conf": 0.8931
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 52,
+     "e": 70,
+     "text": "уршумею Іозефа Сми",
+     "conf": 0.5725
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 67,
+     "e": 88,
+     "text": "Сми мнгя су-Ка пругою",
+     "conf": 0.733
     }
    ]
   },
@@ -18036,9 +19462,9 @@
   {
    "row_id": "0127_R1",
    "hash": {
-    "baptism": "49d7ad83f3db",
-    "parents": "ce7404301bce",
-    "godparents": "7ab090fd68a2"
+    "baptism": "e217baf4c9db",
+    "parents": "b85d6d1ba955",
+    "godparents": "bf16f4bf3a89"
    },
    "spans": [
     {
@@ -18047,7 +19473,7 @@
      "s": 0,
      "e": 54,
      "text": "Тнсяча восемсотъ тьдесятъ втырагода Сентября дмого дня",
-     "conf": 0.9999
+     "conf": 0.9998
     },
     {
      "col": "baptism",
@@ -18055,15 +19481,15 @@
      "s": 115,
      "e": 136,
      "text": "икенттіемъ Шуревичемъ",
-     "conf": 0.9801
+     "conf": 0.9829
     },
     {
      "col": "baptism",
      "field": "CHILD",
-     "s": 168,
+     "s": 160,
      "e": 176,
-     "text": "Маріанна",
-     "conf": 0.7923
+     "text": "Еммія и Маріанна",
+     "conf": 0.9119
     },
     {
      "col": "parents",
@@ -18087,7 +19513,7 @@
      "s": 20,
      "e": 25,
      "text": "Анели",
-     "conf": 0.9977
+     "conf": 0.9978
     },
     {
      "col": "parents",
@@ -18095,7 +19521,7 @@
      "s": 37,
      "e": 49,
      "text": "Ринсй ховной",
-     "conf": 0.9846
+     "conf": 0.9914
     },
     {
      "col": "parents",
@@ -18103,23 +19529,23 @@
      "s": 50,
      "e": 59,
      "text": "Маценіовъ",
-     "conf": 0.7599
+     "conf": 0.9929
     },
     {
      "col": "parents",
      "field": "BIRTH_DATE",
-     "s": 96,
+     "s": 95,
      "e": 119,
-     "text": "852. гда, Смтября 7. ня",
-     "conf": 0.8106
+     "text": "1852. гда, Смтября 7. ня",
+     "conf": 0.9966
     },
     {
      "col": "parents",
      "field": "VILLAGE",
-     "s": 634,
-     "e": 645,
-     "text": "Вайна виамъ",
-     "conf": 0.9787
+     "s": 132,
+     "e": 139,
+     "text": "шаркахъ",
+     "conf": 0.9904
     },
     {
      "col": "godparents",
@@ -18127,23 +19553,357 @@
      "s": 29,
      "e": 40,
      "text": "Янъ Стріенъ",
-     "conf": 0.9807
+     "conf": 0.9961
     },
     {
      "col": "godparents",
      "field": "GODMOTHER",
-     "s": 44,
-     "e": 64,
-     "text": "гнншскогъ Гамейковна",
-     "conf": 0.5482
+     "s": 43,
+     "e": 65,
+     "text": "Агнншскогъ Гамейковнаю",
+     "conf": 0.9787
     },
     {
      "col": "godparents",
      "field": "GM_STATUS",
-     "s": 299,
-     "e": 301,
-     "text": "Пы",
-     "conf": 0.6022
+     "s": 66,
+     "e": 73,
+     "text": "дѣвицсн",
+     "conf": 0.9812
+    }
+   ]
+  },
+  {
+   "row_id": "0127_R1b",
+   "hash": {
+    "baptism": "eeadcc1a70dd",
+    "parents": "3dcf8478f849",
+    "godparents": "d6ef0ceacc05"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 59,
+     "text": "Тнсяга восемготъ ят десятъ. вторао года Сентября. дмаго дня",
+     "conf": 0.9999
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 122,
+     "e": 141,
+     "text": "Винентімъ Туревиъем",
+     "conf": 0.9605
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 169,
+     "e": 175,
+     "text": "Антони",
+     "conf": 0.9965
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Крестьямъ",
+     "conf": 0.9999
+    },
+    {
+     "col": "parents",
+     "field": "FATHER",
+     "s": 10,
+     "e": 16,
+     "text": "Антена",
+     "conf": 0.9977
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 19,
+     "e": 26,
+     "text": "Леонары",
+     "conf": 0.9977
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 38,
+     "e": 50,
+     "text": "Раковскли Де",
+     "conf": 0.7702
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 59,
+     "e": 64,
+     "text": "тіовъ",
+     "conf": 0.9743
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 105,
+     "e": 130,
+     "text": "1852 года Смтябряг. 7 дня",
+     "conf": 0.9988
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 142,
+     "e": 153,
+     "text": "Брубай цяхъ",
+     "conf": 0.989
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 32,
+     "e": 45,
+     "text": "Іонеф Тимвисъ",
+     "conf": 0.9945
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 49,
+     "e": 71,
+     "text": "Тгодараго Бернотовно н",
+     "conf": 0.9504
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 72,
+     "e": 79,
+     "text": "дѣвицен",
+     "conf": 0.9967
+    }
+   ]
+  },
+  {
+   "row_id": "0127_R1c",
+   "hash": {
+    "baptism": "13c7532abca8",
+    "parents": "168be85aa3f8",
+    "godparents": "278cd2e6d2d0"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 62,
+     "text": "Тысяга восмстъ пятьдесятъ втар го года Сентвебря. десятого дня",
+     "conf": 1.0
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 131,
+     "e": 152,
+     "text": "Матеушомъ Шыи мейкомъ",
+     "conf": 0.9897
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 177,
+     "e": 181,
+     "text": "анна",
+     "conf": 0.995
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Крестьянъ",
+     "conf": 0.9999
+    },
+    {
+     "col": "parents",
+     "field": "FATHER",
+     "s": 10,
+     "e": 17,
+     "text": "Іазе ра",
+     "conf": 0.9952
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 20,
+     "e": 29,
+     "text": "Марціанны",
+     "conf": 0.9982
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 40,
+     "e": 51,
+     "text": "Тарвидовнай",
+     "conf": 0.9948
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 52,
+     "e": 60,
+     "text": "Зобеловъ",
+     "conf": 0.9917
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 103,
+     "e": 132,
+     "text": "1852. года Сентвобря 10. дния",
+     "conf": 0.997
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 145,
+     "e": 154,
+     "text": "Пуигянахъ",
+     "conf": 0.9805
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 31,
+     "e": 47,
+     "text": "Бонифаца Тарвидъ",
+     "conf": 0.9928
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 48,
+     "e": 59,
+     "text": "9манноюИзна",
+     "conf": 0.6548
+    }
+   ]
+  },
+  {
+   "row_id": "0127_R1d",
+   "hash": {
+    "baptism": "f37600df434e",
+    "parents": "205538a46643",
+    "godparents": "8bf01047ef17"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 64,
+     "text": "Тыссяча восемсоъ пятдеятъ второго года Сентября декадеа тего дня",
+     "conf": 1.0
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 136,
+     "e": 155,
+     "text": "Матеумомъ Ти микомъ",
+     "conf": 0.9912
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 180,
+     "e": 190,
+     "text": "Петро неля",
+     "conf": 0.9974
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Крестьянъ",
+     "conf": 1.0
+    },
+    {
+     "col": "parents",
+     "field": "FATHER",
+     "s": 10,
+     "e": 15,
+     "text": "Петра",
+     "conf": 0.9962
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 18,
+     "e": 26,
+     "text": "Маріанны",
+     "conf": 0.998
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 39,
+     "e": 48,
+     "text": "Клабовнай",
+     "conf": 0.9911
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 49,
+     "e": 58,
+     "text": "Стравковъ",
+     "conf": 0.9917
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 98,
+     "e": 133,
+     "text": "1852 года Сентя бр двмадцато га дня",
+     "conf": 0.9984
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 146,
+     "e": 157,
+     "text": "Вайна виамъ",
+     "conf": 0.9931
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 29,
+     "e": 46,
+     "text": "Каримѣрръ всинеки",
+     "conf": 0.9949
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 51,
+     "e": 61,
+     "text": "Петранелеѣ",
+     "conf": 0.9961
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 62,
+     "e": 87,
+     "text": "Пытра Вен-то рамя супрумю",
+     "conf": 0.9581
     }
    ]
   },
@@ -18606,9 +20366,9 @@
   {
    "row_id": "0128_R3",
    "hash": {
-    "baptism": "400c265811b7",
-    "parents": "36bb13de7664",
-    "godparents": "a9e47b7d295f"
+    "baptism": "36285261d987",
+    "parents": "19f5f843e377",
+    "godparents": "6dcca152f89e"
    },
    "spans": [
     {
@@ -18617,7 +20377,7 @@
      "s": 0,
      "e": 68,
      "text": "Тысяча восемотъ пятьднятъ второ го го да Снтября двадзать перваго дн",
-     "conf": 0.9999
+     "conf": 0.9998
     },
     {
      "col": "baptism",
@@ -18625,7 +20385,7 @@
      "s": 139,
      "e": 158,
      "text": "Матеушомъ шалейкомъ",
-     "conf": 0.9889
+     "conf": 0.99
     },
     {
      "col": "baptism",
@@ -18633,7 +20393,7 @@
      "s": 185,
      "e": 195,
      "text": "Францишекъ",
-     "conf": 0.9644
+     "conf": 0.998
     },
     {
      "col": "parents",
@@ -18665,7 +20425,7 @@
      "s": 40,
      "e": 51,
      "text": "Павло вский",
-     "conf": 0.9874
+     "conf": 0.9894
     },
     {
      "col": "parents",
@@ -18673,7 +20433,7 @@
      "s": 52,
      "e": 59,
      "text": "Рутіовъ",
-     "conf": 0.9355
+     "conf": 0.9818
     },
     {
      "col": "parents",
@@ -18681,15 +20441,15 @@
      "s": 98,
      "e": 136,
      "text": "1852 года Снтяб ря Пвадцать перваго дн",
-     "conf": 0.8815
+     "conf": 0.996
     },
     {
      "col": "parents",
      "field": "VILLAGE",
-     "s": 310,
-     "e": 317,
-     "text": "Ужупыхъ",
-     "conf": 0.966
+     "s": 142,
+     "e": 156,
+     "text": "М: Тлунгя нахъ",
+     "conf": 0.9197
     },
     {
      "col": "godparents",
@@ -18697,23 +20457,137 @@
      "s": 32,
      "e": 50,
      "text": "Фраицишскъ Виткусъ",
-     "conf": 0.9809
+     "conf": 0.9878
     },
     {
      "col": "godparents",
      "field": "GODMOTHER",
-     "s": 55,
+     "s": 51,
      "e": 66,
-     "text": "ю Бурневког",
-     "conf": 0.6036
+     "text": "анною Бурневког",
+     "conf": 0.9495
     },
     {
      "col": "godparents",
      "field": "GM_STATUS",
-     "s": 146,
-     "e": 156,
-     "text": "ли супруго",
-     "conf": 0.7604
+     "s": 67,
+     "e": 75,
+     "text": "дѣ вицен",
+     "conf": 0.9583
+    }
+   ]
+  },
+  {
+   "row_id": "0128_R3b",
+   "hash": {
+    "baptism": "0b2b7e821263",
+    "parents": "424d0b201b17",
+    "godparents": "1601bf7cad80"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 69,
+     "text": "Пыияча воммотъ пятьднятъ второго . года Снтабрея двадеатъ первыго дкя",
+     "conf": 0.9999
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 135,
+     "e": 154,
+     "text": "Матеумомъ Тиммскомъ",
+     "conf": 0.9928
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 184,
+     "e": 194,
+     "text": "Францимскъ",
+     "conf": 0.9978
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Крестьянъ",
+     "conf": 1.0
+    },
+    {
+     "col": "parents",
+     "field": "FATHER",
+     "s": 10,
+     "e": 21,
+     "text": "Станнс лава",
+     "conf": 0.9921
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 24,
+     "e": 28,
+     "text": "Анны",
+     "conf": 0.9983
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 40,
+     "e": 49,
+     "text": "Пущавской",
+     "conf": 0.9915
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 50,
+     "e": 62,
+     "text": "Кукуль скихъ",
+     "conf": 0.8502
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 101,
+     "e": 140,
+     "text": "1852 года Смтебря двадцатъ перваго днля",
+     "conf": 0.9976
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 152,
+     "e": 159,
+     "text": "Ужупыхъ",
+     "conf": 0.9878
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 28,
+     "e": 45,
+     "text": "Юуефъ Кукульсмисъ",
+     "conf": 0.9636
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 46,
+     "e": 55,
+     "text": "СманоругЯ",
+     "conf": 0.9309
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 55,
+     "e": 80,
+     "text": "на Карбовмаго.ли супругои",
+     "conf": 0.8818
     }
    ]
   },
@@ -19722,9 +21596,9 @@
   {
    "row_id": "0130_R1",
    "hash": {
-    "baptism": "fa1c268794cf",
-    "parents": "3ec8dd41077f",
-    "godparents": "d5605720880a"
+    "baptism": "920697696d35",
+    "parents": "e511ef21d6c9",
+    "godparents": "b2b864be0502"
    },
    "spans": [
     {
@@ -19741,7 +21615,7 @@
      "s": 124,
      "e": 145,
      "text": "Винцсктомъ Шуревисемъ",
-     "conf": 0.9855
+     "conf": 0.9879
     },
     {
      "col": "baptism",
@@ -19749,7 +21623,7 @@
      "s": 173,
      "e": 178,
      "text": "Ержри",
-     "conf": 0.9487
+     "conf": 0.9976
     },
     {
      "col": "parents",
@@ -19781,7 +21655,7 @@
      "s": 40,
      "e": 51,
      "text": "Миклавевнай",
-     "conf": 0.9938
+     "conf": 0.9946
     },
     {
      "col": "parents",
@@ -19789,7 +21663,7 @@
      "s": 52,
      "e": 62,
      "text": "Забурсыихъ",
-     "conf": 0.9787
+     "conf": 0.9903
     },
     {
      "col": "parents",
@@ -19797,7 +21671,15 @@
      "s": 103,
      "e": 139,
      "text": "1852 года дктября одинадеца того дня",
-     "conf": 0.917
+     "conf": 0.9978
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 151,
+     "e": 161,
+     "text": "Олкенянахъ",
+     "conf": 0.9772
     },
     {
      "col": "godparents",
@@ -19805,7 +21687,7 @@
      "s": 30,
      "e": 46,
      "text": "Антони Островски",
-     "conf": 0.9954
+     "conf": 0.9972
     },
     {
      "col": "godparents",
@@ -19813,7 +21695,129 @@
      "s": 50,
      "e": 71,
      "text": "В.роникою Мингеховною",
-     "conf": 0.8719
+     "conf": 0.9899
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 72,
+     "e": 82,
+     "text": "деови цена",
+     "conf": 0.9741
+    }
+   ]
+  },
+  {
+   "row_id": "0130_R1b",
+   "hash": {
+    "baptism": "5a8387e4080b",
+    "parents": "f9c8ad195e6b",
+    "godparents": "b1f7051d5354"
+   },
+   "spans": [
+    {
+     "col": "baptism",
+     "field": "BAPT_DATE",
+     "s": 0,
+     "e": 68,
+     "text": "Тысяг а васемнотъ ттдесямъ вннорого года датябрва. ретирнадатого аня",
+     "conf": 0.9999
+    },
+    {
+     "col": "baptism",
+     "field": "PRIEST",
+     "s": 133,
+     "e": 154,
+     "text": "Винцентомъ Шуревичемъ",
+     "conf": 0.9886
+    },
+    {
+     "col": "baptism",
+     "field": "CHILD",
+     "s": 189,
+     "e": 199,
+     "text": "Станиславъ",
+     "conf": 0.9943
+    },
+    {
+     "col": "parents",
+     "field": "ESTATE",
+     "s": 0,
+     "e": 9,
+     "text": "Кристьянъ",
+     "conf": 0.9999
+    },
+    {
+     "col": "parents",
+     "field": "FATHER",
+     "s": 10,
+     "e": 18,
+     "text": "Да иника",
+     "conf": 0.9969
+    },
+    {
+     "col": "parents",
+     "field": "MOTHER",
+     "s": 21,
+     "e": 29,
+     "text": "Антотины",
+     "conf": 0.998
+    },
+    {
+     "col": "parents",
+     "field": "MAIDEN",
+     "s": 41,
+     "e": 49,
+     "text": "Кусовнай",
+     "conf": 0.9939
+    },
+    {
+     "col": "parents",
+     "field": "SURNAME",
+     "s": 50,
+     "e": 59,
+     "text": "Гупгйковъ",
+     "conf": 0.9867
+    },
+    {
+     "col": "parents",
+     "field": "BIRTH_DATE",
+     "s": 98,
+     "e": 136,
+     "text": "1852 гнда октя брв. четирнаддатого дня",
+     "conf": 0.9657
+    },
+    {
+     "col": "parents",
+     "field": "VILLAGE",
+     "s": 140,
+     "e": 155,
+     "text": "М: Плунгя. нахы",
+     "conf": 0.6881
+    },
+    {
+     "col": "godparents",
+     "field": "GODFATHER",
+     "s": 30,
+     "e": 45,
+     "text": "Станиславъ Куса",
+     "conf": 0.9961
+    },
+    {
+     "col": "godparents",
+     "field": "GODMOTHER",
+     "s": 49,
+     "e": 69,
+     "text": "Аннешкуг Рупейковнаю",
+     "conf": 0.9944
+    },
+    {
+     "col": "godparents",
+     "field": "GM_STATUS",
+     "s": 70,
+     "e": 77,
+     "text": "поицеаи",
+     "conf": 0.9042
     }
    ]
   },
@@ -21620,7 +23624,7 @@
   {
    "row_id": "0133_R1",
    "hash": {
-    "baptism": "3d1eb27b0a71",
+    "baptism": "252cc31be34e",
     "parents": "7f853f065eec",
     "godparents": "44c460d0191e"
    },
@@ -21639,7 +23643,7 @@
      "s": 131,
      "e": 151,
      "text": "Матеушомъ Ша мискомъ",
-     "conf": 0.9895
+     "conf": 0.99
     },
     {
      "col": "baptism",
@@ -21647,7 +23651,7 @@
      "s": 179,
      "e": 189,
      "text": "Стапеславъ",
-     "conf": 0.9947
+     "conf": 0.9974
     },
     {
      "col": "parents",
@@ -21726,7 +23730,7 @@
   {
    "row_id": "0133_R2",
    "hash": {
-    "baptism": "dbe10f2c916c",
+    "baptism": "14052d74b32a",
     "parents": "9f367ecc1818",
     "godparents": "7eced02c4929"
    },
@@ -21735,23 +23739,23 @@
      "col": "baptism",
      "field": "BAPT_DATE",
      "s": 0,
-     "e": 67,
-     "text": "ми Пыяча воиемсотъ пятдесятъ второго года Ноября тринадцато го дняя",
-     "conf": 0.9962
+     "e": 64,
+     "text": "Пыяча воиемсотъ пятдесятъ второго года Ноября тринадцато го дняя",
+     "conf": 0.9995
     },
     {
      "col": "baptism",
      "field": "PRIEST",
-     "s": 133,
-     "e": 153,
+     "s": 130,
+     "e": 150,
      "text": "Матеунгомъ Тилейкомъ",
      "conf": 0.9856
     },
     {
      "col": "baptism",
      "field": "CHILD",
-     "s": 181,
-     "e": 187,
+     "s": 178,
+     "e": 184,
      "text": "Антони",
      "conf": 0.9969
     },

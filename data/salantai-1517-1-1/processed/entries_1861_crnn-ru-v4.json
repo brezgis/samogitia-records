@@ -13889,10 +13889,9 @@
      "conf": 0.997
     },
     "estate": {
-     "value": "Крестьянъ",
+     "value": null,
      "source": "mixed",
-     "by": "both",
-     "conf": 1.0
+     "by": "none"
     },
     "township": {
      "value": null,
@@ -13900,49 +13899,14 @@
      "by": "none"
     },
     "maiden_and_surname": {
-     "value": "Мешкисовной Берташюсовъ",
+     "value": null,
      "source": "mixed",
-     "by": "rules"
-    },
-    "father": {
-     "value": "Іосифа",
-     "source": "mixed",
-     "by": "both",
-     "conf": 0.9977
-    },
-    "mother": {
-     "value": "Магданенны",
-     "source": "mixed",
-     "by": "both",
-     "conf": 0.9982
-    },
-    "sex": {
-     "value": "M",
-     "source": "mixed",
-     "by": "rules"
-    },
-    "birth_month": {
-     "value": 11,
-     "source": "mixed",
-     "by": "both",
-     "conf": 0.999
-    },
-    "birth_day": {
-     "value": 2,
-     "source": "mixed",
-     "by": "both",
-     "conf": 0.999
-    },
-    "village": {
-     "value": "Орлясхъ",
-     "source": "mixed",
-     "by": "both",
-     "conf": 0.992
+     "by": "none"
     },
     "godparents": {
-     "value": "Крестьянинъ Антоній Анувисъ съ Анною Казимира Нулнаддиса Супругою",
+     "value": null,
      "source": "mixed",
-     "by": "rules"
+     "by": "none"
     },
     "baptism_date": {
      "value": "1861-08-25",
@@ -13950,45 +13914,196 @@
      "by": "both",
      "conf": 0.9999
     },
-    "birth_date": {
-     "value": "1860-11-02",
+    "father": {
+     "value": null,
      "source": "mixed",
+     "by": "none"
+    },
+    "mother": {
+     "value": null,
+     "source": "mixed",
+     "by": "none"
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "mixed",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "mixed",
+     "by": "none"
+    },
+    "village": {
+     "value": null,
+     "source": "mixed",
+     "by": "none"
+    },
+    "godfather": {
+     "value": null,
+     "source": "mixed",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "mixed",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "mixed",
+     "by": "none"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "mixed",
+     "by": "none"
+    },
+    "birth_day": {
+     "value": null,
+     "source": "mixed",
+     "by": "none"
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемсотъ шестьдесятъ перваго года Августа двадцать пятаго дня въ Салантовскомъ Приходскомъ Р.К. Костелѣ мѣстнымъ Викарнымъ Ксендзомъ Іосифомъ Залескимъ окрещено дитяименемъ Іосифъ, Совсти обрядами Таин",
+    "parents": "",
+    "godparents": ""
+   }
+  },
+  {
+   "row_id": "0112_L2r",
+   "register_year": 1861,
+   "scan": 112,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/salantai-1517-1-1/processed/rows/0112_L2.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "priest": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "child_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": "Мешкисовной Берташюсовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Іосифа",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9977
+    },
+    "mother": {
+     "value": "Магданенны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9982
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.999
+    },
+    "birth_day": {
+     "value": 2,
+     "source": "model",
+     "by": "both",
+     "conf": 0.999
+    },
+    "village": {
+     "value": "Орлясхъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.992
+    },
+    "godparents": {
+     "value": "Крестьянинъ Антоній Анувисъ съ Анною Казимира Нулнаддиса Супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_date": {
+     "value": "1861-11-02",
+     "source": "model",
      "by": "both",
      "conf": 0.999
     },
     "maiden_name": {
      "value": "Мешкисовной",
-     "source": "mixed",
+     "source": "model",
      "by": "both",
      "conf": 0.9966
     },
     "family_surname": {
      "value": "Берташюсовъ",
-     "source": "mixed",
+     "source": "model",
      "by": "both",
      "conf": 0.9899
     },
     "godfather": {
      "value": "Антоній Анувисъ",
-     "source": "mixed",
+     "source": "model",
      "by": "both",
      "conf": 0.9975
     },
     "godmother": {
      "value": "Анною",
-     "source": "mixed",
+     "source": "model",
      "by": "both",
      "conf": 0.9974
     },
     "godmother_status": {
      "value": "Казимира Нулнаддиса Супругою",
-     "source": "mixed",
+     "source": "model",
      "by": "both",
      "conf": 0.9825
+    },
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
     }
    },
    "text": {
-    "baptism": "Тысяча восемсотъ шестьдесятъ перваго года Августа двадцать пятаго дня въ Салантовскомъ Приходскомъ Р.К. Костелѣ мѣстнымъ Викарнымъ Ксендзомъ Іосифомъ Залескимъ окрещено дитяименемъ Іосифъ, Совсти обрядами Таин",
+    "baptism": "",
     "parents": "Крестьянъ Іосифа и Магданенны урожденной Мешкисовной Берташюсовъ Законныхъ Супруговъ Сынъ родившійся 1861. года Ноября 2го дня въ деревни Орлясхъ Салантовскаго Прихода",
     "godparents": "Воспріемниками были: Крестьянинъ Антоній Анувисъ съ Анною Казимира Нулнаддиса Супругою. - -"
    }
@@ -14029,6 +14144,112 @@
      "source": "model",
      "by": "both",
      "conf": 0.9822
+    },
+    "estate": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": "1861-08-30",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "village": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемсотъ шестьдесятъ перваго года Августа тридцатаго дня въ Салатновскомъ Приходскомъ Р.К. Костелѣ Мѣстнымъ Викарнымъ Ксендзомъ Іосифомъ Заликимъ окрещено дитя именами Адамъ Іосифъ: со всѣми обрядами Таинства",
+    "parents": "",
+    "godparents": ""
+   }
+  },
+  {
+   "row_id": "0112_L3r",
+   "register_year": 1861,
+   "scan": 112,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/salantai-1517-1-1/processed/rows/0112_L3.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "priest": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "child_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
     },
     "estate": {
      "value": "Крестьянъ",
@@ -14087,13 +14308,12 @@
      "by": "rules"
     },
     "baptism_date": {
-     "value": "1861-08-30",
+     "value": null,
      "source": "model",
-     "by": "both",
-     "conf": 0.9999
+     "by": "none"
     },
     "birth_date": {
-     "value": "1860-11-03",
+     "value": "1861-11-03",
      "source": "model",
      "by": "both",
      "conf": 0.9988
@@ -14127,10 +14347,20 @@
      "source": "model",
      "by": "both",
      "conf": 0.9786
+    },
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
     }
    },
    "text": {
-    "baptism": "Тысяча восемсотъ шестьдесятъ перваго года Августа тридцатаго дня въ Салатновскомъ Приходскомъ Р.К. Костелѣ Мѣстнымъ Викарнымъ Ксендзомъ Іосифомъ Заликимъ окрещено дитя именами Адамъ Іосифъ: со всѣми обрядами Таинства",
+    "baptism": "",
     "parents": "Крестьянъ Антона и Магдалеипы урожденной Бравинскаго Римкусовъ Законныхъ Супруговъ Сынъ родившійсь 1861 года Ноября 3го дня въ деревни Кулкодоръ. Салантовскаго Прихода. -",
     "godparents": "Воспріемниками были: Крестьянъ Антоній Лйчевскій съ Барбарою Антона Карчевского Супругою. -"
    }
@@ -14171,6 +14401,112 @@
      "source": "model",
      "by": "both",
      "conf": 0.9969
+    },
+    "estate": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": "1861-09-01",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "village": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемсотъ шестьдесятъ перваго года Сентября перваго дня въ Салантовскомъ При ходскомъ Р.К. Костелѣ мѣстнымъ Викарнымъ Ксендзомъ Іосифомъ Залескимъ окрещено дитя именемъ Антоній, Совсѣ ми обрядами Таинства. -",
+    "parents": "",
+    "godparents": ""
+   }
+  },
+  {
+   "row_id": "0112_L4r",
+   "register_year": 1861,
+   "scan": 112,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/salantai-1517-1-1/processed/rows/0112_L4.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "priest": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "child_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
     },
     "estate": {
      "value": "Крестьянъ",
@@ -14229,13 +14565,12 @@
      "by": "rules"
     },
     "baptism_date": {
-     "value": "1861-09-01",
+     "value": null,
      "source": "model",
-     "by": "both",
-     "conf": 0.9999
+     "by": "none"
     },
     "birth_date": {
-     "value": "1860-11-05",
+     "value": "1861-11-05",
      "source": "model",
      "by": "both",
      "conf": 0.9991
@@ -14269,10 +14604,20 @@
      "source": "model",
      "by": "both",
      "conf": 0.9994
+    },
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
     }
    },
    "text": {
-    "baptism": "Тысяча восемсотъ шестьдесятъ перваго года Сентября перваго дня въ Салантовскомъ При ходскомъ Р.К. Костелѣ мѣстнымъ Викарнымъ Ксендзомъ Іосифомъ Залескимъ окрещено дитя именемъ Антоній, Совсѣ ми обрядами Таинства. -",
+    "baptism": "",
     "parents": "Крестьянъ Іосифа и Моники урожденной Висконтовной Вальтрымовъ Законныхъ Стругодъ Сынъ родившійся 1861. года Ноября 5 дня въ деревни Тинтеляхъ Салан твскаго Прихода. -",
     "godparents": "Воспріемниками были: Крестьянъ Антоній альтрымосъ съ Катариною Висконтовною дѣвицею. -"
    }
@@ -14315,6 +14660,112 @@
      "conf": 0.9951
     },
     "estate": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": "1861-09-03",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "village": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемсотъ шестьдесятъ перваго года Сентября третьяго дня въ Саланъ. Приходскомъ Р.К. Костелѣ Мѣстнымъ Альтаристомъ Ксендзомъ Яномъ Адвосе вичемъ окрещено дитя именемъ Анто ній, Со всѣми обрядами Таинства. -",
+    "parents": "",
+    "godparents": ""
+   }
+  },
+  {
+   "row_id": "0112_L5r",
+   "register_year": 1861,
+   "scan": 112,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/salantai-1517-1-1/processed/rows/0112_L5.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "priest": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "child_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "estate": {
      "value": "Крестьянъ",
      "source": "model",
      "by": "both",
@@ -14353,10 +14804,9 @@
      "by": "rules"
     },
     "baptism_date": {
-     "value": "1861-09-03",
+     "value": null,
      "source": "model",
-     "by": "both",
-     "conf": 0.9999
+     "by": "none"
     },
     "maiden_name": {
      "value": "Виркаѣтисовной",
@@ -14397,6 +14847,16 @@
      "by": "tagger",
      "conf": 0.9694
     },
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
     "birth_month": {
      "value": null,
      "source": "model",
@@ -14409,7 +14869,7 @@
     }
    },
    "text": {
-    "baptism": "Тысяча восемсотъ шестьдесятъ перваго года Сентября третьяго дня въ Саланъ. Приходскомъ Р.К. Костелѣ Мѣстнымъ Альтаристомъ Ксендзомъ Яномъ Адвосе вичемъ окрещено дитя именемъ Анто ній, Со всѣми обрядами Таинства. -",
+    "baptism": "",
     "parents": "Крестьянъ Францишка и Францишкй урожданной Виркаѣтисовной Нанальиишкисовъ Законныхъ Супруговъ дочь родившась",
     "godparents": "Воспріемниками были: Крестьянъ Іосифъ Дрогейносъ Магдаминою Ваврвинца Венцкуса Супругою. -"
    }
@@ -14452,10 +14912,116 @@
      "conf": 0.9957
     },
     "estate": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": "1861-09-04",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "village": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемсотъ шестьдесятъ перваго Года Сентября четвертаго днявъ Салонтовскомъ Приходскомъ Р. К. Костелѣ Мѣстнымъ Викарнымъ Ксондзомъ Іосифомъ Залескимъ Окрещено дитя именемъ Сервій, Со всѣми обрядами Таинстъ.",
+    "parents": "",
+    "godparents": ""
+   }
+  },
+  {
+   "row_id": "0112_L6r",
+   "register_year": 1861,
+   "scan": 112,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/salantai-1517-1-1/processed/rows/0112_L6.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "priest": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "child_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "estate": {
      "value": "1861.",
      "source": "model",
      "by": "both",
-     "conf": 0.6406
+     "conf": 0.6407
     },
     "township": {
      "value": null,
@@ -14512,13 +15078,12 @@
      "by": "rules"
     },
     "baptism_date": {
-     "value": "1861-09-04",
+     "value": null,
      "source": "model",
-     "by": "both",
-     "conf": 0.9999
+     "by": "none"
     },
     "birth_date": {
-     "value": "1860-11-06",
+     "value": "1861-11-06",
      "source": "model",
      "by": "both",
      "conf": 0.9981
@@ -14537,7 +15102,7 @@
      "value": "Ма луковъ",
      "source": "model",
      "by": "tagger",
-     "conf": 0.9299,
+     "conf": 0.9298,
      "alt": {
       "value": "луковъ",
       "by": "rules"
@@ -14564,10 +15129,20 @@
      "source": "model",
      "by": "tagger",
      "conf": 0.9873
+    },
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
     }
    },
    "text": {
-    "baptism": "Тысяча восемсотъ шестьдесятъ перваго Года Сентября четвертаго днявъ Салонтовскомъ Приходскомъ Р. К. Костелѣ Мѣстнымъ Викарнымъ Ксондзомъ Іосифомъ Залескимъ Окрещено дитя именемъ Сервій, Со всѣми обрядами Таинстъ.",
+    "baptism": "",
     "parents": "1861. года Ноября 5го дня въ деревни Клавцатватъ Салан-товмаго Прихода. - Крестьянъ Казимира и Грисули урожденной Витковнай Ма луковъ Законныхъ Супруговъ, дочь родившася 1861. года Ноября 6ъо дня в деревни Байдотахъ Салантовскаго Прихода. -",
     "godparents": "Воспріемниками были: Крестьянъ Янъ сымайтисъ съ Катариною Спридайло вною дѣви-"
    }

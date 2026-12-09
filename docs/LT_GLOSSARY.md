@@ -1274,3 +1274,99 @@ Ewa), with [?]. The name drafted Лонъ / Лона is Леонъ (Leonas, Engl
    administratorius kunigas", "atostogų bilietą turintis kareivis", "Dalyvavo …", "Jo
    Ekscelencija vyskupijos vyskupas", "liuteronų tikybos", Juozapatas, Kalikstas, Dionizas,
    Arnulfas, Pilypas, Motiejus for Мацей.
+
+## 12. Rietavas (1828/1/7, 1877–1882)
+
+This section is for the Rietavas baptism register LVIA 1828/1/7 (1877 to 1882). Everything in
+sections 1–9 applies, with the rules for the books that name the township (from 1886): the
+wording here is "Крестьянъ [X]ской Волости [father] и [mother] изъ [maiden surname, gen. pl.]
+[family surname, gen. pl.] закон: супруг: сынъ / дочь …". Where this section differs from the
+sections above, this section decides for this book. It was compiled on 2026-12-08 from the
+machine drafts of 1,212 entries (recognizer crnn-ru-v5) and the 425 lines read from the page
+by five readers. Nothing in it was reviewed by a native speaker or checked against an outside
+source; the village forms in 12.4 are from general knowledge of the area's place names, not
+from a gazetteer.
+
+### 12.1 Formula replacements
+
+| Russian (any spelling) | Lithuanian | English |
+|---|---|---|
+| въ Ретовскомъ Р.К. Приходскомъ Костелѣ ("Р.К:", "РК", "Ретовекомъ", "Петовскомъ") | Rietavo Romos katalikų parapijos bažnyčioje | in the Rietavas Roman Catholic parish church |
+| Ретовскаго Прихода | Rietavo parapijos | of Rietavas parish |
+| въ М. Ретовѣ / въ мѣстечкѣ Ретовѣ | Rietavo miestelyje (never "kaime") | in the town of Rietavas |
+| мѣстнымъ Викарнымъ Кс: X | vietinis kunigas vikaras X | the local vicar Fr. X |
+| мѣстнымъ Настоятелемъ Кс: X | vietinis klebonas kunigas X | the local parish priest Fr. X |
+| окрещенъ Младенецъ именами X Y (two given names, plural "именами") | pakrikštijo kūdikį, vardu X Y (as section 1: "vardais" is for twins only) | baptised an infant named X Y |
+| закон: супруг: / зак: супр: / закон супруговъ | teisėtų sutuoktinių (section 1) | lawfully married |
+| изъ [maiden surname, gen. pl.] | gim. [maiden surname] (as "урожденной" in section 7) | née … |
+| незаконнорожденный сынъ / незаконнорожденная дочь | nesantuokinis sūnus / nesantuokinė duktė (section 8) | illegitimate son / daughter |
+
+### 12.2 Clergy of this book
+
+One fixed form each, as in section 5 (Slavic surnames in Polish spelling, a surname written with
+a Lithuanian ending in Lithuanian letters, the given name in the Polish form).
+
+| Russian (as written; drafts' misreadings in brackets) | Fixed form | Rank | Years | Confidence |
+|---|---|---|---|---|
+| Іосифъ Добкевичъ (Добкѣвичемъ, Додкевичемъ, Довкѣвичемъ, Докѣвичемъ) | Józef Dobkiewicz | vietinis kunigas vikaras | 1877–1880 | high for the reading (three readers, checked lines of 1878: "Кс: Іосифомъ Добкевичемъ") |
+| Иванъ Петронайтисъ (Петронойтисомъ, Петронайшисомъ, Петронайникомъ, Петрайтисомъ; the clerk writes т like m) | Jan Petronaitis | vietinis kunigas vikaras | 1877–1881 | high for the surname as Petro-…-aitis; one reader of 1877 saw "Петрай-тисомъ" |
+| Антонъ Зовкѣвичъ (Завкевичемъ, Зовкевичемъ, Зивкевичемъ, Давкевичемъ, Довкевичемъ, Іовкевсочемъ) | Antoni Zowkiewicz | vietinis klebonas kunigas (мѣстнымъ Настоятелемъ Кс:); he is the parish priest, not a vicar | 1877–1880 | reading seen on the page crops on 2026-12-08: "Антономъ Зовкѣ-вичемъ" (0015_R2), "Кс: Настоятель Антонъ Зовкѣвичъ" as godfather (0038_R2); the Polish form is the proposal |
+| Иванъ Кетуракисъ (one reader: "Иваномъ Кетурак[ис?]", 1881) | Jan Keturakis [?] | as written | 1881–1882 | low: keep the [?] |
+| Игнатій / Иванъ Скудовичъ ("мѣстнымъ Ксендзомъ … Скудовичемъ", no rank; also drafted Ствріевичемъ) | Ignacy Skudowicz [?] / Jan Skudowicz [?], the given name as drafted | vietinis kunigas | from December 1878, 4 entries seen | low: no checked line; keep the [?] |
+
+A priest not listed: section 5's rule, [?], and report the name.
+
+### 12.3 Townships and districts
+
+The 1877–1880 clerk's capital Ж is read by the recognizer as Ф, М or Т ("Форанской").
+
+| Russian (drafts' misreadings in brackets) | Lithuanian | English |
+|---|---|---|
+| Лабардзевской Волости (Лабарфевской, Лабардевской, Ладардевской, Лобардзевской) | Labardžių valsčiaus | of Labardžiai township |
+| Андреевской Волости (Андревской, Анбреевской) | Andriejavo valsčiaus | of Andriejavas township |
+| Жоранской Волости (Форанской, Форонской, Моранской, Торанской) | Žarėnų valsčiaus | of Žarėnai township |
+| Плунгянской Волости | Plungės valsčiaus | of Plungė township |
+| Бернотовской Волости | Bernotavo valsčiaus | of Bernotavas township |
+| Константиновской Волости | Konstantinovo [?] valsčiaus (proposed; not identified) | of Konstantinovo [?] township |
+| Ольсядской Волости (Олгядской) | Alsėdžių valsčiaus (section 4.5) | of Alsėdžiai township |
+| Тельшевскаго уѣзда / Тельшевскихъ мѣщанъ | Telšių apskrities / Telšių miestiečių | of Telšiai district / townspeople of Telšiai |
+| Прусскихъ подданныхъ | Prūsijos pavaldinių | Prussian subjects |
+
+A township not listed: the stem with the Lithuanian genitive ending, [?], and a note.
+
+### 12.4 Villages
+
+Section 4's rules apply (the name in the genitive before "kaime", the parish after a comma,
+unknown names mechanically with [?]). Forms fixed for this book where the drafts' reading is
+plausibly that village; English uses the modern Lithuanian name in the nominative here
+("in the village of Labardžiai"), because these are identified places. All other villages:
+Lithuanian mechanically with [?], English romanised from the draft with [?].
+
+| Russian, locative as drafted (misreadings in brackets) | Lithuanian genitive | English |
+|---|---|---|
+| Лабардзяхъ (Лабардяхъ, Лабардняхъ, Лабордсяхъ) | Labardžių | Labardžiai |
+| Довгядахъ (Довядахъ) | Daugėdų | Daugėdai |
+| Будрикахъ (Будрыкохъ, Вудрыкахъ) | Budrikių | Budrikiai |
+| Юцайцяхъ (Юцайняхъ) | Jucaičių | Jucaičiai |
+| Пелайцяхъ | Pelaičių | Pelaičiai |
+| Жадвойняхъ (жадвойняхъ, радвойняхъ, Мадвойняхъ, Падвойняхъ) | Žadvainių | Žadvainiai |
+| Гиранахъ (Гираноръ, Гаронохъ) | Girėnų | Girėnai |
+| Ветушахъ (Встушахъ, Ветушохъ) | Vatušių | Vatušiai |
+| Сословкахъ (Сословкохъ, Солавкоръ) | Sauslaukio | Sauslaukis |
+| Справдзяхъ (Справдяхъ, Справдсяхъ, Справеяхъ, Спровозяхъ) | Spraudžio | Spraudis |
+| Кунгяхъ | Kungių | Kungiai |
+| Пявляхъ (Повляхъ, Пяуляхъ) | Pjaulių | Pjauliai |
+| Стумбряхъ | Stumbrių | Stumbrės |
+| Ляляхъ (Ляляръ), Ведегянахъ (Ведегянохъ), Руделяхъ, Пивоварахъ, Викахъ (Викоръ), Іомонтлавкахъ (Зомонтловкахъ), Поюряхъ, Авнянахъ, Калкутишкахъ, Пурвеляхъ | not fixed: mechanically, with [?] (Lialių [?], Vedegianų [?], Rudelių [?], Pivovarų [?], Vikų [?], Jomontlaukių [?], Pajūrių [?], Aunianų [?], Kalkutiškių [?], Purvelių [?]) | romanised with [?] |
+
+### 12.5 Notes
+
+- Nobles (Дворянъ) are about one entry in twelve; Prince Michał Ogiński and his wife stand
+  godparents (Князь Михаилъ Огинскій → kunigaikštis Michał Ogiński; English: Prince Michał Ogiński).
+- The hand of 1881–1882 is read poorly; names in those years are mostly drafts' guesses. Translate
+  what is there with [?]; do not repair names from other entries.
+- "въ односеліи" (a single homestead): vienkiemyje; English "at the homestead of X".
+- A given name outside the tables (Купріянъ, Іосафатъ, Давидъ) is declined in Lithuanian like any
+  name of its ending (Kuprijono, Juozapato, Dovydo) and carries [?] only if the reading is doubtful.
+- A month heading ("Мѣсяцъ Апрѣль") or entry numbers ("62 28 29") at the start of the baptism
+  column are not part of the entry: leave them out and say so in issues.

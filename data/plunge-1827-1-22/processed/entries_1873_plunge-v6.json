@@ -2486,42 +2486,26 @@
     "baptism_month": {
      "value": 1,
      "source": "model",
-     "by": "tagger",
-     "conf": 1.0,
-     "alt": {
-      "value": "00-26",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 1.0
     },
     "baptism_day": {
      "value": 26,
      "source": "model",
-     "by": "tagger",
-     "conf": 1.0,
-     "alt": {
-      "value": "00-26",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 1.0
     },
     "priest": {
      "value": "Пацевичемъ",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9748,
-     "alt": {
-      "value": "Пацевичемъ окрещемо детя имменемъ Францишекъ со вѣми обрядами Таинства. Тыяча восемьсотъ Семдесятъ Кр третьяго года Января ть тестаго дня",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.977
     },
     "child_name": {
      "value": "Францишекъ",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9623,
-     "alt": {
-      "value": "Элеопора",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9978
     },
     "estate": {
      "value": "естьянъ",
@@ -2535,21 +2519,21 @@
      "by": "none"
     },
     "maiden_and_surname": {
-     "value": null,
+     "value": "Петруніовной Ренскіовъ",
      "source": "model",
-     "by": "none"
+     "by": "rules"
     },
     "father": {
      "value": "Іозефа",
      "source": "model",
      "by": "both",
-     "conf": 0.9972
+     "conf": 0.9973
     },
     "mother": {
      "value": "Анны",
      "source": "model",
      "by": "both",
-     "conf": 0.9972
+     "conf": 0.9981
     },
     "sex": {
      "value": "M",
@@ -2560,80 +2544,361 @@
      "value": 1,
      "source": "model",
      "by": "both",
-     "conf": 0.9505
+     "conf": 0.9992
     },
     "birth_day": {
      "value": 26,
      "source": "model",
      "by": "both",
-     "conf": 0.9505
+     "conf": 0.9992
     },
     "village": {
-     "value": "Сурблякъ",
+     "value": "Виштовянахъ",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9931,
-     "alt": {
-      "value": "Олкснянахъсего Приихода",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9774
     },
     "godparents": {
-     "value": "Крестьятъ Іезефъ Станкусъ съ Анного Доминиха Стончя Супругою. Воспріемикам боли: Крестьямъ Іозедъ Стунемисъ съ Эвого Гайлевпоюо дивиа Воспріемнкам бозли: Крестьямъ Анонъ Руйбиъ съсъ Анног Франца Мамвскаго Супругю",
+     "value": "Крестьятъ Іезефъ Станкусъ съ Анного Доминиха Стончя Супругою",
      "source": "model",
      "by": "rules"
     },
     "baptism_date": {
      "value": "1873-01-26",
      "source": "model",
-     "by": "tagger",
-     "conf": 1.0,
-     "alt": {
-      "value": "00-26",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 1.0
     },
     "birth_date": {
      "value": "1873-01-26",
      "source": "model",
      "by": "both",
-     "conf": 0.9505
+     "conf": 0.9992
     },
     "maiden_name": {
      "value": "Петруніовной",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9932
+     "by": "both",
+     "conf": 0.9964
     },
     "family_surname": {
      "value": "Ренскіовъ",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.8644
+     "by": "both",
+     "conf": 0.9916
     },
     "godfather": {
      "value": "Іезефъ Станкусъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9971
+     "conf": 0.9978
     },
     "godmother": {
      "value": "Анного",
      "source": "model",
      "by": "both",
-     "conf": 0.8811
+     "conf": 0.9907
     },
     "godmother_status": {
      "value": "Доминиха Стончя Супругою",
      "source": "model",
      "by": "both",
-     "conf": 0.8735
+     "conf": 0.9812
     }
    },
    "text": {
-    "baptism": "Тысяча восемотѣсемде-Кр сртѣ третьяго года Янворя двадяатьшестаго дня въ Плунгянскомъ Р.К. Прискодскомъ Косте=пыхъ мѣ Мѣстнымъ Викар нымъ Кс. Пацевичемъ окрещемо детя имменемъ Францишекъ со вѣми обрядами Таинства. Тыяча восемьсотъ Семдесятъ Кр третьяго года Января ть тестаго дня въ Плуннянскомъ Р. К. Приходскомъ Костемъ Л стныемъ Викарнымъд Кс. Пацевичемъ окрещено дитя Именемъ Элеопора, со всгми обрядами Таинства. Тылсяча восемьсотѣ семдесятѣ третьягь года Янва=и Анн ря двадцать восьмого дня ъ Плутянскомъ Р.К. Приходсмомъ Костемѣ Мемнымъ карнымъ Кс. Пацевичемѣ окрещенодитя именемъ Антонъ - Павелѣ совсгѣми обрядами таинства. -",
-    "parents": "естьянъ Іозефа и Анны урождснной Петруніовной Ренскіовъ ЗакогуСупрпгавъ Сытъ родиьшійся 1873 года Января 26. дня въ дерувни Виштовянахъ сего Прихода. итьянъ Анстона и Элеоноры урожденной Давевной Малевскихъ Закориныхъ Супруговъ очь радившаяся 18 73 года Января 26. дня в. деревни Олкснянахъсего Приихода. Крестьянъ Мнгала сы урождето Казоно внай БреФинскимкъ Законных Супруго въ Сытниъ родившійся 1873. года Января 26днявъ деревни Сурблякъ, З днни нихъ Приіхожанъ. -",
-    "godparents": "Воспріемиками были: Крестьятъ Іезефъ Станкусъ съ Анного Доминиха Стончя Супругою. Воспріемикам боли: Крестьямъ Іозедъ Стунемисъ съ Эвого Гайлевпоюо дивиа Воспріемнкам бозли: Крестьямъ Анонъ Руйбиъ съсъ Анног Франца Мамвскаго Супругю. -"
+    "baptism": "Тысяча восемотѣсемде-Кр сртѣ третьяго года Янворя двадяатьшестаго дня въ Плунгянскомъ Р.К. Прискодскомъ Косте=пыхъ мѣ Мѣстнымъ Викар нымъ Кс. Пацевичемъ окрещемо детя имменемъ Францишекъ со вѣми обрядами Таинства.",
+    "parents": "естьянъ Іозефа и Анны урождснной Петруніовной Ренскіовъ ЗакогуСупрпгавъ Сытъ родиьшійся 1873 года Января 26. дня въ дерувни Виштовянахъ сего Прихода.",
+    "godparents": "Воспріемиками были: Крестьятъ Іезефъ Станкусъ съ Анного Доминиха Стончя Супругою."
+   }
+  },
+  {
+   "row_id": "0188_R2b",
+   "register_year": 1873,
+   "scan": 188,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/plunge-1827-1-22/processed/rows/0188_R2.jpg",
+   "split_from": "0188_R2",
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 1,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "baptism_day": {
+     "value": 6,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "priest": {
+     "value": "Пацевичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9805
+    },
+    "child_name": {
+     "value": "Элеопора",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9975
+    },
+    "estate": {
+     "value": "итьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9992
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": "Давевной Малевскихъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Анстона",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9976
+    },
+    "mother": {
+     "value": "Элеоноры",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9979
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 1,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9989
+    },
+    "birth_day": {
+     "value": 26,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9989
+    },
+    "village": {
+     "value": "Олкснянахъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9769
+    },
+    "godparents": {
+     "value": "Крестьямъ Іозедъ Стунемисъ съ Эвого Гайлевпоюо дивиа",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1873-01-06",
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "birth_date": {
+     "value": "1873-01-26",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9989
+    },
+    "maiden_name": {
+     "value": "Давевной",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9891
+    },
+    "family_surname": {
+     "value": "Малевскихъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.982
+    },
+    "godfather": {
+     "value": "Іозедъ Стунемисъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9975
+    },
+    "godmother": {
+     "value": "Эвого Гайлевпоюо",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9811
+    },
+    "godmother_status": {
+     "value": "дивиа",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9568
+    }
+   },
+   "text": {
+    "baptism": "Тыяча восемьсотъ Семдесятъ Кр третьяго года Января ть тестаго дня въ Плуннянскомъ Р. К. Приходскомъ Костемъ Л стныемъ Викарнымъд Кс. Пацевичемъ окрещено дитя Именемъ Элеопора, со всгми обрядами Таинства.",
+    "parents": "итьянъ Анстона и Элеоноры урожденной Давевной Малевскихъ Закориныхъ Супруговъ очь радившаяся 18 73 года Января 26. дня в. деревни Олкснянахъсего Приихода.",
+    "godparents": "Воспріемикам боли: Крестьямъ Іозедъ Стунемисъ съ Эвого Гайлевпоюо дивиа"
+   }
+  },
+  {
+   "row_id": "0188_R2c",
+   "register_year": 1873,
+   "scan": 188,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/plunge-1827-1-22/processed/rows/0188_R2.jpg",
+   "split_from": "0188_R2",
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 1,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Пацевичемѣ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9744
+    },
+    "child_name": {
+     "value": "Антонъ-Павелѣ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9496
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9978
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": "Казоно внай БреФинскимкъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.6536,
+     "alt": {
+      "value": "Мнгала",
+      "by": "tagger",
+      "conf": 0.6536
+     }
+    },
+    "mother": {
+     "value": "сы",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9527
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 1,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9991
+    },
+    "birth_day": {
+     "value": 26,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9991
+    },
+    "village": {
+     "value": "Сурблякъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9942
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1873-01-26",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9991
+    },
+    "maiden_name": {
+     "value": "Казоно внай",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9891
+    },
+    "family_surname": {
+     "value": "БреФинскимкъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9876
+    },
+    "godfather": {
+     "value": "Анонъ Руйбиъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9973
+    },
+    "godmother": {
+     "value": "Анног",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9959
+    },
+    "godmother_status": {
+     "value": "Франца Мамвскаго Супругю",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9744
+    }
+   },
+   "text": {
+    "baptism": "Тылсяча восемьсотѣ семдесятѣ третьягь года Янва=и Анн ря двадцать восьмого дня ъ Плутянскомъ Р.К. Приходсмомъ Костемѣ Мемнымъ карнымъ Кс. Пацевичемѣ окрещенодитя именемъ Антонъ - Павелѣ совсгѣми обрядами таинства. -",
+    "parents": "Крестьянъ Мнгала сы урождето Казоно внай БреФинскимкъ Законных Супруго въ Сытниъ родившійся 1873. года Января 26днявъ деревни Сурблякъ, З днни нихъ Приіхожанъ. -",
+    "godparents": "Воспріемнкам бозли: Крестьямъ Анонъ Руйбиъ съсъ Анног Франца Мамвскаго Супругю. -"
    }
   },
   {
@@ -10609,40 +10874,28 @@
     "baptism_month": {
      "value": 3,
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9999,
-     "alt": {
-      "value": "00-31",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9999
     },
     "baptism_day": {
      "value": 31,
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9999,
-     "alt": {
-      "value": "00-31",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9999
     },
     "priest": {
      "value": "Пацевичемъ",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9747,
-     "alt": {
-      "value": "Пацевичемъ окріщено дитя Именемъ Констан тысо велнми орядами иства. Тыьяча восемсотъ семдеся т Кре петьягыгода Марта придцатъ перваго дня",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9755
     },
     "child_name": {
      "value": "Константы",
      "source": "model",
      "by": "tagger",
-     "conf": 0.9112,
+     "conf": 0.9926,
      "alt": {
-      "value": "Константысовелнмиорядамииства.ТыьячавосемсотъсемдесятКрепетьягыгодаМартапридцатъпервагоднявъПлунгянскомъР.К.При=КодскомъКостемѣМтнымъВикарлымърКсПацевичемъокрещенодитяИменемъАнга",
+      "value": "Константысовелнмиорядамииства",
       "by": "rules"
      }
     },
@@ -10672,7 +10925,7 @@
      "value": "Моники",
      "source": "model",
      "by": "both",
-     "conf": 0.9982
+     "conf": 0.9983
     },
     "sex": {
      "value": "M",
@@ -10683,80 +10936,214 @@
      "value": 3,
      "source": "model",
      "by": "both",
-     "conf": 0.9128
+     "conf": 0.9987
     },
     "birth_day": {
      "value": 31,
      "source": "model",
      "by": "both",
-     "conf": 0.9128
+     "conf": 0.9987
     },
     "village": {
-     "value": "Маросахъ",
+     "value": "Мкнянакъ",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9749,
-     "alt": {
-      "value": "Маросахъ сео При",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9843
     },
     "godparents": {
-     "value": "Крестьянъ Іозефѣ Рудисъ съ Эвого Казимержа Микшя супругог. Воспріемниками быми: Крестьянъ озедѣ Мешковкій съ Петронечею Мацпя Стряука супругою",
+     "value": "Крестьянъ Іозефѣ Рудисъ съ Эвого Казимержа Микшя супругог",
      "source": "model",
      "by": "rules"
     },
     "baptism_date": {
      "value": "1873-03-31",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9999,
-     "alt": {
-      "value": "00-31",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9999
     },
     "birth_date": {
      "value": "1873-03-31",
      "source": "model",
      "by": "both",
-     "conf": 0.9128
+     "conf": 0.9987
     },
     "maiden_name": {
      "value": "Ану жевной",
      "source": "model",
      "by": "both",
-     "conf": 0.9851
+     "conf": 0.9889
     },
     "family_surname": {
      "value": "Станковъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9204
+     "conf": 0.9875
     },
     "godfather": {
      "value": "Іозефѣ Рудисъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9975
+     "conf": 0.998
     },
     "godmother": {
      "value": "Эвого",
      "source": "model",
      "by": "both",
-     "conf": 0.8707
+     "conf": 0.9815
     },
     "godmother_status": {
      "value": "Казимержа Микшя супругог",
      "source": "model",
      "by": "both",
-     "conf": 0.8884
+     "conf": 0.9763
     }
    },
    "text": {
-    "baptism": "Теисяча восенсотъ семдесят К третья го года Марна тридцатьпервагоднявъ Плунгянскамъ Р. К. Приходеломъ Костемъ Мѣѣсмоммъ Викарнымъ Кс. Пацевичемъ окріщено дитя Именемъ Констан тысо велнми орядами иства. Тыьяча восемсотъ семдеся т Кре петьягыгода Марта придцатъ перваго дня въ Плунгянскомъ Р. К. При= К одскомъ Костемѣ Мтнымъ Викарлымъ р Кс Пацевичемъ окрещено дитя Именемъ Анга со всѣми обрядами Таииства. -",
-    "parents": "рестьянъ Франщиника и Моники урожденной Ану жевной Станковъ Закнныхъ Супругоъ Сиынѣѣ родивн я 1873 года Марта 31. дня въ дереви Мкнянакъсео Крихода. ствянъ Іозефа Бардары уръден ной Гымковный нюштовъ ЗакогсСупруговъ дачь одсышаяся 1873 гоМарта 31. дня деревн Маросахъ сео При",
-    "godparents": "Воспріемнками были: Крестьянъ Іозефѣ Рудисъ съ Эвого Казимержа Микшя супругог. Воспріемниками быми: Крестьянъ озедѣ Мешковкій съ Петронечею Мацпя Стряука супругою. -"
+    "baptism": "Теисяча восенсотъ семдесят К третья го года Марна тридцатьпервагоднявъ Плунгянскамъ Р. К. Приходеломъ Костемъ Мѣѣсмоммъ Викарнымъ Кс. Пацевичемъ окріщено дитя Именемъ Констан тысо велнми орядами иства.",
+    "parents": "рестьянъ Франщиника и Моники урожденной Ану жевной Станковъ Закнныхъ Супругоъ Сиынѣѣ родивн я 1873 года Марта 31. дня въ дереви Мкнянакъсео Крихода.",
+    "godparents": "Воспріемнками были: Крестьянъ Іозефѣ Рудисъ съ Эвого Казимержа Микшя супругог."
+   }
+  },
+  {
+   "row_id": "0194_R4b",
+   "register_year": 1873,
+   "scan": 194,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "validation",
+   "image": "data/plunge-1827-1-22/processed/rows/0194_R4.jpg",
+   "split_from": "0194_R4",
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 3,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "baptism_day": {
+     "value": 31,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "priest": {
+     "value": "р Кс Пацевичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.8393
+    },
+    "child_name": {
+     "value": "Анга",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9959
+    },
+    "estate": {
+     "value": "ствянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.996
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": "Гымковный нюштовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Іозефа",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9915
+    },
+    "mother": {
+     "value": "Бардары",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9902
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "village": {
+     "value": "Маросахъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9778
+    },
+    "godparents": {
+     "value": "Крестьянъ озедѣ Мешковкій съ Петронечею Мацпя Стряука супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1873-03-31",
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "maiden_name": {
+     "value": "Гымковный",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9918
+    },
+    "family_surname": {
+     "value": "нюштовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.979
+    },
+    "godfather": {
+     "value": "озедѣ Мешковкій",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9699
+    },
+    "godmother": {
+     "value": "Петронечею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9966
+    },
+    "godmother_status": {
+     "value": "Мацпя Стряука супругою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9756
+    },
+    "birth_month": {
+     "value": 3,
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9981
+    },
+    "birth_day": {
+     "value": 31,
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9981
+    },
+    "birth_date": {
+     "value": "1873-03-31",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9981
+    }
+   },
+   "text": {
+    "baptism": "Тыьяча восемсотъ семдеся т Кре петьягыгода Марта придцатъ перваго дня въ Плунгянскомъ Р. К. При= К одскомъ Костемѣ Мтнымъ Викарлымъ р Кс Пацевичемъ окрещено дитя Именемъ Анга со всѣми обрядами Таииства. -",
+    "parents": "ствянъ Іозефа Бардары уръден ной Гымковный нюштовъ ЗакогсСупруговъ дачь одсышаяся 1873 гоМарта 31. дня деревн Маросахъ сео При",
+    "godparents": "Воспріемниками быми: Крестьянъ озедѣ Мешковкій съ Петронечею Мацпя Стряука супругою. -"
    }
   },
   {
@@ -21689,24 +22076,26 @@
     "baptism_month": {
      "value": 7,
      "source": "model",
-     "by": "tagger",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 2,
+     "source": "model",
+     "by": "both",
      "conf": 0.9999
     },
     "priest": {
      "value": "Пацевичемъ",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9526,
-     "alt": {
-      "value": "Пацевочемъ",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9589
     },
     "child_name": {
      "value": "Гозеф",
      "source": "model",
      "by": "both",
-     "conf": 0.7523
+     "conf": 0.984
     },
     "estate": {
      "value": "Крестьянъ",
@@ -21734,7 +22123,7 @@
      "value": "Вероники",
      "source": "model",
      "by": "both",
-     "conf": 0.9978
+     "conf": 0.9981
     },
     "sex": {
      "value": "M",
@@ -21745,19 +22134,165 @@
      "value": 7,
      "source": "model",
      "by": "both",
-     "conf": 0.9483
+     "conf": 0.999
     },
     "birth_day": {
      "value": 2,
      "source": "model",
      "by": "both",
-     "conf": 0.9483
+     "conf": 0.999
+    },
+    "village": {
+     "value": "Нарвойшакѣ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.993,
+     "alt": {
+      "value": "ли Нарвойшакѣ",
+      "by": "rules"
+     }
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": "1873-07-02",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1873-07-02",
+     "source": "model",
+     "by": "both",
+     "conf": 0.999
+    },
+    "maiden_name": {
+     "value": "Венцѣовой",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9927
+    },
+    "family_surname": {
+     "value": "Саліовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9837
+    },
+    "godfather": {
+     "value": "Іозедъ Салисъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9974
+    },
+    "godmother": {
+     "value": "Анного Саліовтого",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.986
+    },
+    "godmother_status": {
+     "value": "дивицсга",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9963
+    }
+   },
+   "text": {
+    "baptism": "Тыссяча восемсотъсемдесятъо третьяго года Іоля второго ня въ Плунгянскомъ Р.К. прнходскомъ Костемѣ Лъ стнымъ Викарннымъ Кс. Пацевичемъ укрещего дитя Именемъ Гозефсо всѣми обрядами Таинетва.",
+    "parents": "Крестьянъ Іозефа и Вероники урпденной Венцѣовой Саліовъ Законныхъ Супррго въ Сыснородившійся 1873 гда Іюля 2 днявъ деревли Нарвойшакѣсего Прихо",
+    "godparents": "Воспріемникамъ бы: Крстьямъ Іозедъ Салисъ съ Анного Саліовтого дивицсга."
+   }
+  },
+  {
+   "row_id": "0202_R1b",
+   "register_year": 1873,
+   "scan": 202,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/plunge-1827-1-22/processed/rows/0202_R1.jpg",
+   "split_from": "0202_R1",
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 7,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 4,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Пацевочемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9736
+    },
+    "child_name": {
+     "value": "Іозефъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9858
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": "Поціовнои Дибуриса въ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Петра",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9961
+    },
+    "mother": {
+     "value": "Барбары",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9965
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 7,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9991
+    },
+    "birth_day": {
+     "value": 4,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9991
     },
     "village": {
      "value": "Гирконяхъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9786
+     "conf": 0.9803
     },
     "godparents": {
      "value": "Кретьятъ Іозедѣ Жутовнъ съ Катаржжиного Нарвойшевного дивицег",
@@ -21765,34 +22300,42 @@
      "by": "rules"
     },
     "baptism_date": {
-     "value": "1873-07-02",
+     "value": "1873-07-04",
      "source": "model",
-     "by": "tagger",
+     "by": "both",
      "conf": 0.9999
     },
     "birth_date": {
-     "value": "1873-07-02",
+     "value": "1873-07-04",
      "source": "model",
      "by": "both",
-     "conf": 0.9483
+     "conf": 0.9991
     },
     "maiden_name": {
-     "value": "Венцѣовой",
-     "source": "model",
-     "by": "both",
-     "conf": 0.9893
-    },
-    "family_surname": {
-     "value": "Саліовъ",
-     "source": "model",
-     "by": "both",
-     "conf": 0.8995
-    },
-    "godfather": {
-     "value": "Іозедъ Салисъ",
+     "value": "Поціовнои",
      "source": "model",
      "by": "tagger",
-     "conf": 0.9951,
+     "conf": 0.99,
+     "alt": {
+      "value": "Поціовнои Дибуриса",
+      "by": "rules"
+     }
+    },
+    "family_surname": {
+     "value": "Дибуриса въ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.732,
+     "alt": {
+      "value": "въ",
+      "by": "rules"
+     }
+    },
+    "godfather": {
+     "value": "Іозедѣ Жутовнъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9975,
      "alt": {
       "value": "Кретьятъ Іозедѣ Жутовнъ",
       "by": "rules"
@@ -21801,31 +22344,20 @@
     "godmother": {
      "value": "Катаржжиного Нарвойшевного",
      "source": "model",
-     "by": "rules",
-     "conf": 0.7407,
-     "alt": {
-      "value": "Анного Саліовтого",
-      "by": "tagger",
-      "conf": 0.7407
-     }
+     "by": "both",
+     "conf": 0.9769
     },
     "godmother_status": {
      "value": "дивицег",
      "source": "model",
      "by": "both",
-     "conf": 0.9695
-    },
-    "baptism_day": {
-     "value": 2,
-     "source": "model",
-     "by": "tagger",
-     "conf": 0.9999
+     "conf": 0.9992
     }
    },
    "text": {
-    "baptism": "Тыссяча восемсотъсемдесятъо третьяго года Іоля второго ня въ Плунгянскомъ Р.К. прнходскомъ Костемѣ Лъ стнымъ Викарннымъ Кс. Пацевичемъ укрещего дитя Именемъ Гозефсо всѣми обрядами Таинетва. сяча восемсотъ семдесятъ третьяго года Іюля четвертаго дня въ Плунянскомъ Р.К. Приодскомъ Костемъ Мтѣсмнмымъ Викарнымъ Кс. Пацевочемъ окрещено детя Именемъ Іозефъ со веѣми обродами Таинства. -",
-    "parents": "Крестьянъ Іозефа и Вероники урпденной Венцѣовой Саліовъ Законныхъ Супррго въ Сыснородившійся 1873 гда Іюля 2 днявъ деревли Нарвойшакѣсего ПрихоКрестьянъ Петра и Барбары урожден ной Поціовнои Дибуриса въ Заком ныхъ Супруго въ Сыннъ родшвмійся 1873 года Іюля 4. днявъ деревни Гирконяхъ сего Прихода. -",
-    "godparents": "Воспріемникамъ бы: Крстьямъ Іозедъ Салисъ съ Анного Саліовтого дивицсга. Воспріемниками были: Кретьятъ Іозедѣ Жутовнъ съ Катаржжиного Нарвойшевного дивицег. -"
+    "baptism": "сяча восемсотъ семдесятъ третьяго года Іюля четвертаго дня въ Плунянскомъ Р.К. Приодскомъ Костемъ Мтѣсмнмымъ Викарнымъ Кс. Пацевочемъ окрещено детя Именемъ Іозефъ со веѣми обродами Таинства. -",
+    "parents": "Крестьянъ Петра и Барбары урожден ной Поціовнои Дибуриса въ Заком ныхъ Супруго въ Сыннъ родшвмійся 1873 года Іюля 4. днявъ деревни Гирконяхъ сего Прихода. -",
+    "godparents": "Воспріемниками были: Кретьятъ Іозедѣ Жутовнъ съ Катаржжиного Нарвойшевного дивицег. -"
    }
   },
   {
@@ -21999,13 +22531,13 @@
      "value": "Пацевичемъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9636
+     "conf": 0.9671
     },
     "child_name": {
      "value": "Антони",
      "source": "model",
      "by": "both",
-     "conf": 0.9432
+     "conf": 0.9964
     },
     "estate": {
      "value": "Крестьянъ",
@@ -22040,7 +22572,7 @@
      "conf": 0.9977
     },
     "sex": {
-     "value": "F",
+     "value": "M",
      "source": "model",
      "by": "rules"
     },
@@ -22048,23 +22580,19 @@
      "value": 7,
      "source": "model",
      "by": "both",
-     "conf": 0.9976
+     "conf": 0.9992
     },
     "birth_day": {
      "value": 8,
      "source": "model",
      "by": "both",
-     "conf": 0.9976
+     "conf": 0.9992
     },
     "village": {
-     "value": "Пакершноя",
+     "value": "Нарвойтшакъ",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9913,
-     "alt": {
-      "value": "Нарвойтшакъ",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.988
     },
     "godparents": {
      "value": null,
@@ -22081,7 +22609,7 @@
      "value": "1873-07-08",
      "source": "model",
      "by": "both",
-     "conf": 0.9976
+     "conf": 0.9992
     },
     "maiden_name": {
      "value": "Бертовскай",
@@ -22093,36 +22621,175 @@
      "value": "Прыціовъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9897
+     "conf": 0.9898
     },
     "godfather": {
      "value": "Антонъ Гусцгосъ",
      "source": "model",
      "by": "tagger",
-     "conf": 0.9954
+     "conf": 0.9971
     },
     "godmother": {
      "value": "Констанциго",
      "source": "model",
      "by": "tagger",
-     "conf": 0.9327
+     "conf": 0.9892
     },
     "godmother_status": {
-     "value": null,
+     "value": "Іозефа Ивлима супругог",
      "source": "model",
-     "by": "none",
-     "conf": 0.6931,
-     "alt": {
-      "value": "Антона Нармонта супру гою",
-      "by": "tagger",
-      "conf": 0.6931
-     }
+     "by": "tagger",
+     "conf": 0.9652
     }
    },
    "text": {
-    "baptism": "Тысяча восемсотъ семдесятъ третьцао года Іюля восьмагоднявъ Плунгянскомъ Р. К. Приходскомъ Костемъ мъстнымъ Викарнымъ КсПацевичемъ окрещено дитя Именемъ Антони со всѣми обрядами Таинства. -дасемдесятъ третьяго гада Іюля восьмагодня въ Плунгянскомъ Р. К. Приодакомъ Костемъ Лнѣстнымъ Викарнымъ Кс. Пацевичемъ окрещепо дитя Именемъ Д.оЕнееля со всѣм обрядами Таинства. -",
-    "parents": "Крестьянъ Доминиса Вос и Магдамныурожденрай Бертовскай Прыціовъ Законнывъ Супруго въ Сытъ родившійся 1873 годаІюля 8. дня въ деревни Нарвойтшакъ сего Прико Крестьянки Ан-ны Тамемовны нцаконнорож денная дочь родившаяся 1873 года Іюля 6. днявъ деревни Пакершноя сего Прихода. -",
-    "godparents": "пріемниками бым: Крестьятъ Антонъ Гусцгосъ ъ Констанциго Іозефа Ивлима супругог. Воспріемнскамм бым: Крестьятиъ фращиекъ Войткевнчъ съ Петронелего Антона Нармонта супру гою. -"
+    "baptism": "Тысяча восемсотъ семдесятъ третьцао года Іюля восьмагоднявъ Плунгянскомъ Р. К. Приходскомъ Костемъ мъстнымъ Викарнымъ КсПацевичемъ окрещено дитя Именемъ Антони со всѣми обрядами Таинства. -да",
+    "parents": "Крестьянъ Доминиса Вос и Магдамныурожденрай Бертовскай Прыціовъ Законнывъ Супруго въ Сытъ родившійся 1873 годаІюля 8. дня въ деревни Нарвойтшакъ сего Прико",
+    "godparents": "пріемниками бым: Крестьятъ Антонъ Гусцгосъ ъ Констанциго Іозефа Ивлима супругог."
+   }
+  },
+  {
+   "row_id": "0202_R4b",
+   "register_year": 1873,
+   "scan": 202,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/plunge-1827-1-22/processed/rows/0202_R4.jpg",
+   "split_from": "0202_R4",
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 7,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 8,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Пацевичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9742
+    },
+    "child_name": {
+     "value": "Д.оЕнееля",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9904
+    },
+    "estate": {
+     "value": "Крестьянки",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 7,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9986
+    },
+    "birth_day": {
+     "value": 6,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9986
+    },
+    "village": {
+     "value": "Пакершноя",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9925
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": "1873-07-08",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1873-07-06",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9986
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.7483,
+     "alt": {
+      "value": "Ан-ныТамемовны",
+      "by": "tagger",
+      "conf": 0.7483
+     }
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godfather": {
+     "value": "фращиекъ Войткевнчъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9967
+    },
+    "godmother": {
+     "value": "Петронелего",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9938
+    },
+    "godmother_status": {
+     "value": "Антона Нармонта супру гою",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9622
+    }
+   },
+   "text": {
+    "baptism": "семдесятъ третьяго гада Іюля восьмагодня въ Плунгянскомъ Р. К. Приодакомъ Костемъ Лнѣстнымъ Викарнымъ Кс. Пацевичемъ окрещепо дитя Именемъ Д.оЕнееля со всѣм обрядами Таинства. -",
+    "parents": "Крестьянки Ан-ны Тамемовны нцаконнорож денная дочь родившаяся 1873 года Іюля 6. днявъ деревни Пакершноя сего Прихода. -",
+    "godparents": "Воспріемнскамм бым: Крестьятиъ фращиекъ Войткевнчъ съ Петронелего Антона Нармонта супру гою. -"
    }
   },
   {
@@ -22584,9 +23251,15 @@
      "by": "none"
     },
     "child_name": {
-     "value": "Наотоямеммъ",
+     "value": "ГесрійосомиобрядамиТаииства",
      "source": "model",
-     "by": "rules"
+     "by": "rules",
+     "conf": 0.7515,
+     "alt": {
+      "value": "Гесрі",
+      "by": "tagger",
+      "conf": 0.7515
+     }
     },
     "estate": {
      "value": "Крстьянъ",
@@ -22616,6 +23289,12 @@
      "by": "both",
      "conf": 0.9983
     },
+    "village": {
+     "value": "Годанахъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9887
+    },
     "godparents": {
      "value": "Крестьямъ Янъ Пакальнннкисъ сКляроо Франциика Маценя супругою",
      "source": "model",
@@ -22631,18 +23310,13 @@
      "value": "Гусібисовай",
      "source": "model",
      "by": "both",
-     "conf": 0.9965
+     "conf": 0.9963
     },
     "family_surname": {
      "value": "Пакальншшскіовъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9875
-    },
-    "village": {
-     "value": null,
-     "source": "model",
-     "by": "none"
+     "conf": 0.9898
     },
     "godfather": {
      "value": "Янъ Пакальнннкисъ",
@@ -22667,19 +23341,27 @@
      "conf": 0.9566
     },
     "birth_month": {
-     "value": null,
+     "value": 7,
      "source": "model",
-     "by": "none"
+     "by": "tagger",
+     "conf": 0.9329
     },
     "birth_day": {
-     "value": null,
+     "value": 15,
      "source": "model",
-     "by": "none"
+     "by": "tagger",
+     "conf": 0.9329
+    },
+    "birth_date": {
+     "value": "1873-07-15",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9329
     }
    },
    "text": {
-    "baptism": "Тысяча восемсотъсемдесятъ третьяо года Ірля шестынад сатаго днявъ Плутянскомъ Р.К. Приходскомъ Космемъ мѣсмнѣмъ Наотоямеммъ",
-    "parents": "Крстьянъ Антока и Антымкн урожден Гусібисовай Пакальншшскіовъ занонныхъ супруговъ",
+    "baptism": "Тысяча восемсотъсемдесятъ третьяо года Ірля шестынад сатаго днявъ Плутянскомъ Р.К. Приходскомъ Космемъ мѣсмнѣмъ Наотоямеммъ тя Иминемъ Гесрійосо ми обрядами Таииства.",
+    "parents": "Крстьянъ Антока и Антымкн урожден Гусібисовай Пакальншшскіовъ занонныхъ супруговъ года Іюля 15 дня въде ревни Годанахъ его Прихода.",
     "godparents": "Воспріемнисками были: Крестьямъ Янъ Пакальнннкисъ сКляроо Франциика Маценя супругою. -"
    }
   },
@@ -22700,34 +23382,35 @@
      "value": 6,
      "source": "model",
      "by": "both",
-     "conf": 0.9139
+     "conf": 0.9999
     },
     "baptism_day": {
      "value": 17,
      "source": "model",
      "by": "both",
-     "conf": 0.9139
+     "conf": 0.9999
     },
     "priest": {
      "value": "Па-ичемъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9535
+     "conf": 0.9706
     },
     "child_name": {
      "value": "Резалля",
      "source": "model",
      "by": "tagger",
-     "conf": 0.9977,
+     "conf": 0.9979,
      "alt": {
       "value": "Резаллясовеѣлыиди",
       "by": "rules"
      }
     },
     "estate": {
-     "value": "года",
+     "value": "тьянъ",
      "source": "model",
-     "by": "rules"
+     "by": "both",
+     "conf": 0.9974
     },
     "township": {
      "value": null,
@@ -22747,30 +23430,20 @@
     "birth_month": {
      "value": 7,
      "source": "model",
-     "by": "rules",
-     "conf": 0.9634,
-     "alt": {
-      "value": "07-15",
-      "by": "tagger",
-      "conf": 0.9634
-     }
+     "by": "both",
+     "conf": 0.9234
     },
     "birth_day": {
      "value": 17,
      "source": "model",
-     "by": "rules",
-     "conf": 0.9634,
-     "alt": {
-      "value": "07-15",
-      "by": "tagger",
-      "conf": 0.9634
-     }
+     "by": "both",
+     "conf": 0.9234
     },
     "village": {
-     "value": "Годанахъ",
+     "value": "Пель",
      "source": "model",
      "by": "both",
-     "conf": 0.9014
+     "conf": 0.9882
     },
     "godparents": {
      "value": "Крестьянъ Янъ Юреисѣсъ омицрлсго Лика ерггота супрусою",
@@ -22781,23 +23454,19 @@
      "value": "1873-06-17",
      "source": "model",
      "by": "both",
-     "conf": 0.9139
+     "conf": 0.9999
     },
     "birth_date": {
      "value": "1872-07-17",
      "source": "model",
-     "by": "rules",
-     "conf": 0.9634,
-     "alt": {
-      "value": "07-15",
-      "by": "tagger",
-      "conf": 0.9634
-     }
+     "by": "both",
+     "conf": 0.9234
     },
     "father": {
-     "value": null,
+     "value": "Домннннка",
      "source": "model",
-     "by": "none"
+     "by": "tagger",
+     "conf": 0.9726
     },
     "mother": {
      "value": null,
@@ -22805,14 +23474,16 @@
      "by": "none"
     },
     "maiden_name": {
-     "value": null,
+     "value": "Кавецкол",
      "source": "model",
-     "by": "none"
+     "by": "tagger",
+     "conf": 0.9796
     },
     "family_surname": {
-     "value": null,
+     "value": "Пун",
      "source": "model",
-     "by": "none"
+     "by": "tagger",
+     "conf": 0.8895
     },
     "godfather": {
      "value": "Янъ Юреисѣсъ",
@@ -22839,12 +23510,12 @@
      "value": "ерггота супрусою",
      "source": "model",
      "by": "tagger",
-     "conf": 0.8497
+     "conf": 0.8498
     }
    },
    "text": {
-    "baptism": "тя Иминемъ Гесрійосо ми обрядами Таииства. семсотъ семдесятъ пстьяго года Іюмя семнадкамаго дня въ Пллунгянскомъ Р.К-Пниходскомъ Костемѣ мъ - шговъ мнымъ Викарнымъ Кс. Па-ичемъ окрещено дитя именемъ Резалля со веѣлыи ди",
-    "parents": "года Іюля 15 дня въде ревни Годанахъ его Прихода. тьянъ Домннннка Во уражденКавецкол ПунЗанонныхъ Сущгоъ дочьродивиаяся 1873 года Іюл 17. до мѣ деревни Пель-",
+    "baptism": "семсотъ семдесятъ пстьяго года Іюмя семнадкамаго дня въ Пллунгянскомъ Р.К-Пниходскомъ Костемѣ мъ - шговъ мнымъ Викарнымъ Кс. Па-ичемъ окрещено дитя именемъ Резалля со веѣлыи ди",
+    "parents": "тьянъ Домннннка Во уражденКавецкол ПунЗанонныхъ Сущгоъ дочьродивиаяся 1873 года Іюл 17. до мѣ деревни Пель-",
     "godparents": "спріемникаи были Крестьянъ Янъ Юреисѣсъ омицрлсго Лика ерггота супрусою. -"
    }
   },
@@ -30243,13 +30914,13 @@
      "value": "Пацевичемъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9727
+     "conf": 0.9739
     },
     "child_name": {
      "value": "Францишскъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9689
+     "conf": 0.998
     },
     "estate": {
      "value": "Крестьянъ",
@@ -30277,7 +30948,7 @@
      "value": "Анны",
      "source": "model",
      "by": "both",
-     "conf": 0.9984
+     "conf": 0.9985
     },
     "sex": {
      "value": "M",
@@ -30288,26 +30959,22 @@
      "value": 8,
      "source": "model",
      "by": "both",
-     "conf": 0.9683
+     "conf": 0.9991
     },
     "birth_day": {
      "value": 30,
      "source": "model",
      "by": "both",
-     "conf": 0.9683
+     "conf": 0.9991
     },
     "village": {
-     "value": "Нугарях",
+     "value": "Юдейкохъ",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9894,
-     "alt": {
-      "value": "Юдейкохъ",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9835
     },
     "godparents": {
-     "value": "Крестьятъ франциекъ Андрунка съ Русого Гѣднвдового вдового. тоже. Воспріемниками были: Крестьямъ Антоній Кнош та съ Барборого Адама Кношта женою",
+     "value": "Кретьятъ Францимекъ Стончгосъ съ Маріянного Винцентег Стончгоса супругого",
      "source": "model",
      "by": "rules"
     },
@@ -30321,57 +30988,325 @@
      "value": "1873-08-30",
      "source": "model",
      "by": "both",
-     "conf": 0.9683
+     "conf": 0.9991
     },
     "maiden_name": {
      "value": "урбоповнай",
      "source": "model",
      "by": "both",
-     "conf": 0.9636
+     "conf": 0.9725
     },
     "family_surname": {
      "value": "Стонловъ",
      "source": "model",
      "by": "both",
-     "conf": 0.8581
+     "conf": 0.9499
     },
     "godfather": {
      "value": "Францимекъ Стончгосъ",
      "source": "model",
      "by": "tagger",
-     "conf": 0.9941,
+     "conf": 0.9967,
      "alt": {
-      "value": "франциекъ Андрунка",
+      "value": "Кретьятъ Францимекъ Стончгосъ",
       "by": "rules"
      }
     },
     "godmother": {
-     "value": "Русого",
+     "value": "Маріянного",
      "source": "model",
-     "by": "rules",
-     "conf": 0.5991,
-     "alt": {
-      "value": "Маріянно",
-      "by": "tagger",
-      "conf": 0.5991
-     }
+     "by": "both",
+     "conf": 0.9762
     },
     "godmother_status": {
-     "value": "Гѣднвдового вдового. тоже. Воспріемниками были: Крестьямъ Антоній Кнош та съ Барборого Адама Кношта женою",
+     "value": "Винцентег Стончгоса супругого",
      "source": "model",
-     "by": "rules",
-     "conf": 0.7423,
-     "alt": {
-      "value": "чгоса супругого",
-      "by": "tagger",
-      "conf": 0.7423
-     }
+     "by": "both",
+     "conf": 0.9523
     }
    },
    "text": {
-    "baptism": "Тысяча во семсотъ семдесятъ третьягогода. Августа тридцать перваго днявъ Плунгянскомъ Р. К. Прикодскомъ Костемъ Мѣ стнымъ Викарнымъ Кс. Пацевичемъ окрещено дитя Именемъ Францишскъ со всѣми одрядаи таинства. Тысяга восемсотъ семдесяиъ третьяго года Августа трид цать перваго дня въ Плутянокомъ Р.К. Приходскомъ Костелѣ Мѣснтымъ Викарнымъ Кс. Паще виемъ скреще но дитя Именемъ Баргара со всѣми обрядами Таинства. Мѣсянъ. висяга восемсотъсемдесятъ Кр третьяго года Сентября перваго дня въ Плунгянскоммъ Р. К. Приходскомъ костемъ Мѣсттымъ Висартымъ Кс. Пацевичемъ окрещено деия Или немъ Антоній со вснѣми обрядами Таиня тва",
-    "parents": "Крестьянъ Доминиски и Анны урожденной урбоповнай Стонловъ Закомныхъ Супруговъ Сынъ родившіся 1873 года Августа 30. дня въ деревни Юдейкохъ сего Прихода. Крестьянъ Яна и Барбарыурожденнаой Василевскои Петрутисовъ Законыхъ Супгуго въ дочь роди вшаяся 1873 года Авгу ста 30. дня въ деревии Мншиянанъ сего Прихода. Сентябръ. естьянъ Іозефа и Маріяны пурожддинай Матутівнаи Шленетіовъ Законныкъ Супруго бъ Сытъ родившіййся 1873 г ода Сентября днявъ деревни Нугаряхзеего Прихода. -",
-    "godparents": "Воспріемникамми быми: Кретьятъ Францимекъ Стончгосъ съ Маріянного Винцентег Стончгоса супругого. Воспріемнниками были: Крестьятъ франциекъ Андрунка съ Русого Гѣднвдового вдового. тоже. Воспріемниками были: Крестьямъ Антоній Кнош та съ Барборого Адама Кношта женою. -"
+    "baptism": "Тысяча во семсотъ семдесятъ третьягогода. Августа тридцать перваго днявъ Плунгянскомъ Р. К. Прикодскомъ Костемъ Мѣ стнымъ Викарнымъ Кс. Пацевичемъ окрещено дитя Именемъ Францишскъ со всѣми одрядаи таинства.",
+    "parents": "Крестьянъ Доминиски и Анны урожденной урбоповнай Стонловъ Закомныхъ Супруговъ Сынъ родившіся 1873 года Августа 30. дня въ деревни Юдейкохъ сего Прихода.",
+    "godparents": "Воспріемникамми быми: Кретьятъ Францимекъ Стончгосъ съ Маріянного Винцентег Стончгоса супругого."
+   }
+  },
+  {
+   "row_id": "0208_R1b",
+   "register_year": 1873,
+   "scan": 208,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/plunge-1827-1-22/processed/rows/0208_R1.jpg",
+   "split_from": "0208_R1",
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 8,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "baptism_day": {
+     "value": 31,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "priest": {
+     "value": "Паще виемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9704
+    },
+    "child_name": {
+     "value": "Баргара",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9985
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9753
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": "Василевскои Петрутисовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Яна",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9385
+    },
+    "mother": {
+     "value": "Барбары",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9956
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 8,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9991
+    },
+    "birth_day": {
+     "value": 30,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9991
+    },
+    "village": {
+     "value": "Мншиянанъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.989
+    },
+    "godparents": {
+     "value": "Крестьятъ франциекъ Андрунка съ Русого Гѣднвдового вдового. тоже",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1873-08-31",
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "birth_date": {
+     "value": "1873-08-30",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9991
+    },
+    "maiden_name": {
+     "value": "Василевскои",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9951
+    },
+    "family_surname": {
+     "value": "Петрутисовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9894
+    },
+    "godfather": {
+     "value": "франциекъ Андрунка",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9977
+    },
+    "godmother": {
+     "value": "Русого Гѣднвдового",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9732
+    },
+    "godmother_status": {
+     "value": "вдового",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9946
+    }
+   },
+   "text": {
+    "baptism": "Тысяга восемсотъ семдесяиъ третьяго года Августа трид цать перваго дня въ Плутянокомъ Р.К. Приходскомъ Костелѣ Мѣснтымъ Викарнымъ Кс. Паще виемъ скреще но дитя Именемъ Баргара со всѣми обрядами Таинства. Мѣсянъ.",
+    "parents": "Крестьянъ Яна и Барбарыурожденнаой Василевскои Петрутисовъ Законыхъ Супгуго въ дочь роди вшаяся 1873 года Авгу ста 30. дня въ деревии Мншиянанъ сего Прихода. Сентябръ.",
+    "godparents": "Воспріемнниками были: Крестьятъ франциекъ Андрунка съ Русого Гѣднвдового вдового. тоже."
+   }
+  },
+  {
+   "row_id": "0208_R1c",
+   "register_year": 1873,
+   "scan": 208,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/plunge-1827-1-22/processed/rows/0208_R1.jpg",
+   "split_from": "0208_R1",
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 9,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 1,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Пацевичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9707
+    },
+    "child_name": {
+     "value": "Антоній",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9968
+    },
+    "estate": {
+     "value": "естьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9997
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": "Матутівнаи Шленетіовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Іозефа",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9971
+    },
+    "mother": {
+     "value": "Маріяны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9987
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "village": {
+     "value": "Нугарях",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9918
+    },
+    "godparents": {
+     "value": "Крестьямъ Антоній Кнош та съ Барборого Адама Кношта женою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1873-09-01",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "maiden_name": {
+     "value": "Матутівнаи",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9924
+    },
+    "family_surname": {
+     "value": "Шленетіовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9884
+    },
+    "godfather": {
+     "value": "Антоній Кнош та",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9956
+    },
+    "godmother": {
+     "value": "Барборого",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9922
+    },
+    "godmother_status": {
+     "value": "Адама Кношта женою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9577
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9987
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9987
+    }
+   },
+   "text": {
+    "baptism": "висяга восемсотъсемдесятъ Кр третьяго года Сентября перваго дня въ Плунгянскоммъ Р. К. Приходскомъ костемъ Мѣсттымъ Висартымъ Кс. Пацевичемъ окрещено деия Или немъ Антоній со вснѣми обрядами Таиня тва",
+    "parents": "естьянъ Іозефа и Маріяны пурожддинай Матутівнаи Шленетіовъ Законныкъ Супруго бъ Сытъ родившіййся 1873 г ода Сентября днявъ деревни Нугаряхзеего Прихода. -",
+    "godparents": "Воспріемниками были: Крестьямъ Антоній Кнош та съ Барборого Адама Кношта женою. -"
    }
   },
   {

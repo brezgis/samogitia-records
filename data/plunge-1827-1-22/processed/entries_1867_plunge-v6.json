@@ -28,6 +28,125 @@
    "heading": null,
    "heading_month": null,
    "fields": {
+    "priest": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "child_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "estate": {
+     "value": "Ноябрь.",
+     "source": "model",
+     "by": "both",
+     "conf": 0.7791
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9985
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "village": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9985
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9985
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    }
+   },
+   "text": {
+    "baptism": "васемсотъ шесть Мѣсяцъ",
+    "parents": "Ноябрь.",
+    "godparents": ""
+   }
+  },
+  {
+   "row_id": "0003_L1b",
+   "register_year": 1867,
+   "scan": 3,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/plunge-1827-1-22/processed/rows/0003_L1.jpg",
+   "split_from": "0003_L1",
+   "heading": null,
+   "heading_month": null,
+   "fields": {
     "baptism_month": {
      "value": 11,
      "source": "model",
@@ -44,7 +163,7 @@
      "value": "Монепрдамъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9717
+     "conf": 0.9715
     },
     "child_name": {
      "value": "Янъ",
@@ -53,10 +172,10 @@
      "conf": 0.9936
     },
     "estate": {
-     "value": "Ноябрь.",
+     "value": "Крестьянъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9989
+     "conf": 1.0
     },
     "township": {
      "value": null,
@@ -72,13 +191,13 @@
      "value": "Антяна",
      "source": "model",
      "by": "both",
-     "conf": 0.996
+     "conf": 0.9964
     },
     "mother": {
      "value": "Петранеми",
      "source": "model",
      "by": "both",
-     "conf": 0.9976
+     "conf": 0.9973
     },
     "sex": {
      "value": "M",
@@ -128,7 +247,7 @@
      "value": "Мерчевска",
      "source": "model",
      "by": "both",
-     "conf": 0.9964
+     "conf": 0.9962
     },
     "family_surname": {
      "value": "Кведеравъ",
@@ -155,8 +274,8 @@
     }
    },
    "text": {
-    "baptism": "васемсотъ шесть Мѣсяцъ Тисяна воссмсотъ местьжесятъ седьмаго года Наября первага дѣя въ Плунгянскомъ р.К. приходскамъ Костелѣ мѣстнымъ Кс Монепрдамъ акрещене дитя именемъ Янъ са всѣми обрядами Таинства. -",
-    "parents": "Ноябрь. Крестьянъ Антяна и Петранеми урожденной Мерчевска Кведеравъ законныцхъ суру гавъ сынъ радившімъ ся сего 1867. гоа No ября 1. дня въ черевкѣ Іаданахъ сего прихада. -",
+    "baptism": "Тисяна воссмсотъ местьжесятъ седьмаго года Наября первага дѣя въ Плунгянскомъ р.К. приходскамъ Костелѣ мѣстнымъ Кс Монепрдамъ акрещене дитя именемъ Янъ са всѣми обрядами Таинства. -",
+    "parents": "Крестьянъ Антяна и Петранеми урожденной Мерчевска Кведеравъ законныцхъ суру гавъ сынъ радившімъ ся сего 1867. гоа No ября 1. дня въ черевкѣ Іаданахъ сего прихада. -",
     "godparents": "Васпріемника ми были: Юзеф Пакалынишкиъ съ Барбараг Зяуинваю.-"
    }
   },

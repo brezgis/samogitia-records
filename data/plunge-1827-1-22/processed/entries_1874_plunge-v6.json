@@ -4134,20 +4134,16 @@
     "priest": {
      "value": "Пацевючемъ",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9739,
-     "alt": {
-      "value": "Пацевючемъ окресцени детня Имченемъ Казимуга со велм обрядамъ Танъты. Тылсяча восеммсоъ семдесятъ сетвернаго года феврамъ ва дцать нерваго дии",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9743
     },
     "child_name": {
      "value": "Казимуга",
      "source": "model",
      "by": "tagger",
-     "conf": 0.9451,
+     "conf": 0.9977,
      "alt": {
-      "value": "КазимугасовелмобрядамъТанъты.Тылсячавосемм",
+      "value": "КазимугасовелмобрядамъТанъты",
       "by": "rules"
      }
     },
@@ -4163,32 +4159,12 @@
      "by": "none"
     },
     "maiden_and_surname": {
-     "value": "Сымаитевной Кукульскихъ",
+     "value": null,
      "source": "model",
-     "by": "rules"
-    },
-    "father": {
-     "value": "Юліанао",
-     "source": "model",
-     "by": "tagger",
-     "conf": 0.977,
-     "alt": {
-      "value": "Михала",
-      "by": "rules"
-     }
-    },
-    "mother": {
-     "value": "Анны",
-     "source": "model",
-     "by": "tagger",
-     "conf": 0.9864,
-     "alt": {
-      "value": "Петронем",
-      "by": "rules"
-     }
+     "by": "none"
     },
     "sex": {
-     "value": "M",
+     "value": "F",
      "source": "model",
      "by": "rules"
     },
@@ -4196,19 +4172,23 @@
      "value": 2,
      "source": "model",
      "by": "both",
-     "conf": 0.9409
+     "conf": 0.9988
     },
     "birth_day": {
      "value": 17,
      "source": "model",
      "by": "both",
-     "conf": 0.9409
+     "conf": 0.9988
     },
     "village": {
-     "value": "Нарвайтахъ",
+     "value": "Мерксѣѣляхъ",
      "source": "model",
-     "by": "both",
-     "conf": 0.9746
+     "by": "tagger",
+     "conf": 0.9782,
+     "alt": {
+      "value": "шъ Мерксѣѣляхъ",
+      "by": "rules"
+     }
     },
     "godparents": {
      "value": null,
@@ -4225,61 +4205,197 @@
      "value": "1874-02-17",
      "source": "model",
      "by": "both",
-     "conf": 0.9409
+     "conf": 0.9988
+    },
+    "father": {
+     "value": "Юліанао",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9774
+    },
+    "mother": {
+     "value": "Анны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9876
     },
     "maiden_name": {
      "value": "Бертамевнои",
      "source": "model",
      "by": "tagger",
-     "conf": 0.9898,
-     "alt": {
-      "value": "Сымаитевной",
-      "by": "rules"
-     }
+     "conf": 0.9924
     },
     "family_surname": {
      "value": "Михало вскихъ",
      "source": "model",
      "by": "tagger",
-     "conf": 0.8264,
-     "alt": {
-      "value": "Кукульскихъ",
-      "by": "rules"
-     }
+     "conf": 0.9036
     },
     "godfather": {
      "value": "Казимеръ Мшковскій",
      "source": "model",
      "by": "tagger",
-     "conf": 0.9966
+     "conf": 0.9973
     },
     "godmother": {
-     "value": null,
+     "value": "Маріянного Берта ше вного",
      "source": "model",
-     "by": "none",
-     "conf": 0.7855,
-     "alt": {
-      "value": "Маріянного Берта ше вног",
-      "by": "tagger",
-      "conf": 0.7855
-     }
+     "by": "tagger",
+     "conf": 0.9587
     },
     "godmother_status": {
-     "value": null,
+     "value": "дѣвицею",
      "source": "model",
-     "by": "none",
-     "conf": 0.4949,
-     "alt": {
-      "value": "Гуда супруюою",
-      "by": "tagger",
-      "conf": 0.4949
-     }
+     "by": "tagger",
+     "conf": 0.9993
     }
    },
    "text": {
-    "baptism": "Тылсяча восемсотъсемдесятъ четвертаго года февраля семнадяатаго днявъ Плунгянскомъ Р. К. Приходекамъ Костемѣ МѣсмнымъВикарнымъ Кс Пацевючемъ окресцени детня Имченемъ Казимуга со велм обрядамъ Танъты. Тылсяча восеммсоъ семдесятъ сетвернаго года феврамъ ва дцать нерваго дии въ Плутянскомъ Р. К. Прикодскомъ Костелѣ Мстнымъ Викарнымъ Кс. Пацевичемъ окрещено дитя Мменемъ Павемъ со вепми обрядами Таимства. -",
-    "parents": "престьянъ Юліанао Анны уреждснтам Бертамевнои Михало вскихъ Законныжъ Супрусовъ дочь родившая ся 1874 годафе раля 17 днявъ деревшъ Мерксѣѣляхъ сего Прихого. Крестьямъ Михала Во и Петронемурож осной Сымаитевной Кукульскихъ Законныхтъ Супугуго ъ Сынгъ родившіе ся 1874 годафеврамя 2о. дня в деревнѣ Нарвайтахъ сего Прихода- -",
-    "godparents": "Воспріемнескамъ бысм: Крестьято Казимеръ Мшковскійсъ Маріянного Берта ше вного дѣвицею. спуріемникамии босми КросмьянаъПавелъ Стоннисъ съ Анного Юзеда Гуда супруюою. -"
+    "baptism": "Тылсяча восемсотъсемдесятъ четвертаго года февраля семнадяатаго днявъ Плунгянскомъ Р. К. Приходекамъ Костемѣ МѣсмнымъВикарнымъ Кс Пацевючемъ окресцени детня Имченемъ Казимуга со велм обрядамъ Танъты.",
+    "parents": "престьянъ Юліанао Анны уреждснтам Бертамевнои Михало вскихъ Законныжъ Супрусовъ дочь родившая ся 1874 годафе раля 17 днявъ деревшъ Мерксѣѣляхъ сего Прихого.",
+    "godparents": "Воспріемнескамъ бысм: Крестьято Казимеръ Мшковскійсъ Маріянного Берта ше вного дѣвицею."
+   }
+  },
+  {
+   "row_id": "0222_R1b",
+   "register_year": 1874,
+   "scan": 222,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/plunge-1827-1-22/processed/rows/0222_R1.jpg",
+   "split_from": "0222_R1",
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 2,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9914
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9914
+    },
+    "priest": {
+     "value": "Пацевичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9729
+    },
+    "child_name": {
+     "value": "Павемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9971
+    },
+    "estate": {
+     "value": "Крестьямъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": "Сымаитевной Кукульскихъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Михала",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9969
+    },
+    "mother": {
+     "value": "Петронем",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9958
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 2,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9987
+    },
+    "birth_day": {
+     "value": 2,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9987
+    },
+    "village": {
+     "value": "Нарвайтахъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9758
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9914
+    },
+    "birth_date": {
+     "value": "1874-02-02",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9987
+    },
+    "maiden_name": {
+     "value": "Сымаитевной",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9965
+    },
+    "family_surname": {
+     "value": "Кукульскихъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9876
+    },
+    "godfather": {
+     "value": "Павелъ Стоннисъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9969
+    },
+    "godmother": {
+     "value": "Анного",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9923
+    },
+    "godmother_status": {
+     "value": "Юзеда Гуда супруюою",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9434
+    }
+   },
+   "text": {
+    "baptism": "Тылсяча восеммсоъ семдесятъ сетвернаго года феврамъ ва дцать нерваго дии въ Плутянскомъ Р. К. Прикодскомъ Костелѣ Мстнымъ Викарнымъ Кс. Пацевичемъ окрещено дитя Мменемъ Павемъ со вепми обрядами Таимства. -",
+    "parents": "Крестьямъ Михала Во и Петронемурож осной Сымаитевной Кукульскихъ Законныхтъ Супугуго ъ Сынгъ родившіе ся 1874 годафеврамя 2о. дня в деревнѣ Нарвайтахъ сего Прихода- -",
+    "godparents": "спуріемникамии босми КросмьянаъПавелъ Стоннисъ съ Анного Юзеда Гуда супруюою. -"
    }
   },
   {

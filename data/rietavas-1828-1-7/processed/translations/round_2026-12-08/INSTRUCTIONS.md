@@ -1,0 +1,38 @@
+# Translation instructions: Rietavas baptism register 1877–1882 (rietavas-1828-1-7)
+
+You translate machine-read drafts of Roman Catholic baptism register entries (Rietavas parish, Samogitia, Lithuania; Russian in pre-1918 spelling) into direct, natural ENGLISH and LITHUANIAN. This book has not been translated before. Do not modify any existing file. Do not open other translators' output files.
+
+## Input
+Each chunk file (named in your task) is a JSON list of {row_id, year, baptism, parents, godparents, margin_surname}. baptism / parents / godparents are the three text columns of ONE entry as read by a handwriting-recognition model. The columns are narrow, so words are often divided ("Петро найтисомъ", "Воспріемни ками"): join them. The drafts contain errors: wrong letters (х/к/р, е/с, и/н, а/о, л/м, т/ш, capital Ж read as Ф), spurious spaces, dropped letters and words. `margin_surname` is empty in this book (the margin column has not been read).
+
+The baptism column may open with the entry number and the days of birth and baptism from the narrow columns beside it ("62 28 29") or a month heading ("Мѣсяцъ Апрѣль"): they are not part of the entry; leave them out and say so in issues. Some entries are imperfect: an entry may lack its first lines, one column may be empty, or a column may carry words of a neighbouring entry. Translate what the entry holds, give [..] for what is missing, and say so in issues. Never complete an entry from a neighbour.
+
+## The formula
+- Baptism: "Тысяча восемьсотъ семьдесятъ девятаго года Марта двадцать девятаго дня въ Ретовскомъ Р.К. Приходскомъ Костелѣ мѣстнымъ Викарнымъ Кс: [priest] окрещенъ Младенецъ именами [NAME NAME] со всѣми обрядами таинства"
+- Parents: "Крестьянъ [X]ской Волости [father] и [mother] изъ [maiden surname, gen. pl.] [family surname, gen. pl.] закон: супруг: сынъ / дочь родившійся / родившаяся 1879 года Марта 28 дня въ деревнѣ [village] Ретовскаго Прихода". Nobles: "Дворянъ …".
+- Godparents: "Воспріемниками были [name surname] съ [name] [surname] дѣвицею / [husband's name and surname, gen.] супругою"
+
+## Lithuanian and names: follow the glossary
+First read /home/anna/projects/samogitia-parishes/docs/LT_GLOSSARY.md: sections 1–9 and section 12 (skip sections 10 and 11). Section 12 is for this book and decides where it differs: the parish and church, the clergy's fixed forms (use them in English too), the townships, and the villages with fixed forms. Follow the glossary exactly for every formula phrase, social term, family and status word, month, given-name form and surname rule.
+
+## English
+Sentence patterns:
+- "In the year one thousand eight hundred and seventy-nine, on the 29th day of March, in the Rietavas Roman Catholic parish church, the local vicar Fr. Jan Petronaitis baptised an infant named Józefa Apolonia with all the rites of the Sacrament."
+- "Daughter of Kazimierz and Apolonia née Rutsevich [?], Lach [?], lawfully married peasants of Labardžiai township, born on the 28th of March 1879 in the village of Labardžiai of Rietavas parish."
+- "The godparents were Józef … and Zofia Stonkevichovna [?], a maiden." / "… and Weronika, wife of Jan Urbonas [?]."
+Given names: the standard Polish form when it is clearly that name (Jan, Kazimierz, Katarzyna, Józef), otherwise romanised with [?]. Surnames: romanise from the draft (simplified Library of Congress: ж zh, х kh, ц ts, ч ch, ш sh, щ shch, ю iu, я ia, й i, ъ dropped, ѣ e, і i), genitive plural ending removed (Ляховъ → Liakh), with [?] where the reading is doubtful.
+
+## Rules
+1. Translate fully and directly into fluent sentences in each language; never word-by-word glosses. Use the year actually written in each entry.
+2. Repair obvious misreadings of the formula's FIXED words, and join split words.
+3. NEVER correct, guess or normalise personal names, surnames or villages beyond what the glossary allows. Where a name is garbled, transliterate what is there and add [?]. The same family surname often occurs twice in an entry (parents column; a godparent): use that to settle the reading, and say so in issues when the two differ.
+4. Garbled fragments: [illegible] (Lithuanian: [neįskaitoma]) or transliteration + [?]. Never invent content. An empty column gives "".
+5. Keep dates and numbers exactly as the draft gives them; do not compute or correct. An impossible year or day is kept as drafted with [?] and noted. If the date is unreadable say so; do not supply one.
+6. Deviations from the formula (twins, illegitimate birth, another parish, a different officiant, nobles, foreign subjects, notes) must be translated, not dropped, and mentioned in the issues fields. Twins are one entry.
+7. Each record holds ONE entry. If a column plainly holds two complete entries, translate both in order and say so first thing in issues ("STILL TWO ENTRIES: …").
+
+## Output
+For EACH chunk file chunk_NNN.json write ONE file out_NNN.json in the same directory: a JSON list with one object per input entry, in the same order, for ALL entries of the chunk:
+{"row_id": "...", "baptism_en": "...", "parents_en": "...", "godparents_en": "...", "baptism_lt": "...", "parents_lt": "...", "godparents_lt": "...", "names": ["Cyrillic as drafted -> English / Lithuanian", ...], "issues": "short English note on uncertain parts, or empty", "issues_lt": "the same note in Lithuanian"}
+Finish and write one chunk before starting the next. Translate every entry yourself, by reading it; do not write a script or template to generate translations. Check before you finish that each file parses as JSON, has exactly one object per input entry with the same row_id values in the same order, and holds no Cyrillic in the translated columns (python3 is available for this check only).
+Then reply with a short summary: entries translated, how many lack a part or hold two entries, priests / townships / frequent villages not in section 12 (with the drafted spellings and how often), and anything the project should know.

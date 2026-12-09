@@ -131,6 +131,16 @@ def line_boxes(gray):
     return [(b['a'],b['b']) for b in line_bands(gray)[1]]
 
 
+def text_spans(cols,pg):
+    """The three text cells of a page whose columns are all narrower than 500 px: the run of
+    three neighbouring columns, each at least 15% of the ruled width, that is widest in sum.
+    [] when the page has no such run."""
+    width=max(1,pg.get('x1',0)-pg.get('x0',0)) if pg.get('x1') else (max(cols)-min(cols) if cols else 1)
+    spans=list(zip(cols[:-1],cols[1:]))
+    runs=[spans[i:i+3] for i in range(len(spans)-2) if all(b-a>=.15*width for a,b in spans[i:i+3])]
+    return max(runs,key=lambda r:r[2][1]-r[0][0]) if runs else []
+
+
 def rel(path):
     """Path as stored in the proposals: relative to the project, or absolute for scratch output."""
     try: return str(Path(path).relative_to(ROOT))
@@ -164,6 +174,10 @@ def main():
         if len(spans)>=2:
             x0,x1=spans[0]; _,x2=spans[1]
             x3=max(cols)
+        elif len(narrow:=text_spans(cols,pg))==3:
+            # A form with narrower text columns (Rietavas 1828/1/7: about 430, 480 and 320 px):
+            # its three ruled text cells, as the layout found them.
+            (x0,x1),(_,x2),(_,x3)=narrow
         else:
             x0,x1,x2,x3=[start+int(half*f) for f in [.215,.485,.765,.96]]
         boxes=[(c,xa,xb,*row['focal_y']) for c,(xa,xb) in zip(['baptism','parents','godparents'],[(x0,x1),(x1,x2),(x2,x3)])]

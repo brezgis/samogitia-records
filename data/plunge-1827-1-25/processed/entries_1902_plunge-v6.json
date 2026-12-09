@@ -578,18 +578,18 @@
      "value": "Кеендзенъ Кеаиттеомъ",
      "source": "model",
      "by": "rules",
-     "conf": 0.7909,
+     "conf": 0.7908,
      "alt": {
       "value": "нъ Кеаиттеомъ",
       "by": "tagger",
-      "conf": 0.7909
+      "conf": 0.7908
      }
     },
     "child_name": {
      "value": "Игна",
      "source": "model",
      "by": "tagger",
-     "conf": 0.9075,
+     "conf": 0.9072,
      "alt": {
       "value": "Игна-С",
       "by": "rules"
@@ -599,17 +599,17 @@
      "value": "сотъ,",
      "source": "model",
      "by": "both",
-     "conf": 0.8821
+     "conf": 0.8823
     },
     "township": {
      "value": "рддившійся 2 Авгта 1902 г. въ деревни такеляхъ Плунгянскаго прихода. Крестьянъ Плунгя нской",
      "source": "model",
      "by": "rules",
-     "conf": 0.5261,
+     "conf": 0.5256,
      "alt": {
       "value": "ъ дере",
       "by": "tagger",
-      "conf": 0.5261
+      "conf": 0.5256
      }
     },
     "maiden_and_surname": {
@@ -621,13 +621,13 @@
      "value": "Андрея",
      "source": "model",
      "by": "both",
-     "conf": 0.9891
+     "conf": 0.9898
     },
     "mother": {
      "value": "Сеодоры",
      "source": "model",
      "by": "both",
-     "conf": 0.9903
+     "conf": 0.993
     },
     "sex": {
      "value": "M",
@@ -638,36 +638,36 @@
      "value": 6,
      "source": "model",
      "by": "rules",
-     "conf": 0.5502,
+     "conf": 0.5504,
      "alt": {
       "value": "08-02",
       "by": "tagger",
-      "conf": 0.5502
+      "conf": 0.5504
      }
     },
     "birth_day": {
      "value": 31,
      "source": "model",
      "by": "rules",
-     "conf": 0.5502,
+     "conf": 0.5504,
      "alt": {
       "value": "08-02",
       "by": "tagger",
-      "conf": 0.5502
+      "conf": 0.5504
      }
     },
     "village": {
-     "value": "Юдеикахъ",
+     "value": "нахъ",
      "source": "model",
      "by": "tagger",
-     "conf": 0.9943,
+     "conf": 0.9823,
      "alt": {
       "value": "такеляхъ Плунгянскаго прихода. Крестьянъ Плунгя нской волости Андрея и",
       "by": "rules"
      }
     },
     "godparents": {
-     "value": "ѣ Стон кусъ съ Маріанною Па трейкисъ дѣвицею",
+     "value": "Станиславъ Мѣшковски съ Евою Милашевною -деовицею",
      "source": "model",
      "by": "rules"
     },
@@ -680,61 +680,195 @@
      "value": "1902-06-31",
      "source": "model",
      "by": "rules",
-     "conf": 0.5502,
+     "conf": 0.5504,
      "alt": {
       "value": "08-02",
       "by": "tagger",
-      "conf": 0.5502
+      "conf": 0.5504
      }
     },
     "maiden_name": {
      "value": "Мшковскихъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9917
+     "conf": 0.9956
     },
     "family_surname": {
      "value": "Книтасовъ",
      "source": "model",
      "by": "both",
-     "conf": 0.7648
+     "conf": 0.9938
     },
     "godfather": {
      "value": "Станиславъ Мѣшковски",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9947,
-     "alt": {
-      "value": "Стон кусъ",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9954
     },
     "godmother": {
      "value": "Евою Милашевною",
      "source": "model",
+     "by": "both",
+     "conf": 0.9749
+    },
+    "godmother_status": {
+     "value": "деовицею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9984
+    }
+   },
+   "text": {
+    "baptism": "Костем Кеендзенъ Кеаиттеомъ окрещено пя именемъ Игна- С со всѣми обядами адевятьсотъ второго года Августа четвертаго дня въ ПлунЗнскомъ Р.К. приходскомъ костелѣ Ксендсомъ Жемаитисомъ дкрещено дитя именемъ Игна= Ковше тій со всѣми обрядами Таинства.",
+    "parents": "сотъ, рддившійся 2 Авгта 1902 г. въ деревни такеляхъ Плунгянскаго прихода. Крестьянъ Плунгя нской волости Андрея и Сеодорыпзъ Мшковскихъ Книтасовъ закон. суттръ сынъ, родившійся 31Іюмя 1902г. въ деревнѣ нахъ Плунгян -скаго прихода.",
+    "godparents": "ного своеп супругою. 1953.-. 18 Т. 947325 Воспріемни ками быми: Станиславъ Мѣшковски съ Евою Милашевною -деовицею."
+   }
+  },
+  {
+   "row_id": "0005_L1b",
+   "register_year": 1902,
+   "scan": 5,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "test",
+   "image": "data/plunge-1827-1-25/processed/rows/0005_L1.jpg",
+   "split_from": "0005_L1",
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 8,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "baptism_day": {
+     "value": 4,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "priest": {
+     "value": "Фенаитисовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.98
+    },
+    "child_name": {
+     "value": "Игнатіи",
+     "source": "model",
+     "by": "both",
+     "conf": 0.997
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": "Плунгянской",
+     "source": "model",
      "by": "tagger",
-     "conf": 0.8339,
+     "conf": 0.9937
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 7,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9897
+    },
+    "birth_day": {
+     "value": 31,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9897
+    },
+    "village": {
+     "value": "Юдеикахъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9955,
      "alt": {
-      "value": "Маріанною Па трейкисъ",
+      "value": "Юдеикахъ Плунгян",
       "by": "rules"
      }
+    },
+    "godparents": {
+     "value": "ѣ Стон кусъ съ Маріанною Па трейкисъ дѣвицею",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1902-08-04",
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "birth_date": {
+     "value": "1902-07-31",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9897
+    },
+    "father": {
+     "value": "Станислава",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9958
+    },
+    "mother": {
+     "value": "Маріанны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9977
+    },
+    "maiden_name": {
+     "value": "Стонку-Семен совъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9146
+    },
+    "family_surname": {
+     "value": "Юркусо в",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.7501
+    },
+    "godfather": {
+     "value": "Стон кусъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9861
+    },
+    "godmother": {
+     "value": "Маріанною Па трейкисъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9816
     },
     "godmother_status": {
      "value": "дѣвицею",
      "source": "model",
-     "by": "rules",
-     "conf": 0.595,
-     "alt": {
-      "value": "еовицею",
-      "by": "tagger",
-      "conf": 0.595
-     }
+     "by": "both",
+     "conf": 0.9994
     }
    },
    "text": {
-    "baptism": "Костем Кеендзенъ Кеаиттеомъ окрещено пя именемъ Игна- С со всѣми обядами адевятьсотъ второго года Августа четвертаго дня въ ПлунЗнскомъ Р.К. приходскомъ костелѣ Ксендсомъ Жемаитисомъ дкрещено дитя именемъ Игна= Ковше тій со всѣми обрядами Таинства. Тысяга девятѣсотъ Кресъ второго года Августа вол четвестаго дня въ Плун гянскомъ Р=К. приходскомъ космелѣ Ксендзамъ Фенаитисовъ окрещено дитя именемъ Игнатіи совсѣми обтядами Таинотва.",
-    "parents": "сотъ, рддившійся 2 Авгта 1902 г. въ деревни такеляхъ Плунгянскаго прихода. Крестьянъ Плунгя нской волости Андрея и Сеодорыпзъ Мшковскихъ Книтасовъ закон. суттръ сынъ, родившійся 31Іюмя 1902г. въ деревнѣ нахъ Плунгян -скаго прихода. Крестьянъ Плунгянской .Станислава и Маріанны пзъ Стонку-Семен совъ Юркусо в законъ супр. сынъ, родившйся 31 Інля 1902г. въ деревнѣъ Юдеикахъ Плунгян. скаго прихода",
-    "godparents": "ного своеп супругою. 1953.-. 18 Т. 947325 Воспріемни ками быми: Станиславъ Мѣшковски съ Евою Милашевною -деовицею. Воспріемниъ ками были: ѣ Стон кусъ съ Маріанною Па трейкисъ дѣвицею."
+    "baptism": "Тысяга девятѣсотъ Кресъ второго года Августа вол четвестаго дня въ Плун гянскомъ Р=К. приходскомъ космелѣ Ксендзамъ Фенаитисовъ окрещено дитя именемъ Игнатіи совсѣми обтядами Таинотва.",
+    "parents": "Крестьянъ Плунгянской .Станислава и Маріанны пзъ Стонку-Семен совъ Юркусо в законъ супр. сынъ, родившйся 31 Інля 1902г. въ деревнѣъ Юдеикахъ Плунгян. скаго прихода",
+    "godparents": "Воспріемниъ ками были: ѣ Стон кусъ съ Маріанною Па трейкисъ дѣвицею."
    }
   },
   {
@@ -17020,13 +17154,13 @@
      "value": "Ярулайтисомъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9788
+     "conf": 0.9833
     },
     "child_name": {
      "value": "Аллобфтъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9575
+     "conf": 0.9974
     },
     "estate": {
      "value": "Крестьянъ",
@@ -17040,26 +17174,10 @@
      "by": "both",
      "conf": 0.9994
     },
-    "father": {
-     "value": "Антона",
-     "source": "model",
-     "by": "both",
-     "conf": 0.9982
-    },
-    "mother": {
-     "value": "Сусанны",
-     "source": "model",
-     "by": "tagger",
-     "conf": 0.9965,
-     "alt": {
-      "value": "СусанныпзъПиворносовъСтанисовъзакол.супр.сынъродившійся1Ноября-1902г.въдеревниКансудахъПлунгянъскагоприхода.КрестьянъБернатовскойвол.ИгнатіяиЕвы",
-      "by": "rules"
-     }
-    },
     "maiden_and_surname": {
-     "value": "Можейкисовъ Станонкусовъ",
+     "value": null,
      "source": "model",
-     "by": "rules"
+     "by": "none"
     },
     "sex": {
      "value": "M",
@@ -17070,21 +17188,176 @@
      "value": 11,
      "source": "model",
      "by": "both",
-     "conf": 0.7375
+     "conf": 0.9806
     },
     "birth_day": {
      "value": 1,
      "source": "model",
      "by": "both",
-     "conf": 0.7375
+     "conf": 0.9806
+    },
+    "village": {
+     "value": "Кансудахъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9958
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": "1902-11-03",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1902-11-01",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9806
+    },
+    "father": {
+     "value": "Антона",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9982
+    },
+    "mother": {
+     "value": "Сусанны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9974
+    },
+    "maiden_name": {
+     "value": "Пиворносовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9952
+    },
+    "family_surname": {
+     "value": "Станисовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9934
+    },
+    "godfather": {
+     "value": "Францъ Яновскій",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9931
+    },
+    "godmother": {
+     "value": "бкатерииог Пиворгосо внаго",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9122
+    },
+    "godmother_status": {
+     "value": "дѣвицег",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.999
+    }
+   },
+   "text": {
+    "baptism": "Тысяча девятьсотъ второго года Ноября третяго дня. въ Клунгянскомъ Р.К. приходскомъ Костелѣ мѣстнымъ Настоятелемъ Кс. Ярулайтисомъ окре щено днтя именемъ. Аллобфтъ, со всѣми обрядами Таилства.",
+    "parents": "Крестьянъ Бернатовской вол. Антона и Сусанны пзъ Пиворносовъ Станисовъ закол. супр. сынъ родившійся 1 Ноября -1902 г. въ деревни Кансудахъ Плунгянъ скаго прихода.",
+    "godparents": "Воспріемниками Францъ Яновскій съ бкатерииог Пиворгосо внаго дѣвицег."
+   }
+  },
+  {
+   "row_id": "0019_R2b",
+   "register_year": 1902,
+   "scan": 19,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/plunge-1827-1-25/processed/rows/0019_R2.jpg",
+   "split_from": "0019_R2",
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "baptism_day": {
+     "value": 3,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "priest": {
+     "value": "Ярулайтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9814
+    },
+    "child_name": {
+     "value": "Сусанна",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9981
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Бернатов ской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.998
+    },
+    "father": {
+     "value": "Игнатія",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9982
+    },
+    "mother": {
+     "value": "Евы",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9972
+    },
+    "maiden_and_surname": {
+     "value": "Можейкисовъ Станонкусовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.977
+    },
+    "birth_day": {
+     "value": 3,
+     "source": "model",
+     "by": "both",
+     "conf": 0.977
     },
     "village": {
      "value": "Кѣкттахъ",
      "source": "model",
      "by": "tagger",
-     "conf": 0.9913,
+     "conf": 0.9939,
      "alt": {
-      "value": "Кансудахъ",
+      "value": "Кѣкттахъ Плунгянскагъ иунхоуа",
       "by": "rules"
      }
     },
@@ -17097,60 +17370,47 @@
      "value": "1902-11-03",
      "source": "model",
      "by": "both",
-     "conf": 0.9999
+     "conf": 1.0
     },
     "birth_date": {
-     "value": "1902-11-01",
+     "value": "1902-11-03",
      "source": "model",
      "by": "both",
-     "conf": 0.7375
+     "conf": 0.977
     },
     "maiden_name": {
-     "value": "Пиворносовъ",
+     "value": "Можейкисовъ",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9885,
-     "alt": {
-      "value": "Можейкисовъ",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9963
     },
     "family_surname": {
-     "value": "Станисовъ",
+     "value": "Станонкусовъ",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.7308,
-     "alt": {
-      "value": "Станонкусовъ",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.994
     },
     "godfather": {
-     "value": "Францъ Яновскій",
+     "value": "Леонъ Стонкусъ",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.9875,
-     "alt": {
-      "value": "Леонъ Стонкусъ",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9963
     },
     "godmother": {
-     "value": "Екамериного Можей",
+     "value": "Екамериного Можей ко",
      "source": "model",
-     "by": "rules",
-     "conf": 0.6548,
+     "by": "tagger",
+     "conf": 0.9773,
      "alt": {
-      "value": "катерииог Пиворгосо",
-      "by": "tagger",
-      "conf": 0.6548
+      "value": "Екамериного Можей",
+      "by": "rules"
      }
     },
     "godmother_status": {
      "value": "дѣвицею",
      "source": "model",
      "by": "tagger",
-     "conf": 0.8548,
+     "conf": 0.9993,
      "alt": {
       "value": "ко дѣвицею",
       "by": "rules"
@@ -17158,9 +17418,9 @@
     }
    },
    "text": {
-    "baptism": "Тысяча девятьсотъ второго года Ноября третяго дня. въ Клунгянскомъ Р.К. приходскомъ Костелѣ мѣстнымъ Настоятелемъ Кс. Ярулайтисомъ окре щено днтя именемъ. Аллобфтъ, со всѣми обрядами Таилства. Тысяга девятьсотъ второго года Ноября третяго дня, въ Плун гянскомъ Р.К. приходекомъ костемѣ мѣстнымъ Настоятелемъ Кс. Ярулайтисомъ окрещено дитя итенемъ: Сусанна, со всѣми сородами Таинства.",
-    "parents": "Крестьянъ Бернатовской вол. Антона и Сусанны пзъ Пиворносовъ Станисовъ закол. супр. сынъ родившійся 1 Ноября -1902 г. въ деревни Кансудахъ Плунгянъ скаго прихода. Крестьянъ Бернатов ской вол. Игнатія и Евы изъ Можейкисовъ Станонкусовъ закон. супр. дочь родившаяся 3 Ноабря 1702 года, въ деревни Кѣкттахъ Плунгянскагъ иунхоуа.",
-    "godparents": "Воспріемниками Францъ Яновскій съ бкатерииог Пиворгосо внаго дѣвицег. Воспріемникаммми быити Леонъ Стонкусъ съ Екамериного Можей ко дѣвицею."
+    "baptism": "Тысяга девятьсотъ второго года Ноября третяго дня, въ Плун гянскомъ Р.К. приходекомъ костемѣ мѣстнымъ Настоятелемъ Кс. Ярулайтисомъ окрещено дитя итенемъ: Сусанна, со всѣми сородами Таинства.",
+    "parents": "Крестьянъ Бернатов ской вол. Игнатія и Евы изъ Можейкисовъ Станонкусовъ закон. супр. дочь родившаяся 3 Ноабря 1702 года, въ деревни Кѣкттахъ Плунгянскагъ иунхоуа.",
+    "godparents": "Воспріемникаммми быити Леонъ Стонкусъ съ Екамериного Можей ко дѣвицею."
    }
   },
   {
@@ -22137,13 +22397,13 @@
      "value": "Томамевичемъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9792
+     "conf": 0.9819
     },
     "child_name": {
      "value": "Варвара",
      "source": "model",
      "by": "both",
-     "conf": 0.971
+     "conf": 0.9986
     },
     "estate": {
      "value": "Подкидишъ",
@@ -22151,15 +22411,153 @@
      "by": "rules"
     },
     "township": {
-     "value": "зочь озъ близиецевъ родившаяся у Декабря 1902 г. въ м. Плуся гонааъ. Крестьянъ Бернатов скои",
+     "value": null,
      "source": "model",
-     "by": "rules",
-     "conf": 0.7356,
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "godparents": {
+     "value": "Владиславъ -Налквайко съ Маріанного Іцневскою дѣвицею",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1902-12-05",
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.4645,
      "alt": {
-      "value": "Декабря 1902 г. въ м. Плуся гонааъ. Крестьянъ Бернатов скои",
+      "value": "одкидишъзочь",
       "by": "tagger",
-      "conf": 0.7356
+      "conf": 0.4645
      }
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "village": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.517,
+     "alt": {
+      "value": "Плуся",
+      "by": "tagger",
+      "conf": 0.517
+     }
+    },
+    "godfather": {
+     "value": "Владиславъ -Налквайко",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9945
+    },
+    "godmother": {
+     "value": "Маріанного Іцневскою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9868
+    },
+    "godmother_status": {
+     "value": "дѣвицею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9994
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9408
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9408
+    }
+   },
+   "text": {
+    "baptism": "Тысяча девятьсотъ второго года Декабря пятаго дня, въ Плунгянскомъ Р.К. приходскомъ Костелѣ мѣстнымъ викарнымъ Кс. Томамевичемъ окрещено дитя именемъ: Варвара, со всѣми обрядами Таинства. у",
+    "parents": "Подкидишъ зочь озъ близиецевъ родившаяся у Декабря 1902 г. въ м. Плуся гонааъ.",
+    "godparents": "Воспріемииками были Владиславъ -Налквайко съ Маріанного Іцневскою дѣвицею."
+   }
+  },
+  {
+   "row_id": "0024_L3b",
+   "register_year": 1902,
+   "scan": 24,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "validation",
+   "image": "data/plunge-1827-1-25/processed/rows/0024_L3.jpg",
+   "split_from": "0024_L3",
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "baptism_day": {
+     "value": 6,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "priest": {
+     "value": "Памканисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9793
+    },
+    "child_name": {
+     "value": "Тстинъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9972
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Бернатов скои",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9981
     },
     "father": {
      "value": "Іослфа",
@@ -22183,6 +22581,18 @@
      "source": "model",
      "by": "rules"
     },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9774
+    },
+    "birth_day": {
+     "value": 5,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9774
+    },
     "village": {
      "value": "Тарвойкяхъ",
      "source": "model",
@@ -22194,21 +22604,27 @@
      }
     },
     "godparents": {
-     "value": "Владиславъ -Налквайко съ Маріанного Іцневскою дѣвицею. Воспріемииками быни Францъ Яникасъ Сусаинг Ческовскоѣ. с",
+     "value": "Францъ Яникасъ Сусаинг Ческовскоѣ. с",
      "source": "model",
      "by": "rules"
     },
     "baptism_date": {
-     "value": "1902-12-05",
+     "value": "1902-12-06",
      "source": "model",
      "by": "both",
      "conf": 1.0
+    },
+    "birth_date": {
+     "value": "1902-12-05",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9774
     },
     "maiden_name": {
      "value": "Свирутисовъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9954
+     "conf": 0.9953
     },
     "family_surname": {
      "value": "Яникасовъ",
@@ -22217,46 +22633,31 @@
      "conf": 0.9915
     },
     "godfather": {
-     "value": "Владиславъ -Налквайко",
+     "value": "Францъ Яникасъ",
      "source": "model",
-     "by": "both",
-     "conf": 0.9911
+     "by": "tagger",
+     "conf": 0.987,
+     "alt": {
+      "value": "Францъ Яникасъ Сусаинг",
+      "by": "rules"
+     }
     },
     "godmother": {
-     "value": "Маріанного Іцневскою",
+     "value": "Сусаинг Ческовскоѣ",
      "source": "model",
-     "by": "both",
-     "conf": 0.9238
+     "by": "tagger",
+     "conf": 0.9655
     },
     "godmother_status": {
-     "value": "дѣвицею",
+     "value": null,
      "source": "model",
-     "by": "both",
-     "conf": 0.6628
-    },
-    "birth_month": {
-     "value": 12,
-     "source": "model",
-     "by": "tagger",
-     "conf": 0.9767
-    },
-    "birth_day": {
-     "value": 5,
-     "source": "model",
-     "by": "tagger",
-     "conf": 0.9767
-    },
-    "birth_date": {
-     "value": "1902-12-05",
-     "source": "model",
-     "by": "tagger",
-     "conf": 0.9767
+     "by": "none"
     }
    },
    "text": {
-    "baptism": "Тысяча девятьсотъ второго года Декабря пятаго дня, въ Плунгянскомъ Р.К. приходскомъ Костелѣ мѣстнымъ викарнымъ Кс. Томамевичемъ окрещено дитя именемъ: Варвара, со всѣми обрядами Таинства. у Тылсяча девятьсотъ второго года Декабря местого дня, въ Плуѣгянскомъ Р.К. приходекомъ кослемѣ мѣстнымъ викарнымъ Кс. Памканисомъ окрещено дитя имекемъ: Тстинъ, со всѣми одря дама Таинства.",
-    "parents": "Подкидишъ зочь озъ близиецевъ родившаяся у Декабря 1902 г. въ м. Плуся гонааъ. Крестьянъ Бернатов скои вол. Іослфа и Ворвары изъ Свирутисовъ Яникасовъ закон. супруг. сынъ родившся 5 Декабря 1902 года въ деревни Тарвойкяхъ Плунгянскюо прноюда.",
-    "godparents": "Воспріемииками были Владиславъ -Налквайко съ Маріанного Іцневскою дѣвицею. Воспріемииками быни Францъ Яникасъ Сусаинг Ческовскоѣ. с"
+    "baptism": "Тылсяча девятьсотъ второго года Декабря местого дня, въ Плуѣгянскомъ Р.К. приходекомъ кослемѣ мѣстнымъ викарнымъ Кс. Памканисомъ окрещено дитя имекемъ: Тстинъ, со всѣми одря дама Таинства.",
+    "parents": "Крестьянъ Бернатов скои вол. Іослфа и Ворвары изъ Свирутисовъ Яникасовъ закон. супруг. сынъ родившся 5 Декабря 1902 года въ деревни Тарвойкяхъ Плунгянскюо прноюда.",
+    "godparents": "Воспріемииками быни Францъ Яникасъ Сусаинг Ческовскоѣ. с"
    }
   },
   {

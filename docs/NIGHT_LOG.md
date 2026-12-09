@@ -470,7 +470,7 @@ translation, model training ... as you can"). Entries are appended as work compl
   Emptied: 47 baptism dates (the ones looked at were a "May" guessed out of garbled text) and 17 townships
   that were parents' names. surnames.json re-run (it was reproducible from the old files; "agree" 470 ->
   2,999 of the six books). Site data rebuilt without images for all six books; translations untouched.
-  Not committed.
+ 
 - **Salantai margin strips.** `side_strips.py` SIDE_MODE=compact: one rotation (SIDE_ROT) and the upright
   strip side by side, two entries per sheet at about 1100 x 1500 px (the "wide" sheets were 1100 x 8000
   and reached a reader shrunk four times). Two faults fixed for the two-page form: the strip's right
@@ -569,7 +569,7 @@ translation, model training ... as you can"). Entries are appended as work compl
   December 1858 (no. 205), filed under 1859; probable unmarked twins 0049_L7/L8, 0039_L5/L6, 0040_L2/L3;
   the bishop (Maciej Wołonczewski) baptises in 0085_L5. Scan 111 checked against the page: the margin
   rows are right, the parents column there is only garbled.
-- **Salantai 1856–1862 on the site** (2026-11-19, late; not committed). New parish in site/library.json
+- **Salantai 1856–1862 on the site** (2026-11-19, late). New parish in site/library.json
   (names in four languages as Anna gave them) and a book folder named as the Rietavas ones are,
   `site/salantai-1856-1862` (not `book-…`): .gitignore has the matching rules, and
   `make_pages_webp.py site/salantai-1856-1862` / `make_thumbs.py salantai-1856-1862` need the folder named
@@ -595,7 +595,7 @@ translation, model training ... as you can"). Entries are appended as work compl
   Russian margin cell gives no sex (sex_letter is empty in all 673 rows). All six Plungė books open in
   headless Firefox; an address with `#s=20` and no `pick` opens on another scan in every book (app.js
   untouched, not looked into).
-- **Plungė rows missing from the drafts** (2026-11-20; not committed). Anna found the first baptism of
+- **Plungė rows missing from the drafts** (2026-11-20). Anna found the first baptism of
   January 1906 (book 1827/1/25, row 0202_L2) on the page but not on the site. Its text was in the
   plunge-v6 draft after all, as pseudo-row 0202_L1b (made because row L2 starts with the end of the
   previous entry and the heading "1906 годъ Январь"), and `build_book.py` places only rows that have
@@ -616,7 +616,7 @@ translation, model training ... as you can"). Entries are appended as work compl
   on no spread (book 18: 39, 20: 10, 22: 12, 24: 99, 25: 27), among them 0017_L2b in book 18, which holds
   entries 118 and 119 together. 0202_L1 (No. 406, 31 Dec 1905) is filed as 1906-12-31; 0014_L4 in book 20
   (1854) holds the heading and entry No. 1 of 1855.
-- **Salantai translations: consistency and faults pass** (2026-11-19/20; not committed). The 17 translators'
+- **Salantai translations: consistency and faults pass** (2026-11-19/20). The 17 translators'
   outputs (translations_v4_salantai1.json, 671 entries; copy before the pass beside it as
   `.before_consistency.json`) brought to one set of forms: 284 entries changed. English family and men's
   surnames now take the Lithuanian base (90 forms, mostly chunks 1–3: Ventskus → Venckus, Voionchiov →
@@ -637,7 +637,7 @@ translation, model training ... as you can"). Entries are appended as work compl
   column and stay uncertain), 5 left as they were (0057_L2 т/л, 0058_L4, 0101_L3 Ю/О, 0111_L2, and
   0111_L3 С/Б, where the parents column turns out to repeat the margin word, not Осталисовъ). surnames.json regenerated: agree 336, margin 187, margin_only 99, conflict 45, draft_only 4,
   none 2. All readings from the images are mine and unverified.
-- **Every drafted entry placed on its spread** (2026-11-20; not committed). `build_book.py` left out any
+- **Every drafted entry placed on its spread** (2026-11-20). `build_book.py` left out any
   entry without line cells of its own: the pseudo-rows (`0202_L1b` etc., made when assembly splits one
   layout row) and real rows missing a column (mostly pages where the layout found no godparents rule).
   New `derive_geometry()`: a pseudo-row is cut out of its parent's lines (its own and those of folded
@@ -665,3 +665,235 @@ translation, model training ... as you can"). Entries are appended as work compl
   0014_L4 is right as an 1854 record; the 1855 No. 1 inside it has no date of its own on the site.
   Records holding two or more entries (153; 0017_L2b among them) are listed for later splitting in
   /mnt/ssd240gb/anna/samogitia-htr/work/multi_entry_records.json.
+
+## 2026-11-20, evening (Anna: clear the old preview servers; "do the still open stuff right now")
+(Everything logged above as "not committed" went into commits 48ab2887 and 17ef4181 and was pushed.)
+- **Preview servers.** 44 leftover servers on north's Tailscale address stopped (all projects, started between
+  19 Sep and 19 Nov; list in the session scratchpad only). Among them four that were not plain static
+  servers: `~/research/solu-audit` viewer (port 8983), `~/projects/recursite` engine (8092), `~/projects/dsi`
+  relay (8740), `~/projects/nano` (8700); each restarts with the command in its own file header. Left
+  running: the seven systemd user services (elsewhere, godel-quotes, lava-hash, lenia-jar,
+  little-critter-people, phonetics-atlas, torii-time) and the three servers of the town-walk / school
+  sessions (5190, 5196, 5197; a Claude session was taking screenshots through 5190 at the time).
+- **Records holding several entries cut into entries** (`pipeline/split_entries.py`, after assembly, no
+  re-assembly; the six Plungė books). For each record the lines that make up its text are found again
+  (letters and digits compared; all 10,319 records of the year files matched), entry openings are looked
+  for among the baptism lines after the first ("Тысяча ..." read loosely, or the first line of text under
+  a closing formula "... обрядами Таинства" when another "окрещенъ" follows; an opening with fewer than
+  five lines under it stays where it is), and the three columns are cut there, parents and godparents at
+  their own opening line within 150 px, else at the same height. Lines before the first opening that do
+  not open with a year are the end of the entry above: they are moved onto that entry when it is on the
+  same page side and its baptism is unfinished (`tail_from` / `tail_to`), otherwise left (95 rows, mostly
+  first rows of a side, listed under `tail_then_entry` in each report). New pseudo-rows take the next free
+  letter of their layout row, `split_from`, `split_of`, and `focal_y` 8 px above their opening line.
+  Result: 1886–1890 (years 1886, 1887, 1889, 1890; 1888 not touched) 5 new entries, 4 endings moved;
+  1849–1854 91 and 37; 1854–1857 7 and 7; 1867–1874 16 and 2; 1896–1902 32 and 11; 1902–1907 22 and 30:
+  173 new entries, 91 endings moved, 491 records touched. Checked per book: every other record is
+  identical to the committed one, the text of all records together has the same characters as before,
+  and a second run changes nothing. Against yesterday's list of 153 (multi_entry_records.json): 152 are
+  handled, all but 6 with the listed number of entries (the 6 count a moved ending differently);
+  0043_R4 of 1827/1/18 is left whole (columns mislaid on that scan, not an entry). Ten cuts were set by
+  hand from the line texts where the opening was unreadable (`processed/split_decisions.json` in books 18,
+  22, 24). Reports: `processed/split_report_2026-11-20.json` in each book. Not looked at on the page: the
+  cuts themselves, except the pages named below.
+  Fields: tagger spans and fields regenerated for the touched years; `pipeline/keep_untouched.py` then puts
+  back the committed fields of every unchanged row (the tagger's confidences differ in the fourth decimal
+  between a GPU and a CPU run, which had rewritten 900 unchanged entries in one book). surnames.json re-run.
+- **Page geometry** (`site/book/build_book.py`, `derive_geometry`): a layout row folded into the entry above
+  now belongs to that entry's box (`"placed": "folded"`; before, the box ended with the entry's first
+  layout row); the parent of pseudo-rows ends with its own last line (it could only be cut short, now it
+  can also reach over folded rows); an entry whose first lines went to the entry above starts at its own
+  first line, and the entry above reaches down over them (`own_from`, `tail_lines` in the drafts). Seen on
+  the page images with the boxes drawn: 1827/1/25 scans 226 L (Nos. 180–184) and 5 L (No. 250 and 251
+  now two entries), 1827/1/18 scans 17 L (Nos. 116–120, each its own box) and 169 R (Nos. 6–12). No pair
+  of baptism boxes on a page side overlaps by more than a quarter in any of the seven books, before or
+  after. Not checked: boxes that grew over a folded row whose last line box is very tall (0226_L6 runs
+  to the foot of the page).
+- **Translations of the cut records** (`pipeline/split_translations.py`). A record whose every column in
+  every language falls into as many marked pieces as it was cut into ("(1) … (2) …", "First: … Second: …",
+  one sentence opening per entry) is cut mechanically: 159 entries from 72 records (EN, LT, and PL in
+  1827/1/18; `split_of`, `split_note`; `names` shared out by which text uses them; remarks about "two
+  entries in one row" dropped from the issues). The other 304 entries (parts of records translated
+  without markers, entries that received an ending, rows that lost one) were given to 10 Opus translators
+  with the earlier translations of the rows they came from (`processed/translations/round_2026-11-20/` in
+  each book, instructions in the 1827/1/18 one). 1827/1/20 has no translations. Copies of the files
+  before: `*.before_split.json`.
+- **Salantai seam scans** (`pipeline/split_seam_halves.py`, `processed/seam_scans.json`: 16, 25, 34, 79, 81,
+  86, 92, 112). The 40 rows there that joined a baptism to the parents and godparents of another child
+  are two records now: the row keeps the baptism and the margin (`half`: left), "<row>r" holds the
+  parents and godparents (`half`: right, `half_of`). The five rows with text on the right page only are
+  marked the same way. Translations cut column by column (they were translated column by column), with a
+  first sentence in the issues saying which page is missing; copy before: `*.before_halves.json`. The
+  site places a half-entry on its own page only (no empty leaf on the facing page; seen in Chrome:
+  0086_L3r). 711 entries (was 671). surnames.json: conflict 45 -> 16.
+- **Small ones.** 0202_L1 of 1827/1/25 (No. 406, 31 Dec 1905): the heading "1906 годъ Январь" had been read
+  into the ends of its baptism and parents columns; moved into `heading` by hand, the birth date
+  1905-01-01 is gone (none now). Margin sex in Russian: where the form has no М/Ж letter (Salantai's
+  count columns) the page now says "муж. пола" / "жен. пола" from the column filled (665 rows). An
+  address with `#s=` and no `pick` opening on another scan is what app.js is written to do (the comment
+  above `randomScan`: a bare `#s=` is only where the last visit left off, every load riffles to a random
+  spread); left as it is.
+
+- **Translation round back and merged** (10 Opus translators, about 2.1M tokens, 6 to 22 minutes each): all
+  304 entries, every file parses with its rows in order; no record is reported as still holding two
+  entries. Merged with `split_translations.py merge` (`translated_by`, `split_note`). All seven books
+  rebuilt: 1886–1890 1706 entries, 1849–1854 1606, 1854–1857 797, 1867–1874 2080, 1896–1902 2614,
+  1902–1907 2123, Salantai 711; every entry placed; no English column still opens with "(1)". Entries
+  without a translation are the ones that had none before (1827/1/18: 14, /22: 2, /25: 42). 50 tests pass.
+  Nothing committed, nothing pushed.
+- **Open after the round** (from the translators' reports; not acted on):
+  - Two of my cuts split ONE entry in two: 0040_R3 / 0040_R3b and 0100_L4 / 0100_L4b in 1827/1/18 (the
+    first part holds only the opening lines; the closing-formula rule fired on a short first part). To be
+    re-joined (a `skip` or `cuts` line in split_decisions.json needs the drafts restored first).
+  - Words still on the wrong side of a cut, quoted in the issues of both entries: 1827/1/18 0008_L5/L6,
+    0081_R1/R3, 0084_R1/R2, 0076_R4, 0085_L4 (ending probably at the head of the next row, not joined);
+    1827/1/25 0242_R3/R4, 0215_R1/R2, 0237_L1/L2; 1827/1/24 0180_R2/R3, 0288_R4/R4b, 0075_L1/L1b.
+  - 1827/1/24 rows 0017_R2 and 0032_R4 (five entries): each line was cut in the middle, the end of one
+    column's line opening the next column; 1827/1/25 0230_L2/L3/L5/L6: each line split across all three
+    columns. Line segmentation faults, read around by the translators.
+  - 0003_L1 of 1827/1/22 is a piece of the page heading, not an entry. 0147_R1 / 0147_R1b of 1827/1/25
+    may be one entry written twice.
+  - English forms differ from the rest of each book in the re-translated entries: Polish given names
+    (Jan, Wincenty) where earlier rows have Iwan, Vikenty; priests in the glossary's fixed forms where
+    1827/1/24 and /25 had several spellings; Я-/Ю- surnames as J- in two chunks and Ia-/Iu- in others.
+    A consistency pass like Salantai's would settle it.
+  - Glossary: the parish priest of January 1854 (Jerzy [?] Semenowicz [?]) and Žemaitis [?] (1902) are
+    not in section 5; Maciej, Cyprian are not in the name tables; the Polish glossary has no rule for Іо-.
+  - Margin readings on rows cut in two still sit with the first entry; the translators say which entry
+    each fits (their issues), side_columns.json is unchanged.
+
+## 2026-12-08 (Anna, at a conference: finish the Plungė translations, start Rietavas; at most 5 Opus agents, codex allowed)
+
+- **1827/1/20 (1854–1857) translation started.** 791 entries with text, 20 chunks of 40
+  (`processed/translations/round_2026-12-08/`, INSTRUCTIONS.md and EXAMPLES_book18.json there). English
+  and Lithuanian, no Polish. Opus translators, two chunks each, five at a time.
+- **Rietavas 1828/1/7 (1877–1882)** re-run through the current pipeline (line cropping as reworked for
+  Salantai, crnn-ru-v3, field tagger). The v7 drafts, labels and layout of before are copied to
+  /mnt/ssd240gb/anna/samogitia-htr/backups/rietavas-1828-1-7_2026-12-08.
+- **Why Rietavas 1828/1/7 read badly: its text columns are narrower than 500 px.** `segment_lines.py` took
+  the three text cells from the layout only when two columns were wider than 500 px, and otherwise from
+  fixed fractions of the page; this form's cells are about 430, 480 and 320 px, so the right-hand cells
+  were cut through the middle of the baptism and parents columns (the readers of November said so in
+  their notes: "crop runs across the column rule"). New `text_spans()`: the run of three neighbouring
+  columns, each at least 15% of the ruled width (194 of 207 left sides, 200 of 207 right sides here; the
+  rest still use the fractions). Re-run with crnn-ru-v3 and the tagger: 1,214 entries (v7 draft: 1,340
+  rows with broken right pages; first re-run without the fix: 874), left 612 / right 602.
+  Filled fields 1877–1880: dates and names in 85–100% of entries; 1881 and 1882 are a different, hard
+  hand (dates in about half): that is where labels would pay.
+- **Old labels of 1828/1/7 retired where the line moved.** annotations.json was keyed by line id; after the
+  re-cut the ids name other boxes (22 of 29 lines of 0073_R1 were "rejected" by stale entries). Kept only
+  entries whose new box overlaps the old one by IoU >= 0.85: 160 of 854 (63 image_checked, 95 draft, 2
+  rejected). Before: `training/annotations.before_recut-2026-12-08.json`. The 137 checked texts that lost
+  their line are still in that file and could be matched to new lines by position.
+- Rietavas 1828/1/2, 3, 6, 8, 10, 15 and 12 being drafted the same way (12 backed up first). pytest is in
+  neither .venv nor .venv-htr; tests not run today.
+- **1827/1/20 translated and on the reading page.** 10 Opus translators (two chunks each, five at a
+  time, 13–16 minutes and 210–230k tokens each, about 2.2M in all): 791 of 791 entries, EN + LT, every
+  file with its rows in order and no Cyrillic in the translated columns. Merged by hand into
+  `processed/translations/translations_v7_book20.json` (`source_text`, `translated_by`; chunk inputs
+  copied to sources/). Priests in one form each across the book: Tukowski 329, Dulewicz 374, Szyłejko 61,
+  Stefanowicz 20; the unlisted parish priest made uniform as "Jerzy [?] Semenowicz [?]" (28 places; 0057_L3 was
+  "Hieronim Sesenowicz [?]"). Site rebuilt (`BOOK_MODEL=plunge-v7 BOOK_TRANSLATIONS=translations/translations_v7_book20.json`):
+  150 spreads, 797 entries placed. Not committed, not pushed.
+- **From the translators' reports (not acted on):**
+  - Draft faults: scan 4 (0004_L1–L7) has godparents' sentences in the parents column and an empty
+    godparents column; 0141_L7, 0147_L5, 0147_L7 still hold two or three entries; margins shifted
+    against the rows on scans 28–29, 99 and 133; 0057_L1–L4 in another hand, nearly unread; 0041_L2 /
+    0041_L4 same parents and godparents (two children or one entry twice).
+  - The recognizer reads Туковскимъ as "Жуковскимъ" almost everywhere, Іюля as "Іюнья" (June in runs
+    of July entries: 0089–0093, 0141–0144), and many birth years impossibly (1835, 1865, 11855). The
+    translations keep what the draft says, with [?] and a note. A date check against the neighbouring
+    entries would settle most of them.
+  - Later visitation notes run into entries: 0051_L3/L4 (1875, a Kuliai priest), 0098_L3/L4 (dean's
+    visitation, 10 Sep 1856), 0147_L9.
+  - Glossary: the parish priest Semenowicz (baptises Feb 1855, godfather several times) is not in
+    section 5; given names not in the tables: Cyprian, Hipolit, Karol, Kordula, Leokadia, Izabela,
+    Krystyna, Inocenta, Dionizy, Łucja, Marcelin, Placyda; "Пронимъ" three times, probably Іеронимъ; the
+    other parish "Кунѣвскаго / Кулѣвскаго" (Kuliai?) is written several ways.
+  - EXAMPLES_book18.json (finished 1849–1854 entries) has "Szyleiko" in English where the glossary
+    fixes Szyłejko: the 1849–1854 English has that inconsistency.
+- **Rietavas reading round started** (5 Opus readers, 3 whole entries each, 425 lines of 1828/1/7 spread
+  over the book: 11 train / 2 validation / 2 test entries; `training/labels/round_2026-12-08/`). Blind,
+  single reader, as on Salantai. Purpose: lines of the Rietavas hands for a recognizer that reads this
+  parish (crnn-ru-v3 on the hand of 1881–1882 gives dates in half the entries), before any translation.
+- **Reading round back** (5 Opus readers, 97–161k tokens each, about 600k in all, 4–8 minutes): 425 lines,
+  198 image_checked (47%; Salantai's round gave 29%), 219 draft, 8 rejected (blank strips, one crop with
+  an interlinear correction). Merged with `merge_single_reading.py`. The earlier labels of this book are
+  all out of annotations.json now: the 160 kept by box overlap failed the image checksum (the crop
+  pixels changed), so only this round's 425 records are in (139 train / 32 validation / 27 test checked).
+  Readers: the upright hands of 1877–1880 read well; the fast slanted hand of 1881–1882 (0177_R1,
+  0196_L3, 0159_R3) could not be read reliably even at 3–4x zoom, names there are guesses. Priests seen:
+  Иванъ Петронайтисъ (written Петрайтисомъ in 1877?), Іосифъ Добкевичъ (1878), Иванъ Кетурак[ис?] (1881);
+  godparents of 0054_L3: Князь Михаилъ Огинскій and his wife.
+- crnn-ru-v3 on the new Rietavas lines: validation 7.5% CER (32 lines), test 7.5% (27 lines).
+  Candidate crnn-ru-v5-candidate training (all books' train+validation, Rietavas x3, Salantai x3).
+- Rietavas 1828/1/2 (1855–1860) drafted with v3: 1,293 entries, dates and names parsed in 85–95%, the
+  priest in almost none after 1855 (wording the parser does not know).
+- **crnn-ru-v5** (the candidate, adopted; models/crnn-ru-v5): 490 test lines of eight books 3.69% CER
+  (309 errors in 8,382 characters, 310 exact) against 3.85% for v3 (323, 307). Rietavas 7.5% -> 4.9%,
+  Salantai 3.9% -> 2.3%, Plungė books within +-0.9 points (1867–1874 4.8% -> 5.7%, 1849–1854 6.1% -> 5.6%).
+  `pipeline/redraft_book.sh` (new): redraft a laid-out book with another recognizer. Rietavas 1828/1/7
+  redrafted with v5: 1,212 entries; baptism date parsed in 1881: 147 of 248 (v3: 118 of 250).
+- **Hugging Face upload of v5 NOT done:** the upload was refused by the session's permission check.
+  The folder is ready (card updated, weights copied): /mnt/ssd240gb/anna/samogitia-htr/hf-model.
+- **LT_GLOSSARY section 12 (Rietavas 1828/1/7)** written from the v5 drafts and the readers' lines:
+  formula, clergy (Józef Dobkiewicz, Jan Petronaitis, Antoni Zawkiewicz [?], Jan Keturakis [?]),
+  townships (Labardžių, Andriejavo, Žarėnų: the clerk's Ж is drafted as Ф), 13 villages with fixed forms.
+  Unreviewed; village forms from general knowledge, no gazetteer for Rietavas yet.
+- **Rietavas translation pilot started:** 1,212 entries in 34 chunks of 36
+  (`data/rietavas-1828-1-7/processed/translations/round_2026-12-08/`); chunks 1–10 (360 entries: 1877 and
+  most of 1878) with 5 Opus translators, EN + LT. The margin column of this book has not been read.
+- **Rietavas pilot back** (5 Opus translators, 199–221k tokens each, about 1.04M, 13–15 minutes): 360 of
+  360 entries (1877 and 1878 to early January 1879), every file in order. Merged into
+  `data/rietavas-1828-1-7/processed/translations/translations_v5_rietavas7.json`.
+  - The parish priest is Антонъ Зовкѣвичъ, not a vicar: every translator reported "мѣстнымъ
+    Настоятелемъ" with him (73 mentions). Surname looked up on the crops (0015_R2_baptism_09/10,
+    0038_R2_godparents_03–05): "Зовкѣ-вичемъ", "Зовкѣвичъ" with a plain З and о. Glossary 12.2 now
+    "Antoni Zowkiewicz", parish priest; replaced in the merged file (146 strings).
+  - Section 12.1 said "vardais" for two given names against section 1's "vardu": my mistake, corrected
+    in the glossary and in the merged file (259 entries; the three twin entries keep "vardais").
+  - New in 12.2: Ignacy / Jan Skudowicz [?] (December 1878, no rank written; once drafted Ствріевичемъ);
+    once "Іосифомъ Янковичемъ" (0022_R1), perhaps Dobkiewicz. 12.3: Alsėdžiai added.
+  - Not settled: villages Іомонтлавк- (13 times), Мейнарт- (okolica), Ведегян-, Викахъ/Эикахъ, Янкайц-,
+    Плі…рахъ, Скрабляхъ; townships Шодловской, Гадуновской, Константиновской; the child's name
+    "Алелія" (8 times, probably Анелія); Ж drafted as Ф in surnames too.
+- **Rietavas 1879–1880 translation started** (chunks 11–20 with 5 Opus translators; 21–24 to follow).
+  1881–1882 (chunks 25–34, 348 entries) are NOT being translated: the hand is read too poorly.
+- **Rietavas 1877–1880 translated** (12 Opus translators in all for this book, 199–239k tokens each, about
+  2.6M): chunks 1–24, 864 of 864 entries (1877 to 18 February 1881), EN + LT, every file in order, no
+  Cyrillic in the translated columns. Merged into `translations_v5_rietavas7.json` with three
+  book-wide corrections: Zowkiewicz (146 strings), "vardu" for two given names (259; six twin entries
+  keep "vardais"), English -skii / -skaia made -ski / -ska (260 strings). Priests in the merged file:
+  Petronaitis 400, Dobkiewicz 331, Zowkiewicz 171. Chunks 25–34 (1881–1882, 348 entries) not translated.
+- **Local reading page for Rietavas 1877–1882** (`site/rietavas-1877-1882`, crnn-ru-v5 drafts): 207
+  spreads, 1,212 entries placed, page images cut and WebP copies made (63 MB, local only, not on Hugging
+  Face). Loads in headless Firefox at http://100.107.252.39:8751/rietavas-1877-1882/ (seen: the book
+  opens on scan 73 with the year bar; entries not inspected in the browser). library.json unchanged;
+  make_library.py now lists the book as open. Not committed, not pushed, not on the public site.
+- **From the Rietavas translators (not acted on):**
+  - Right pages read as ONE row holding three entries: 0074_R1, 0075_R1 (the row rules were not found on
+    those sides; the translators numbered the fragments (1)–(3), order uncertain).
+  - Drafts get worse from January 1880: birth year "1881 / 1886" in 1880 entries (about 30), months
+    Іюня/Іюля unreliable, townships in a dozen spellings (Ж of Жоранской drafted Ф, Я, Ш, М, Іе).
+  - Other officiants: a vicar of Andriejavas "Вевревичемъ / Влеревичемъ" (0113_R1, 0119_L2); "Лвлданскимъ
+    Ксендзомъ Явгенемъ" (0132_R1, 0132_R2); a priest godfather "кс. Пирещкій" (0124_L3); "Пгронимъ
+    Зиневичемъ" (0112_R1). Zowkiewicz baptises into February 1881.
+  - Prince Ogiński as godfather: 0054_L3, 0042_L1, 0091_L3 (with "Maria, wife of Prince Быдана
+    [Bohdan?] Ogiński"), 0147_L2 ("Княдъ Богдамъ").
+  - Glossary gaps: побилетный солдатъ (soldier on leave), односеліе, Амелія against Анелія ("Алелія"),
+    "Два" for Ева, "Ивонъ" for Иванъ, Цыпріянъ (Cyprijonas or Kiprijonas), townships Константиновской,
+    Колтынянской (Kaltinėnai?), Шылельской (Šilalė?), Вевиржанской (Veiviržėnai?), Россіенскаго уѣзда;
+    villages Іомонтлавк- (about 25 times), Викахъ / Эикахъ, Янкайц-, Ведегян-, Пивовар-, Мейнарт-,
+    Наргальвишк-.
+  - Possible duplicates or twins entered separately: 0114_L1/L2, 0121_R3/0122_L1, 0115_L1/L2,
+    0146_R1/R2, 0101_R2/R2b.
+- **All eight Rietavas books drafted with crnn-ru-v5** (run_book.sh with v3 for layout and lines, then
+  redraft_book.sh; field tagger on). Entries, and the share with a parsed baptism date / child / father /
+  village / priest:
+  1828/1/2 (1855–1860) 1,291: 84 / 91 / 88 / 93 / 11% (priest wording unknown to the parser);
+  1828/1/3 (1863–1870) 1,638: 62 / 95 / 87 / 89 / 96%; 1828/1/6 (1871–1877) 1,703: 52 / 82 / 76 / 81 / 84%;
+  1828/1/7 (1877–1882) 1,212: 79 / 98 / 91 / 97 / 98%; 1828/1/8 (1882–1886) 1,258: 69 / 97 / 87 / 88 / 91%;
+  1828/1/10 (years found 1881–1892) 1,377: 81 / 96 / 86 / 86 / 97%; 1828/1/12 (1892–1899) 1,617 from 2,429
+  rows: 42 / 73 / 70 / 83 / 72% (layout: the columns are found on a minority of sides, see the count of
+  wide columns earlier today); 1828/1/15 (1899–1905) 1,791: 73 / 91 / 86 / 86 / 77%. 11,887 entries in
+  all. None of the seven other books has labels, a checked year split or a translation.

@@ -2241,13 +2241,13 @@
      "value": "Юргастнсомъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9734
+     "conf": 0.9772
     },
     "child_name": {
      "value": "рарбара",
      "source": "model",
      "by": "both",
-     "conf": 0.9255
+     "conf": 0.9971
     },
     "estate": {
      "value": "Крестьянъ",
@@ -2259,32 +2259,12 @@
      "value": "Плунгянской",
      "source": "model",
      "by": "both",
-     "conf": 0.9995
+     "conf": 0.9994
     },
     "maiden_and_surname": {
-     "value": "Ба раковскихъ Мачюцтіовъ",
+     "value": null,
      "source": "model",
-     "by": "rules"
-    },
-    "father": {
-     "value": "яна",
-     "source": "model",
-     "by": "tagger",
-     "conf": 0.9799,
-     "alt": {
-      "value": "янаиВФроникиицзъБѣоявскихъТалимовъцакосмыъсепппуговъдочьродившаяся1886годаЯнкаря17днявъМПлуагянысегоПриходаКрестьянъБеристовскойВомъПетра",
-      "by": "rules"
-     }
-    },
-    "mother": {
-     "value": "Фроники",
-     "source": "model",
-     "by": "tagger",
-     "conf": 0.9985,
-     "alt": {
-      "value": "Анны",
-      "by": "rules"
-     }
+     "by": "none"
     },
     "sex": {
      "value": "F",
@@ -2294,35 +2274,17 @@
     "birth_month": {
      "value": 1,
      "source": "model",
-     "by": "tagger",
-     "conf": 0.88,
-     "alt": {
-      "value": "00-17",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9989
     },
     "birth_day": {
      "value": 17,
      "source": "model",
-     "by": "tagger",
-     "conf": 0.88,
-     "alt": {
-      "value": "00-17",
-      "by": "rules"
-     }
-    },
-    "village": {
-     "value": "Лонкославки",
-     "source": "model",
-     "by": "tagger",
-     "conf": 0.9871,
-     "alt": {
-      "value": "Лонкославки хг При",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9989
     },
     "godparents": {
-     "value": "Контантынъ Талнмаъ съ Барбарою Бѣлявскаюо девиегоВосріемнсками оли Юзефъ Сеарнъ съ воко Акуруся Равицког супругоюо",
+     "value": "Контантынъ Талнмаъ съ Барбарою Бѣлявскаюо девиего",
      "source": "model",
      "by": "rules"
     },
@@ -2332,68 +2294,207 @@
      "by": "both",
      "conf": 0.9999
     },
+    "birth_date": {
+     "value": "1886-01-17",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9989
+    },
+    "father": {
+     "value": "яна",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9806
+    },
+    "mother": {
+     "value": "Фроники",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9985
+    },
     "maiden_name": {
      "value": "Бѣ оявскихъ",
      "source": "model",
      "by": "tagger",
-     "conf": 0.9911,
-     "alt": {
-      "value": "Ба раковскихъ",
-      "by": "rules"
-     }
+     "conf": 0.994
     },
     "family_surname": {
      "value": "Талимовъ",
      "source": "model",
      "by": "tagger",
-     "conf": 0.8243,
-     "alt": {
-      "value": "Мачюцтіовъ",
-      "by": "rules"
-     }
+     "conf": 0.9899
+    },
+    "village": {
+     "value": "М Плуа гяны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9766
     },
     "godfather": {
      "value": "Контантынъ Талнмаъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9948
+     "conf": 0.9968
     },
     "godmother": {
      "value": "Барбарою Бѣлявскаюо",
      "source": "model",
-     "by": "tagger",
-     "conf": 0.8913,
-     "alt": {
-      "value": "Барбарою",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 0.9878
     },
     "godmother_status": {
-     "value": "Бѣлявскаюо девиегоВосріемнсками оли Юзефъ Сеарнъ съ воко Акуруся Равицког супругоюо",
-     "source": "model",
-     "by": "rules",
-     "conf": 0.5835,
-     "alt": {
-      "value": "Равицког супругоюо",
-      "by": "tagger",
-      "conf": 0.5835
-     }
-    },
-    "birth_date": {
-     "value": "1886-01-17",
+     "value": "девиего",
      "source": "model",
      "by": "tagger",
-     "conf": 0.88,
-     "alt": {
-      "value": "00-17",
-      "by": "rules"
-     }
+     "conf": 0.9955
     }
    },
    "text": {
-    "baptism": "Тысгяча восемъ сотъ восемдесятъ сестаго го да Января вонемноу цатаго дня въ Плунгянеемъ Р.К Кнходскомъ Констелѣъ Викар нымъ Кс. Юргастнсомъ оке щенъ младенецъ именемъ рарбара со всѣмнобря дами Таиннва - Тыссяча восемъсотъ восемдесятъъ шестио года Янкаря девятьнаго цатагодня въ Плунгянскомъ РК приходскомъ Костелѣъ Викар нымъ Кс. Юргайтасомъ о креценъ млденецъ име немъ КазКмѣрусъ со всосми обрядами Таинатва-",
-    "parents": "Крестьянъ Плунгянской Вол. янаи В Фроники ицзъ Бѣ оявскихъ Талимовъ цакосмыъ сепппуговъ дочь родившаяся 1886 года Янкаря 17 дня въ М Плуа гяны сего Прихода Крестьянъ Беристовской Вомъ Петра и Анны ицъ Ба раковскихъ Мачюцтіовъ замонныхъ суптіднъ самъродившінся 1886 года Ян варя 18 дня во деревни Лонкославки хг При хода -",
-    "godparents": "Воспріемниками были Контантынъ Талнмаъ съ Барбарою Бѣлявскаюо девиегоВосріемнсками оли Юзефъ Сеарнъ съ воко Акуруся Равицког супругоюо -"
+    "baptism": "Тысгяча восемъ сотъ восемдесятъ сестаго го да Января вонемноу цатаго дня въ Плунгянеемъ Р.К Кнходскомъ Констелѣъ Викар нымъ Кс. Юргастнсомъ оке щенъ младенецъ именемъ рарбара со всѣмнобря дами Таиннва -",
+    "parents": "Крестьянъ Плунгянской Вол. янаи В Фроники ицзъ Бѣ оявскихъ Талимовъ цакосмыъ сепппуговъ дочь родившаяся 1886 года Янкаря 17 дня въ М Плуа гяны сего Прихода",
+    "godparents": "Воспріемниками были Контантынъ Талнмаъ съ Барбарою Бѣлявскаюо девиего"
+   }
+  },
+  {
+   "row_id": "0006_L1b",
+   "register_year": 1886,
+   "scan": 6,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/plunge-1886-1890/processed/rows/0006_L1.jpg",
+   "split_from": "0006_L1",
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 1,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "baptism_day": {
+     "value": 19,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "priest": {
+     "value": "Юргайтасомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9831
+    },
+    "child_name": {
+     "value": "КазКмѣрусъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9961
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": "Беристовской",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9959
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_month": {
+     "value": 1,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9989
+    },
+    "birth_day": {
+     "value": 18,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9989
+    },
+    "village": {
+     "value": "Лонкославки",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9906,
+     "alt": {
+      "value": "Лонкославки хг При",
+      "by": "rules"
+     }
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": "1886-01-19",
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "birth_date": {
+     "value": "1886-01-18",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9989
+    },
+    "father": {
+     "value": "Петра",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9982
+    },
+    "mother": {
+     "value": "Анны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9979
+    },
+    "maiden_name": {
+     "value": "Ба раковскихъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9944
+    },
+    "family_surname": {
+     "value": "Мачюцтіовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9916
+    },
+    "godfather": {
+     "value": "Юзефъ Сеарнъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9972
+    },
+    "godmother": {
+     "value": "воко",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8587
+    },
+    "godmother_status": {
+     "value": "Акуруся Равицког супругоюо",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9269
+    }
+   },
+   "text": {
+    "baptism": "Тыссяча восемъсотъ восемдесятъъ шестио года Янкаря девятьнаго цатагодня въ Плунгянскомъ РК приходскомъ Костелѣъ Викар нымъ Кс. Юргайтасомъ о креценъ млденецъ име немъ КазКмѣрусъ со всосми обрядами Таинатва-",
+    "parents": "Крестьянъ Беристовской Вомъ Петра и Анны ицъ Ба раковскихъ Мачюцтіовъ замонныхъ суптіднъ самъродившінся 1886 года Ян варя 18 дня во деревни Лонкославки хг При хода -",
+    "godparents": "Восріемнсками оли Юзефъ Сеарнъ съ воко Акуруся Равицког супругоюо -"
    }
   },
   {

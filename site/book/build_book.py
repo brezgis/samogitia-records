@@ -143,7 +143,7 @@ def layout_cols(scan, side):
 SIDE_WORDS = {"en": ("No.", {"M": "boy", "F": "girl"}, "born", "baptised", "Later note"),
               "lt": ("Nr.", {"M": "berniukas", "F": "mergaitė"}, "gimė", "pakrikštyta(s)", "Vėlesnė pastaba"),
               "pl": ("Nr", {"M": "chłopiec", "F": "dziewczynka"}, "ur.", "ochrzcz.", "Późniejsza adnotacja"),
-              "ru": ("№", {}, "рожд.", "крещ.", "Позднейшая запись")}
+              "ru": ("№", {"M": "муж. пола", "F": "жен. пола"}, "рожд.", "крещ.", "Позднейшая запись")}
 
 def side_html(c, lang, name=None):
     """Printed columns 1-3 for one entry: margin surname, No., sex, days, later note.
@@ -151,7 +151,9 @@ def side_html(c, lang, name=None):
     no, sex, born, bapt, note = SIDE_WORDS[lang]
     name = name or (c.get("margin_lt") if lang == "lt" else c.get("margin_en") if lang == "en" else c.get("margin_surname"))
     bits = [c.get("entry_no") and f"{no} {c['entry_no']}",
-            sex.get(c.get("sex")) if lang != "ru" else c.get("sex_letter"),
+            # Russian: the letter written on the page (М / Ж) where the form has one; a form with count
+            # columns for boys and girls (Salantai) has no letter, and the column filled is named instead
+            sex.get(c.get("sex")) if lang != "ru" else c.get("sex_letter") or sex.get(c.get("sex")),
             c.get("birth_day") and f"{born} {c['birth_day']}", c.get("baptism_day") and f"{bapt} {c['baptism_day']}"]
     out = (f'<b>{html.escape(name)}</b><br>' if name else "") + html.escape(", ".join(b for b in bits if b))
     nt = c.get("notes_lt") if lang == "lt" else c.get("notes_en") if lang in ("en", "pl") else c.get("notes_ru")
@@ -187,7 +189,7 @@ def reconcile_surname(r, sn):
 
 SPLIT_TOL = 15   # px: a line whose centre lies this far above an entry's opening line still belongs to that entry
 
-def derive_geometry(per_scan, cells, line_boxes, skip, queue):
+def derive_geometry(per_scan, cells, line_boxes, skip, queue, folded_rows=()):
     """Cell boxes for entries that have none of their own in the line proposals, so every entry in the
     drafts can be placed. Returns (geom, kind, side_from):
       geom      {(row, cell): bbox} for derived cells, and shrunk cells of the rows they were split from;
@@ -217,6 +219,26 @@ def derive_geometry(per_scan, cells, line_boxes, skip, queue):
     for scan, recs in per_scan.items():
         for side in ("L", "R"):
             here = {r: e for r, e in recs.items() if e["page"] == side and r not in skip}
+            # 0. a layout row folded into the entry above (assemble_drafts.py) has lines but no record: its
+            #    lines belong to the box of the real row above it, unless that row has pseudo-rows (step 2
+            #    shares the lines out among them). A row with nothing above it on its side (a printed heading,
+            #    the end of an entry from the page before) is left out.
+            has_kids = {e["split_from"] for e in here.values() if e.get("split_from")}
+            tops = sorted((min(cells[(r, c)][1] for c in CELLS if (r, c) in cells), r) for r, e in here.items()
+                          if not e.get("split_from") and any((r, c) in cells for c in CELLS))
+            lined = {r for (r, c) in line_boxes if r[:4] == f"{scan:04d}" and r[5:6] == side}
+            for f in sorted(r for r in (lined | set(folded_rows)) if r[:4] == f"{scan:04d}" and r[5:6] == side and r not in here and r not in skip):
+                ftop = min((b[1] for c in CELLS for b in line_boxes.get((f, c), [])), default=None)
+                above = [r for t, r in tops if ftop is not None and t <= ftop]
+                if not above or above[-1] in has_kids:
+                    continue
+                r = above[-1]
+                for c in CELLS:
+                    bs = line_boxes.get((f, c))
+                    if bs and (r, c) in cells:
+                        pb = geom.get((r, c)) or cells[(r, c)]
+                        geom[(r, c)] = [pb[0], pb[1], pb[2], max(pb[3], max(b[3] for b in bs))]
+                        kind.setdefault(r, "folded")
             # 1. real rows missing a column
             for row, e in here.items():
                 if e.get("split_from") or all((row, c) in cells for c in CELLS):
@@ -295,9 +317,9 @@ def derive_geometry(per_scan, cells, line_boxes, skip, queue):
                         pb = cell_of(parent, c)
                         inside = [x for x in region[c] if (j == 0 or (x[1] + x[3]) / 2 >= a - SPLIT_TOL)
                                   and (j == len(starts) or (x[1] + x[3]) / 2 < b - SPLIT_TOL)]
-                        if j == 0:                       # the parent: only ever cut short
+                        if j == 0:                       # the parent: ends with its own last line before the cut
                             y1 = max((x[3] for x in inside), default=b)
-                            if pb[3] > y1:
+                            if pb[3] != max(pb[1] + 10, int(min(y1, b))):
                                 geom[(r, c)] = [pb[0], pb[1], pb[2], max(pb[1] + 10, int(min(y1, b)))]
                                 kind[r] = "split-parent"
                         else:
@@ -314,6 +336,21 @@ def derive_geometry(per_scan, cells, line_boxes, skip, queue):
                         if q and q[0] <= s + 8 < q[1] and not (q[0] <= p_top < q[1]) \
                                 and sum(q[0] <= (t or -1) + 8 < q[1] for t, _ in starts) == 1:
                             side_from[r] = f
+    # 3. an entry whose first lines are the end of the entry above (split_entries.py: tail_to / own_from on the
+    #    row, tail_lines on the entry above): the row's box starts at its own first line, the entry above
+    #    reaches down over the lines that are its end
+    for scan, recs in per_scan.items():
+        for row, e in recs.items():
+            cell_of = lambda r, c: geom.get((r, c)) or cells.get((r, c))
+            own = e.get("own_from") or {}
+            for c in CELLS:
+                b = cell_of(row, c)
+                if b and own.get(c) is not None and b[1] < own[c] < b[3] - 10:
+                    geom[(row, c)] = [b[0], int(own[c]), b[2], b[3]]
+            for c, (y0, y1) in (e.get("tail_lines") or {}).items():
+                b = cell_of(row, c)
+                if b and y1 > b[3]:
+                    geom[(row, c)] = [b[0], b[1], b[2], int(y1)]
     return geom, kind, side_from
 
 def main(args):
@@ -347,15 +384,27 @@ def main(args):
         for e in json.loads((P / name).read_text())["entries"]:
             if year == 1888 or e["row_id"] not in per_scan[e["scan"]]:
                 per_scan[e["scan"]][e["row_id"]] = e
-    focal = {}                                     # focal_y is kept in the drafts, not in the fields files
+    focal, extra, folded_rows = {}, {}, set()      # focal_y etc. are kept in the drafts, not in the fields files
     for year, name in YEARS:
         dp = P / name.replace("entries_", "year_draft_")
         if dp.exists():
-            for e in json.loads(dp.read_text())["entries"]:
+            doc = json.loads(dp.read_text())
+            folded_rows.update(doc.get("rows_folded_into_previous") or [])
+            for e in doc["entries"]:
                 if year == 1888 or e["row_id"] not in focal:
                     focal[e["row_id"]] = e.get("focal_y")
-    geo_in = {s: {r: {**e, "focal_y": focal.get(r)} for r, e in rows.items()} for s, rows in per_scan.items()}
-    derived, placed_kind, side_from = derive_geometry(geo_in, cells, line_boxes, skip, queue)
+                    extra[e["row_id"]] = {k: e[k] for k in ("split_from", "own_from", "tail_lines", "half", "half_of") if e.get(k)}
+    for r, x in extra.items():                    # the right-hand half of a seam row (split_seam_halves.py) lies in that row's cells
+        if x.get("half_of"):
+            for c in CELLS[1:]:
+                if (x["half_of"], c) in cells:
+                    cells[(r, c)] = list(cells[(x["half_of"], c)])
+                    line_boxes[(r, c)] = list(line_boxes.get((x["half_of"], c), []))
+    half = {r: x["half"] for r, x in extra.items() if x.get("half")}
+    half.update({r: "right" for r, c in side_cols.items() if c.get("right_page_only")})
+    own_cells = lambda r: CELLS[:1] if half.get(r) == "left" else CELLS[1:] if half.get(r) == "right" else CELLS
+    geo_in = {s: {r: {**e, **extra.get(r, {}), "focal_y": focal.get(r)} for r, e in rows.items()} for s, rows in per_scan.items()}
+    derived, placed_kind, side_from = derive_geometry(geo_in, cells, line_boxes, skip, queue, folded_rows)
     cells = {**cells, **derived}
     boxes_path = OUT / "page_boxes.json"
     boxes = json.loads(boxes_path.read_text()) if boxes_path.exists() else {}
@@ -378,10 +427,10 @@ def main(args):
         for row, e in per_scan.get(scan, {}).items():
             side = e["page"]
             x0, y0, x1, y1 = boxes[key][side]
-            if row in skip or not all((row, c) in cells for c in CELLS):
+            if row in skip or not all((row, c) in cells for c in own_cells(row)):
                 continue
             bx, cell_side = {}, {}
-            for c in CELLS:
+            for c in own_cells(row):       # a half-entry (one page of a seam scan) has only that page's cells
                 b = cells[(row, c)]
                 # two-page forms (layout_spread.py): a cell lies on the page its centre is on
                 cs = side
@@ -392,16 +441,20 @@ def main(args):
                 cx0, cy0, cx1, cy1 = boxes[key][cs]
                 bx[c] = [max(0, pct(b[0], cx0, cx1)), pct(b[1], cy0, cy1), min(99.4, pct(b[2], cx0, cx1)), pct(b[3], cy0, cy1)]
             band2 = None
+            if half.get(row) == "right" and len(set(cell_side.values())) == 1 and len(cell_side) == len(bx):
+                side, cell_side = next(iter(cell_side.values())), {}      # the entry is the facing page's alone
+                x0, y0, x1, y1 = boxes[key][side]
             if cell_side:
                 other = next(iter(cell_side.values()))
                 ys = [v for c, s in cell_side.items() if s == other for v in (bx[c][1], bx[c][3])]
                 band2 = {"side": other, "band": [min(ys), max(ys)]}
             sc = side_cols.get(row) or side_cols.get(side_from.get(row))
-            if sc and sc.get("right_page_only"):   # the facing left page is from another opening: its margin is not this entry's
+            if half.get(row) == "right" or (sc and sc.get("right_page_only")):   # the facing left page is from another opening: its margin is not this entry's
                 sc = None
+            band = [min(b[1] for b in bx.values()), max(b[3] for b in bx.values())] if half.get(row) else [bx["baptism"][1], bx["baptism"][3]]
             lay = layout_cols(scan, side)
             sx0 = max(0.6, pct(lay[0], x0, x1)) if lay else 0.6
-            sx1 = max(sx0 + 2, bx["baptism"][0] - 0.3)
+            sx1 = max(sx0 + 2, bx["baptism"][0] - 0.3) if "baptism" in bx else sx0 + 2
             r, t = by[row], tr.get(row)
             names = t["names"] if t else []
             h = {"ru": {c: html.escape(e["text"].get(c) or "") for c in CELLS}}
@@ -429,10 +482,11 @@ def main(args):
                 "child": r.get("childEn", ""), "surname": r.get("surEn", ""), "surnameQ": r.get("surQ", False),
                 "surnameLt": r.get("surLt", ""), "childPl": (t or {}).get("child_pl", ""), "surnamePl": (t or {}).get("surname_pl", ""), "surnameSrc": r.get("surSrc", ""), "surnameAlt": r.get("surAlt", ""),
                 "childRu": r.get("child", ""), "surnameRu": (r.get("sur", "").split() or [""])[-1],
-                "band": [bx["baptism"][1], bx["baptism"][3]], "cells": bx, "html": h,
+                "band": band, "cells": bx, "html": h,
+                **({"half": half[row]} if row in half else {}),
                 **({"cellSide": cell_side, "band2": band2} if cell_side else {}),
                 "names": [n.split("->", 1) for n in names if "->" in n], "issues": issues,
-                "sideCols": sc, "sideBox": [round(sx0, 3), bx["baptism"][1], round(sx1, 3), bx["baptism"][3]] if sc else None,
+                "sideCols": sc, "sideBox": [round(sx0, 3), bx["baptism"][1], round(sx1, 3), bx["baptism"][3]] if sc and "baptism" in bx else None,
                 # a box derived in derive_geometry(), not read from the entry's own lines
                 **({"placed": placed_kind[row]} if row in placed_kind else {}),
                 **({"sideFrom": side_from[row]} if row in side_from else {})})

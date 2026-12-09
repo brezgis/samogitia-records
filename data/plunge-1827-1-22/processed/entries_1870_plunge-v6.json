@@ -21235,36 +21235,28 @@
     "baptism_month": {
      "value": 6,
      "source": "model",
-     "by": "tagger",
-     "conf": 1.0,
-     "alt": {
-      "value": "00-24",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 1.0
     },
     "baptism_day": {
      "value": 24,
      "source": "model",
-     "by": "tagger",
-     "conf": 1.0,
-     "alt": {
-      "value": "00-24",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 1.0
     },
     "priest": {
      "value": "Пацевичемъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9641
+     "conf": 0.9648
     },
     "child_name": {
      "value": "Викторія=Юліянна",
      "source": "model",
      "by": "tagger",
-     "conf": 0.894,
+     "conf": 0.99,
      "alt": {
-      "value": "Викторія=Юліяннасавсѣ-дмиобрядамиТаинТасячавосемсотъсемъесятагагодаІюнядвадцатьчетвертагаднявъПлунгянскамъР.К.приявдскомъКостелѣмѣстнымъКс.ПацевичемъокрещенодитяименемъЯнъ",
+      "value": "Викторія=Юліяннасавсѣ-дмиобрядамиТаин",
       "by": "rules"
      }
     },
@@ -21288,16 +21280,16 @@
      "value": "Людвика",
      "source": "model",
      "by": "both",
-     "conf": 0.9967
+     "conf": 0.9968
     },
     "mother": {
      "value": "Домнецели",
      "source": "model",
      "by": "both",
-     "conf": 0.9975
+     "conf": 0.998
     },
     "sex": {
-     "value": "M",
+     "value": "F",
      "source": "model",
      "by": "rules"
     },
@@ -21305,76 +21297,208 @@
      "value": 6,
      "source": "model",
      "by": "both",
-     "conf": 0.8825
+     "conf": 0.9973
     },
     "birth_day": {
      "value": 24,
      "source": "model",
      "by": "both",
-     "conf": 0.8825
-    },
-    "village": {
-     "value": "Ленладвкахъ",
-     "source": "model",
-     "by": "both",
-     "conf": 0.9651
+     "conf": 0.9973
     },
     "godparents": {
-     "value": "Зенонъ Пржелговскій съ Юлія ного Казимра Тамоли супругою. Воспріемника ми были: Геро нимъ Іанушасъ съ Барбараг Петрыкавнаг пвицею",
+     "value": "Зенонъ Пржелговскій съ Юлія ного Казимра Тамоли супругою",
      "source": "model",
      "by": "rules"
     },
     "baptism_date": {
      "value": "1870-06-24",
      "source": "model",
-     "by": "tagger",
-     "conf": 1.0,
-     "alt": {
-      "value": "00-24",
-      "by": "rules"
-     }
+     "by": "both",
+     "conf": 1.0
     },
     "birth_date": {
      "value": "1870-06-24",
      "source": "model",
      "by": "both",
-     "conf": 0.8825
+     "conf": 0.9973
     },
     "maiden_name": {
      "value": "Кавецка",
      "source": "model",
      "by": "both",
-     "conf": 0.9897
+     "conf": 0.9943
     },
     "family_surname": {
      "value": "Пернотовъ",
      "source": "model",
      "by": "both",
-     "conf": 0.9592
+     "conf": 0.9901
+    },
+    "village": {
+     "value": "Ерубанцяхъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9791
     },
     "godfather": {
      "value": "Зенонъ Пржелговскій",
      "source": "model",
      "by": "both",
-     "conf": 0.9964
+     "conf": 0.9972
     },
     "godmother": {
      "value": "Юлія ного",
      "source": "model",
      "by": "both",
-     "conf": 0.7716
+     "conf": 0.9342
     },
     "godmother_status": {
      "value": "Казимра Тамоли супругою",
      "source": "model",
      "by": "both",
-     "conf": 0.8497
+     "conf": 0.9791
     }
    },
    "text": {
-    "baptism": "Тысяча восемсотъ семьесятаго года Іння двадцатьчетвертаго дня въ Плунгянскомъ Р.К. приходскамъ Костелѣ мѣстнымъ Кс. Пацевичемъ окрещена дитя именемъ Викторія=Юліянна са всѣ-д ми обря дами ТаинТасяча восемсотъ семъ есятага года Іюня двад цатьчетвертага дня въ Плунгянскамъ Р.К. приявдскомъ Костелѣ мѣстнымъ Кс. Пацевичемъ окрещено дитя именемъ Янъ са всѣми обрядами Таинства.",
-    "parents": "Крестьянъ Людви ка и Домнецели урожденнай Кавецка Пернотовъ законныъ супру говъ дачь радившаяся сего 1870. га да Іюня 24. дня въ ер. Ерубанцяхъ сега прихада. Крестьяна Казимира и Анны урожденной Пет рикавна Шимковъ заканныъ супруговъ сынъ радившійся сего ѣ870. гада Ганя 24. дня въ дер. Ленладвкахъ сего при",
-    "godparents": "Воспріемни ка ми были: Зенонъ Пржелговскій съ Юлія ного Казимра Тамоли супругою. Воспріемника ми были: Геро нимъ Іанушасъ съ Барбараг Петрыкавнаг пвицею. -"
+    "baptism": "Тысяча восемсотъ семьесятаго года Іння двадцатьчетвертаго дня въ Плунгянскомъ Р.К. приходскамъ Костелѣ мѣстнымъ Кс. Пацевичемъ окрещена дитя именемъ Викторія=Юліянна са всѣ-д ми обря дами Таин",
+    "parents": "Крестьянъ Людви ка и Домнецели урожденнай Кавецка Пернотовъ законныъ супру говъ дачь радившаяся сего 1870. га да Іюня 24. дня въ ер. Ерубанцяхъ сега прихада.",
+    "godparents": "Воспріемни ка ми были: Зенонъ Пржелговскій съ Юлія ного Казимра Тамоли супругою."
+   }
+  },
+  {
+   "row_id": "0098_R1b",
+   "register_year": 1870,
+   "scan": 98,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/plunge-1827-1-22/processed/rows/0098_R1.jpg",
+   "split_from": "0098_R1",
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 6,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "baptism_day": {
+     "value": 24,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "priest": {
+     "value": "Пацевичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9667
+    },
+    "child_name": {
+     "value": "Янъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.994
+    },
+    "estate": {
+     "value": "Крестьяна",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": "Пет рикавна Шимковъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Казимира",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9975
+    },
+    "mother": {
+     "value": "Анны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9981
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_day": {
+     "value": 24,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9982
+    },
+    "village": {
+     "value": "Ленладвкахъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9677
+    },
+    "godparents": {
+     "value": "Геро нимъ Іанушасъ съ Барбараг Петрыкавнаг пвицею",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1870-06-24",
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "maiden_name": {
+     "value": "Пет рикавна",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9936
+    },
+    "family_surname": {
+     "value": "Шимковъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9906
+    },
+    "godfather": {
+     "value": "Геро нимъ Іанушасъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9967
+    },
+    "godmother": {
+     "value": "Барбараг Петрыкавнаг",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9882
+    },
+    "godmother_status": {
+     "value": "пвицею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9987
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9982
+    }
+   },
+   "text": {
+    "baptism": "Тасяча восемсотъ семъ есятага года Іюня двад цатьчетвертага дня въ Плунгянскамъ Р.К. приявдскомъ Костелѣ мѣстнымъ Кс. Пацевичемъ окрещено дитя именемъ Янъ са всѣми обрядами Таинства.",
+    "parents": "Крестьяна Казимира и Анны урожденной Пет рикавна Шимковъ заканныъ супруговъ сынъ радившійся сего ѣ870. гада Ганя 24. дня въ дер. Ленладвкахъ сего при",
+    "godparents": "Воспріемника ми были: Геро нимъ Іанушасъ съ Барбараг Петрыкавнаг пвицею. -"
    }
   },
   {
