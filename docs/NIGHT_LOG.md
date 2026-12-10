@@ -897,3 +897,200 @@ translation, model training ... as you can"). Entries are appended as work compl
   rows: 42 / 73 / 70 / 83 / 72% (layout: the columns are found on a minority of sides, see the count of
   wide columns earlier today); 1828/1/15 (1899–1905) 1,791: 73 / 91 / 86 / 86 / 77%. 11,887 entries in
   all. None of the seven other books has labels, a checked year split or a translation.
+
+## 2026-12-08, evening (Anna back; her go-ahead on the open points)
+
+- **Committed** (dc858e57, local only, not pushed): everything up to the eight-book Rietavas drafts,
+  including the 20 November work.
+- **crnn-ru-v5 uploaded to Hugging Face** (brezgis/samogitia-plunge-htr: crnn-ru-v5/best_model.pt and
+  symbols.txt, card updated) after Anna's yes.
+- **Polish for the seven books that have English and Lithuanian** (Anna chose this scope; the seven other
+  Rietavas books wait for better drafts). `pipeline/pl_chunks.py` cuts a finished translations file into
+  chunks of 50 (source, English, names, issues): 10,797 entries in 220 chunks under each book's
+  `processed/translations/round_pl/`. Instructions `docs/PL_ROUND_INSTRUCTIONS.md`, examples
+  `docs/PL_EXAMPLES_book18.json`, new glossary section 11 in `docs/PL_GLOSSARY.md` (Plungė 1854–1857,
+  Salantai, Rietavas: church and parish phrases, clergy, townships; villages mechanical from the Russian;
+  unreviewed, place names from memory). Opus translators, two chunks each, five at a time;
+  `pipeline/merge_pl_round.py` merges and checks. Estimate given to Anna: about 27M subagent tokens.
+- **The hand of 1881–1882 (Rietavas 1828/1/7).** Whole rows are readable (I read 0194_R2 from the row
+  image); the earlier readers had line strips only. crnn-ru-v3 on the 48 checked lines of this hand:
+  13.9% CER against 4.5% on the 150 lines of the 1877–1880 hands. Undoing the slant by shearing the line
+  image helps only a little (10.9% at shear 0.3, worse beyond), so labels are the lever. Second reading
+  round prepared: 15 entries of scans 143–205 (381 lines; 11 train / 2 validation / 2 test),
+  `training/labels/round_2026-12-08b/`, the readers get the whole-row image as well
+  (`reading_sheets.py --scans`, `row_image` in the manifest).
+- **Rietavas 1828/1/12 (1892–1899): why the columns were missing.** The printed rule between the first
+  two text columns is too faint to register on most left pages, so one 1,010 px column was found and the
+  cells fell back to page fractions. New `pipeline/layout_template.py` (run_book.sh with
+  LAYOUT_TEMPLATE=1): lines up the rules of all left sides, and all right sides, of a book, keeps the
+  positions most sides share, and writes per side `text_cols` (the page's own rule where it has one,
+  the template's position otherwise; a rule missing from one side's template is placed in the other
+  side's proportion). `segment_lines.py` uses text_cols when present. Dry runs: 1828/1/12 265 of 268 left
+  and 265 of 272 right sides get text cells (514/508/272 and 507/501/411 px); 1828/1/7, 1828/1/2 and
+  Plungė 1827/1/24 give their known cells. Also `layout.py`: a weak stray rule no longer hides the real
+  row rule that follows within one row height (scan 61: 905 against 1159). Book 12 being re-run.
+- **Rietavas 1828/1/12 re-run** (LAYOUT_TEMPLATE=1, crnn-ru-v5, tagger): 2,423 rows, 2,053 entries (before:
+  1,617 of 2,429 rows), 1892–1899. Filled: baptism date 74% (42), child 88% (73), father 81% (70),
+  village 86% (83), priest 88% (72). Left pages 45% of entries, right 55%.
+- **Polish, first wave back** (5 translators, 100 entries each, 279–295k tokens each): 500 entries, all
+  files in order and clean of Cyrillic / Lithuanian letters. Their questions are answered in the new
+  PL_GLOSSARY section 11.6 (standard Polish form for given names outside §6, Іо- → Jo-, misread
+  locative endings, garbled villages and townships matched to listed ones, a table of recurring
+  Rietavas villages, terms). The first wave was written before 11.6: its "Macej [?]", "Lucija [?]",
+  "Kristina [?]" and similar need a mechanical pass at merge time; Rietavas out_001/002 already had
+  Io- → Jo- and Budriki → Budryki applied.
+- **Slanted-hand reading round**: first three readers 93 of 215 lines image_checked (43%; this hand
+  gave 33% in the morning round), names mostly bracketed; 0166_L4 is cut off at the bottom and 0160_R3
+  lacks the first line of each column (row boundaries on those scans).
+- **GPU handed to the cs231-pa3 queue** (Anna's note from that session, about 23:50): my redraft of
+  1828/1/7 with the new candidate was stopped mid-recognition (nothing written; latest_predictions.txt
+  still names the v5 run) and no GPU job is started from here while that queue runs. Waiting on the GPU:
+  redraft of 1828/1/7 with crnn-ru-v6, re-runs of 1828/1/3, 6, 15 with LAYOUT_TEMPLATE=1 (the template
+  would give text cells on 384 / 478 / 462 sides where the current rules find 333 / 369 / 420).
+- **Slanted-hand round merged**: 381 lines, 160 image_checked (121 train / 15 validation / 24 test), 217
+  draft, 4 rejected; two of the 15 entries (0201_R1, 0155_R1) are in other hands. crnn-ru-v6 (candidate,
+  same recipe as v5, 4,243 lines): test lines of the 1881–82 hand 6.9% -> 4.4% CER (31 lines), 1877–80
+  3.8 -> 3.0 (20), pooled eight books 3.80 -> 3.87 (514 lines; Plungė 1867–74 5.6 -> 7.4 on 43 lines,
+  the others within 0.3). Kept as the Rietavas model, not uploaded, not a replacement for v5.
+- **train_crnn.py: checkpoints and --resume** (asked for from the cs231 session). State saved after every
+  epoch (temp file + rename) to OUT.pt.ckpt, removed when OUT.pt is written; cv mode one checkpoint per
+  fold and model under OUT_DIR/ckpt, finished models kept weights-only until all folds are scored. Every
+  epoch prints loss, seconds and time left, flushed. CPU test on 48 lines: stopped after epoch 1 and
+  resumed = uninterrupted run, weights identical; a checkpoint of another configuration is refused.
+  Not yet run on the GPU.
+- **Polish round, running notes (9 Dec, early hours).** About 280k tokens per translator (100 entries).
+  From the reports, for a later pass: (1) Plungė 1896–1902 English: the parish priest drafted
+  "Ленкевичемъ" is "Petkiewicz [?]" in many entries (0004_R1, 0005_L3, 0038_R3–R5, 0039_R2 …) and
+  Lenkiewicz in others; the Polish writes Lenkiewicz from chunk 7 on, Petkiewicz in chunks 1–2;
+  Szolkowski / Szołkowski both occur in the English. (2) The first chunks of each book (before
+  PL_GLOSSARY 11.6 and before the "do not identify more than the English" caution) have odd
+  transliterated given names (Macej [?], Lucija [?]) and some loose village / given-name
+  identifications, all with [?] and a note in issues_pl. (3) English sentence and `names` often
+  disagree on the family surname in 1886–90 and 1896–1902; the Polish follows the Cyrillic.
+  (4) Marianna in the English where the draft has Марціянна (Marcjanna) in several books.
+- **Polish merged for three books (9 Dec, about 01:10):** Salantai 666 of 666 translated entries, Plungė
+  1854–1857 791 of 791, Rietavas 1877–1880 864 of 864 (`merge_pl_round.py --write`: every row present and
+  in order, no Cyrillic or Lithuanian letters in the Polish sentences). Before merging, seven given names
+  from the earliest chunks were put into their standard form in the out files (Macej → Maciej, Lucija →
+  Łucja, Kristina → Krystyna, Marcian → Marcjan, Dionizij → Dionizy, Jozifat → Józafat, Cyprijan →
+  Cyprian; 14 fields). Reading pages rebuilt locally for the three books (Polish switch now shows
+  entries). `docs/PL_ROUND_CAUTION.md` holds the standing limits for translators (what may be identified
+  beyond the English). Not reviewed by a Polish reader; no sample review run yet.
+- **Six translators at once for a while** (Anna's limit is five): found at about 01:40 when recounting
+  launches against returns; one slot left unfilled to return to five. Count strictly from here.
+- **"Gintemin [?]" is probably Gintališkė.** Plungė 1886–90 chunk 17–18 has the township also as
+  "Гинтелишиской / Пинтелишской / Тантелишской"; the glossaries' unidentified "Гинтеминская / Гантеминская /
+  Бинтемнинская → Gintemin [?]" (LT/PL 4.5) fits Гинтелишская волость (Gintališkės valsčius, Telšiai
+  district, near Plateliai). From memory, not checked against a source. If confirmed: one replace in all
+  three languages (EN Gintališkė, LT Gintališkės valsčiaus, PL gminy Gintyliszki), and the mechanical
+  forms Tantelisz / Pintelisz / Gintelisz in the Polish chunks join it. Not changed yet.
+- **Polish round finished (9 Dec, 03:45).** 10,797 entries in 220 chunks, 108 Opus translators (two chunks
+  each, three for the last chunks of two books), five at a time except the stretch noted above; about 282k
+  tokens per translator, roughly 30M in all (estimate given to Anna: 27M). Merged with
+  `merge_pl_round.py --write`, each book complete, rows in order, no Cyrillic or Lithuanian letters in the
+  Polish sentences: Plungė 1854–57 791, 1867–74 2,078, 1886–90 1,706, 1896–1902 2,611, 1902–07 2,081,
+  Salantai 666, Rietavas 1877–80 864. With 1849–54 (1,591, November) Polish now stands at 12,388 of the
+  12,434 entries that have English (missing: 45 Salantai rows that have English but no Lithuanian and were
+  not chunked; 1 row of 1849–54). All seven reading pages rebuilt locally.
+- **What the Polish is not.** Not read by a Polish speaker and no review sample run. Rules changed during
+  the round (PL_GLOSSARY 11.6, then PL_ROUND_CAUTION.md, revised four times), so chunks differ by when
+  they ran: (1) first chunks of each book: looser identifications of given names and villages;
+  (2) family surnames where the English sentence and `names` disagree (frequent in 1886–90 and 1896–1902)
+  were formed under three successive rules (draft; `names`; margin / real-looking / sentence); both
+  readings are in issues_pl each time; (3) the parish priest of 1896–1902: chunks 7–12 write Lenkiewicz
+  wherever my note said so, later chunks follow the draft (Lenkiewicz or Petkiewicz); (4) "gminy
+  Gintemin [?]" stands in 264 sentences of 1886–90, 1896–1902 and 1902–07, with further mechanical
+  variants (Tantelisz, Pintelisz, Gintelisz …) in chunks before the one-form rule; (5) listed villages
+  matched "within two letters" far more often than the English did, each with the draft in issues_pl.
+- **Found in the English on the way (not changed):** sentence surname differs from `names` in many
+  entries of 1886–90 and 1896–1902; 1896–1902 chunk 24 uses Russian name forms (Anton, Petr);
+  0226_R3 of 1896–1902 says "Stanisława, daughter" where the draft has Станиславъ … сынъ; baptism days
+  misread (0229_L4 3 for 30, 0241_L5 13 for 30, 0061_L2 25 for 17 in 1896–1902; 0186_L2, 0213_R1,
+  0245_L5 in 1867–74; 0256_L3 in 1902–07); Marianna for drafted Марціянна and Maciej for Матвѣй in
+  several books; Domicela for drafted Домитилля (11 entries of 1896–1902); "peasants" dropped where the
+  draft has Крестьянъ (1867–74, 1873–74 entries); 0245_R4 of 1867–74 may be an illegitimate birth read
+  as married parents.
+- **GPU free again at 03:19** (cs231-pa3 queue: ALL DONE). Started: redraft of 1828/1/7 with crnn-ru-v6,
+  then run_book.sh with LAYOUT_TEMPLATE=1 on 1828/1/6, 1828/1/3, 1828/1/15 (crnn-ru-v5).
+- **Rietavas after the GPU came back (about 04:00).** 1828/1/7 redrafted with crnn-ru-v6 (tagger on): 1,212
+  entries; baptism date 84% (v5: 79), child 99, father 93, village 98, priest 99; the 380 entries of
+  1881–1882 alone: date 79% (crnn-ru-v3 in the morning: about half), child 98, village 98, priest 99.
+  Re-runs with LAYOUT_TEMPLATE=1 and crnn-ru-v5 (entries; % date / child / father / village / priest,
+  before in brackets): 1828/1/6 1,722 (1,703): 60 / 83 / 78 / 81 / 84 (52 / 82 / 76 / 81 / 84);
+  1828/1/3 1,699 (1,638): 69 / 98 / 90 / 91 / 97 (62 / 95 / 87 / 89 / 96); 1828/1/15 1,801 (1,791):
+  78 / 96 / 90 / 89 / 81 (73 / 91 / 86 / 86 / 77). 1828/1/3 (1863–1870): year inference files most of
+  the book under 1885–1889 (1863: 70, 1864: 235, 1865: 53, then 1885–1889: 1,341): a misread decade,
+  to look at.
+- **1881–1882 of 1828/1/7 sent for translation** (the last 348 entries, from the v6 draft): EN + LT + PL
+  in one pass, 10 chunks of 35, five Opus translators, `processed/translations/round_2026-12-09/`.
+- **Rietavas 1828/1/7 complete in four languages (9 Dec, about 04:30).** The last 348 entries (20 Feb 1881 –
+  July 1882) translated from the crnn-ru-v6 draft by five Opus translators (70 / 70 / 70 / 70 / 68
+  entries, 337–353k tokens each, about 1.7M): EN + LT + PL in one pass, every file in order, no Cyrillic.
+  Appended to `translations_v5_rietavas7.json` (now 1,212 entries, all with Polish); reading page rebuilt
+  with BOOK_MODEL=crnn-ru-v6 (207 spreads, 1,212 entries placed). The Russian shown for 1877–80 is now
+  the v6 draft; those translations were made from the v5 draft (kept in `source_text`).
+  Translators' verdict on 1881–82: formula, dates, priests, townships and listed villages come through;
+  nearly every personal name carries [?] ("the recognizer's guesses"); many impossible years (18811,
+  1888, 1861 …) and June/July slips kept as drafted; 0172_R1 is fragments of several entries; a third
+  clerk writes from May 1882 and reads worst (about 15 of the last 68 entries lack a part). Possible
+  Ogiński godparents in 0187_L1 and 0199_L2 left as drafted. LT_GLOSSARY 12.5 has the corrected years
+  of the clergy and the hand notes.
+
+## 9 December 2026, afternoon: township identified, English slips fixed, Polish review sample
+
+Anna: "can you fix 4, and please do all 1-3 (perhaps check the township name)".
+
+- **Township checked and replaced.** Гинтелишская волость is No. 4 in the 1890 list of the 18 volosts
+  of Тельшевский уезд (seat м. Гинтелишки; ru.wikipedia, after "Волости и гмины 1890 года", SPb 1892);
+  lt.wikipedia has Gintališkės valsčius (1861–1915, seniūnijos Beržoras, Gintališkė, Notėnai, Plateliai,
+  Paežeriai, Šateikiai; Gintališkė lies 6 km west of Plateliai). No other volost of the district
+  resembles "Гинтеминская". The Polish form Gintyliszki is SGKP II p. 573 as cited by lt.wikipedia; the
+  SGKP page itself was not read. Replaced in Plungė 1886–90, 1896–1902 and 1902–07: Lithuanian 358
+  sentences ("Gintališkės valsčiaus"), Polish 343 ("gminy Gintyliszki"), English 321 ("Gintališkė
+  district"), plus the notes and name lists. Where the English or Polish had a different garble
+  (Tistemni [?], Ilntelishk [?] …) it was replaced only when the Lithuanian of the same field had
+  already filed it under this township and the field names one township. The [?] is dropped.
+  Backups: `translations_*.before_fixes-2026-12-09.json`.
+- **Two more townships identified on the way, sentences not changed:** Бернатовская = Bernotavo
+  valsčius (Telšiai district, seat Bernotavas, later Paukštakiai; 1890 list No. 1); Лабардзевская =
+  Labardžių valsčius (Raseiniai district, Rietavas; printed Лобардевская, 1890 list No. 9). The Plungė
+  books still say "Bernatov [?]" / "Labardzev [?]" (about 2,000 sentences); no Polish historical form
+  found for either. Glossaries (LT 4.5, PL 4.5) say so.
+- **English slips fixed** (list of the morning): baptism days in 0229_L4, 0241_L5, 0061_L2 (1896–1902),
+  0186_L2, 0213_R1, 0245_L5 (1867–74), 0256_L3 (1902–07); 0226_R3 Stanisław, son; 0245_R4 of 1867–74
+  now an illegitimate birth in English and Polish (as the Lithuanian already had it); Marianna →
+  Marcjanna where the draft has Марціян- and the Lithuanian has Marcijona (English 52 entries, Polish
+  5); Domicela → Domitylla where the draft has Домит- and the Lithuanian has Domitilė (English 18,
+  Polish 15); Jacewicz → Pacewicz in the English of 1867–74 (443 entries; LT_GLOSSARY: every Jacewicz
+  in that book stands for Пацевичъ).
+  **Not changed:** Russian given-name forms in the English (Anton, Iosif, Ivan, Petr): they run through
+  all the English of 1886–1907 (hundreds of entries per book), so it is the English round's convention
+  there, not a slip of one chunk; Matvei / Maciej for Матвѣй (Polish has Mateusz, Lithuanian
+  Motiejus); "peasants" dropped in 1873–74 entries of 1867–74; sentence surname ≠ `names`.
+- Five reading pages rebuilt (1849–54, 1867–74, 1886–90, 1896–1902, 1902–07); tests 50 OK.
+- **Polish review sample (9 Dec, afternoon).** Eight Opus reviewers, one per book, 30 entries each spread
+  through the book (240 entries, 1.9% of the Polish), five at a time; about 150k tokens each, 1.2M in
+  all (estimate 1M). Instructions, samples and results: `docs/pl_review_2026-12-09/`. Reviewers judged
+  against the recognizer draft and the English, without images, and none is a native Polish reader.
+  Result: 123 entries no fault, 104 minor, 13 major (5.4%):
+  1849–54 5/24/1, 1854–57 17/12/1, 1867–74 15/15/0, 1886–90 13/13/4, 1896–1902 16/9/5, 1902–07 11/17/2,
+  Salantai 23/7/0, Rietavas 1877–82 23/7/0. No wrong date, sex, priest or estate in any of the 240;
+  one legitimacy fault (0046_R2b of 1902–07, inherited from the English). Eleven of the 13 majors are
+  names: a family surname taken from a misread margin or raw draft where the entry itself or the rest
+  of the book shows the real name (Gonusz/Jonusz, Gamonas/Ramonas, Marmont/Narmont, Tomaneski/
+  Tomaszewski, Besnowski/Czesnowski, Dawgen/Dawczelo …), and Maria for drafted Маріянна (three, all
+  1896–1902).
+  **Fixed from the review:** the 13 majors in the sample (each with a note in issues_pl); Maria →
+  Marianna wherever the field's draft has Маріян- and no Марія (Polish 26 fields, English 46,
+  Lithuanian 1); 123 stale "the English has Jacewicz" notes of 1867–74 and a dated remark on the nine
+  entries whose English was corrected today; leftover "Gintemin" in notes and name lists.
+  **Not fixed, by rule across a book (the reviewers' recurring patterns):** (1) family surnames of
+  1886–90, 1896–1902 and 1902–07: about one sampled entry in ten there has a surname a genealogist
+  would not find; needs a pass that checks each surname against the forms drafted elsewhere in the
+  book; (2) remarks and guesses inside sentences ("(Petronela?)", "[może nieślubna]") and placeholders
+  outside the glossary's set, mostly copied from the English; (3) village endings and "и after a
+  vowel = j" applied unevenly (Urbaice/Urbajce); (4) 1849–54: rows split from multi-entry rows keep
+  the old word order and notes about entries that are no longer in the row; (5) godparents'
+  "włościanin / włościanie" for one drafted word. English faults noticed by the reviewers are listed
+  per book under `english_faults` (76 items), not acted on.
+- Six reading pages and the library rebuilt after the fixes; tests 50 OK.

@@ -76,9 +76,16 @@ def analyse(gray):
         top, bottom = hs[0], hs[-1]
         body = [h for h in hs if h > top + 150]
         head_end = body[0] if body else top
+        # A stray stroke can register as a weak rule (seen in few bands). Taken as a cut, it would
+        # hide the real rule that follows it within one row height, so among the candidates of
+        # the next MIN_ROW_H the one seen in most bands wins.
+        seen = {float(np.nanmedian(r)): int(np.sum(~np.isnan(r))) for r in hl}
         cuts = [head_end]
         for h in hs:
-            if h > cuts[-1] + MIN_ROW_H: cuts.append(h)
+            if h > cuts[-1] + MIN_ROW_H:
+                near = [g for g in hs if h <= g < h + MIN_ROW_H]
+                best = max(near, key=lambda g: (seen[g], -g))
+                cuts.append(best if seen[best] > seen[h] else h)
         # the table's foot is often unruled: take it from where the vertical rules stop
         vop = cv2.morphologyEx(cv2.dilate(sub, np.ones((1, 5), np.uint8)), cv2.MORPH_OPEN, np.ones((120, 1), np.uint8))
         ys = np.where(vop.sum(axis=1) / 255.0 >= 3 * 3)[0]       # at least three rules present

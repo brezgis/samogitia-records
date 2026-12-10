@@ -171,7 +171,10 @@ def main():
         cols=pg.get('cols',[])
         # Three major text cells have ~650px gaps. Printed subcolumns may have extras.
         spans=[(a,b) for a,b in zip(cols[:-1],cols[1:]) if b-a>500]
-        if len(spans)>=2:
+        if len(pg.get('text_cols') or [])==4:
+            # The book's column template (layout_template.py): the four rules of the three text cells.
+            x0,x1,x2,x3=pg['text_cols']
+        elif len(spans)>=2:
             x0,x1=spans[0]; _,x2=spans[1]
             x3=max(cols)
         elif len(narrow:=text_spans(cols,pg))==3:

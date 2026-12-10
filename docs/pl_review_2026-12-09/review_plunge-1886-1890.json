@@ -1,0 +1,340 @@
+{
+ "book": "plunge-1886-1890",
+ "reviewed": 30,
+ "entries": [
+  {
+   "row_id": "0008_L5",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "Maiden-name stem 'Реискіовъ': и after е is the diphthong ей and is j (PL_ROUND_CAUTION; 11.6 'і / й after a vowel ... is j').",
+     "was": "z domu Reisk [?]",
+     "should_be": "z domu Rejsk [?]"
+    }
+   ]
+  },
+  {
+   "row_id": "0013_L5",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "glossary",
+     "problem": "The draft writes 'Ольсядской Вол.' cleanly, exactly the listed Russian form; 4.5 gives 'gminy Olsiady' without [?]. The [?] was copied from the English, which left the township half-untranslated ('Olsiadskoi [?]'); 11.6 adds [?] only for a garbled or loosely matching draft.",
+     "was": "gminy Olsiady [?]",
+     "should_be": "gminy Olsiady"
+    }
+   ]
+  },
+  {
+   "row_id": "0019_R2",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0023_R2",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "godparents_pl",
+     "kind": "names",
+     "problem": "The draft has 'ранца' with the first letter lost; the English marks its repair as '[F]ranc'. The Polish 'Franciszka' drops that signal of a restored letter.",
+     "was": "żona Franciszka Benikasa",
+     "should_be": "żona Franciszka [?] Benikasa (or note the repair in issues_pl)"
+    }
+   ]
+  },
+  {
+   "row_id": "0030_L2",
+   "severity": "major",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "Family surname. The English sentence reads 'Narmontov' and the draft 'Мармонтовъ'. Нармонтовъ is one of the commonest family names of this book (well over 200 drafted occurrences against about 30 of Мармонт-), so 'Мармонт' is a plain М/Н misread of the name the English settled on. PL_ROUND_CAUTION (sentence vs names: take the real surname of the area, else the sentence; 'do not build a Polish form from a Cyrillic string that is plainly a misread') takes precedence over 11.6 here. The family's name in Polish is therefore wrong.",
+     "was": "Ignacego Marmont [?]",
+     "should_be": "Ignacego Narmont [?] (draft 'Мармонто въ' quoted in issues_pl)"
+    }
+   ]
+  },
+  {
+   "row_id": "0038_L2",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0038_R3",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0049_L1",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "baptism_pl",
+     "kind": "names",
+     "problem": "Priest drafted 'Ко ще ичемъ' (about four letters from Яцевичемъ). The English gives only a guess ('Koshchevich [?] [Iatsevich?]'). PL_ROUND_CAUTION (a) keeps a [?] where the doubt is about which listed priest is meant; in February 1887 both Jacewicz and Józefowicz served as vicars.",
+     "was": "ksiądz wikary Jacewicz",
+     "should_be": "ksiądz wikary Jacewicz [?]"
+    }
+   ]
+  },
+  {
+   "row_id": "0051_L3",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "Mother's surname: the English sentence reads Zhebrovskaia and the draft 'Тебровской'. Т/Ж is a usual cursive confusion and Żebrowska is the real name, but the book also drafts 'Тебровск-' often. By the caution's step (3) the sentence's reading would win. At least issues_pl should say 'może Żebrowska'.",
+     "was": "Józefy Tebrowskiej [?]",
+     "should_be": "Józefy Żebrowskiej [?] (or keep Tebrowskiej [?] with 'może Żebrowska' in issues_pl)"
+    }
+   ]
+  },
+  {
+   "row_id": "0062_R3",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0072_L2",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0072_R3",
+   "severity": "major",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "Family surname. The draft 'Томанеьскихъ' is plainly a misread (н for ш, ь for в) of Томашевскихъ, the English's 'Tomashevskii', a family drafted dozens of times in this book. 'Tomaneski' is not a surname. The caution forbids building a form from a plain misread of the name the English settled on.",
+     "was": "Witcenta [?] Tomaneskiego [?]",
+     "should_be": "Witcenta [?] Tomaszewskiego [?]"
+    },
+    {
+     "field": "parents_pl",
+     "kind": "faithfulness",
+     "problem": "'Крнесть Янъ' is simply 'Крестьянъ' split by the recognizer, as issues_pl itself says. The English made a 'stray word Ian' of it; the Polish carries that into the sentence as an inserted fragment.",
+     "was": "tej parafii [niejasny wtręt: Jan].",
+     "should_be": "tej parafii. (the English's stray word explained in issues_pl only)"
+    }
+   ]
+  },
+  {
+   "row_id": "0082_R4",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "baptism_pl",
+     "kind": "language",
+     "problem": "The guess '(Petronela?)' stands inside the Polish sentence as an English-style aside. Guesses belong in issues_pl (PL_ROUND_CAUTION).",
+     "was": "imieniem Metronela [?] (Petronela?) z dopełnieniem",
+     "should_be": "imieniem Metronela [?] z dopełnieniem"
+    },
+    {
+     "field": "issues_pl",
+     "kind": "names",
+     "problem": "The family 'Меиковскихъ' (Mejkowski [?]), the godfather 'Мековскій' and the godmother 'мешков ског' (Meszkowska) are very probably one family, Мешковскихъ (ш misread as и). The note should say so ('może Meszkowski'). The sentence may stay mechanical.",
+     "was": "Nazwisko rodziny według brudnopisu „Меиковскихъ” (w angielskim zdaniu Peshkovskii).",
+     "should_be": "add: może Meszkowski (por. matka chrzestna Meszkowska)"
+    }
+   ]
+  },
+  {
+   "row_id": "0146_L1",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0151_R1",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0162_L2",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0166_R2",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "language",
+     "problem": "'оссти' is the tail of 'волости', as issues_pl says. Left in the sentence as '[..]osti', it reads to a Polish reader as a person or a word in front of the mother's name. The English's '[..]osti and Leonora' invented a second parent; the Polish dropped the 'and' but kept the fragment.",
+     "was": "Nieślubny syn [..]osti Leonory Kontwopnowny [?]",
+     "should_be": "Nieślubny syn [..] Leonory Kontwopnowny [?] (with 'оссти = [вол]ости' in issues_pl)"
+    }
+   ]
+  },
+  {
+   "row_id": "0173_R2",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "The English settled the family as 'Narkus' (a family drafted Наркус- well over 100 times in this book). The Polish replaced the supplied N with '[..]' inside a declined form, so the reader gets neither the name nor a usable gap. The rule is not to leave out what the English kept.",
+     "was": "Antoniego [..]arkusa [?]",
+     "should_be": "Antoniego Narkusa [?] (draft 'аркусовъ' quoted in issues_pl)"
+    }
+   ]
+  },
+  {
+   "row_id": "0181_R1",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "baptism_pl",
+     "kind": "glossary",
+     "problem": "The draft ends 'со всѣма обрядаме' with no word for 'Таинства' (the line breaks off). Section 1 puts the missing formula word in brackets.",
+     "was": "z dopełnieniem wszystkich obrzędów sakramentu chrztu.",
+     "should_be": "z dopełnieniem wszystkich obrzędów [sakramentu chrztu]."
+    }
+   ]
+  },
+  {
+   "row_id": "0183_R5",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0189_R5",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "Maiden name 'Латак -совъ' (hyphen = line break): the step-3 stem is 'Lataks [?]'. A [?] inside the word as well as after it is unreadable. The doubt belongs in issues_pl.",
+     "was": "z domu Latak[?]s [?]",
+     "should_be": "z domu Lataks [?]"
+    }
+   ]
+  },
+  {
+   "row_id": "0199_L6",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "glossary",
+     "problem": "'въ деревни Уленнѣ' is a singular locative. Glossary 4.3 step 4: remove the Russian ending and write the base + [?]. The Polish kept ѣ as -e.",
+     "was": "we wsi Ulenne [?]",
+     "should_be": "we wsi Ulenn [?]"
+    }
+   ]
+  },
+  {
+   "row_id": "0201_L2b",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "faithfulness",
+     "problem": "'Кубилю совнн нсзакомъ -но рожденныи' is just '…совны незаконнорожденный': the 'garbled words' of the English are the rest of her surname and the word 'illegitimate', both already translated. '[nieczytelne]' after her name puts a gap in the sentence that is not in the draft.",
+     "was": "Filomeny Kubilusowny [?] [nieczytelne], urodzony",
+     "should_be": "Filomeny Kubilusowny [?], urodzony"
+    }
+   ]
+  },
+  {
+   "row_id": "0110_L5",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0120_L3",
+   "severity": "major",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "Family surname. The English sentence reads 'Chesnovskii'. Чесновскихъ is a family drafted dozens of times in this book and is the glossary's own example (7.4 'изъ Чесновскихъ'). The draft 'Бесновскихъ' is a Б/Ч misread of it. 'Besnowski' gives the family a name it did not have; the caution's rule ('a real surname of the area'; no Polish form from a plain misread) applies.",
+     "was": "Kazimierza Besnowskiego",
+     "should_be": "Kazimierza Czesnowskiego [?] (draft 'Бесновскихъ' quoted in issues_pl)"
+    }
+   ]
+  },
+  {
+   "row_id": "0112_R4",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0129_R3",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0133_L2",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "Family 'Минещковъ': 'Mineszk' is neither the mechanical form (щ = szcz → 'Mineszczk') nor the English's shape. The stem is garbled (impossible щк), so the caution says to use the English's shape (Mineikov → Minejk [?]). The godmother of the same entry, 'Минеиковною', confirms Minejk-.",
+     "was": "Dominika Mineszk [?]",
+     "should_be": "Dominika Minejk [?]"
+    },
+    {
+     "field": "godparents_pl",
+     "kind": "names",
+     "problem": "'Минеиковною' is clearly written. The mid-word [?] copied from the English makes the name unreadable; a trailing [?] or none would do.",
+     "was": "Weronika Minej[?]kowna, panna",
+     "should_be": "Weronika Minejkowna [?], panna"
+    }
+   ]
+  },
+  {
+   "row_id": "0121_L3",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0140_R2",
+   "severity": "major",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "faithfulness",
+     "problem": "Village. The draft 'Юдеыи' (Ю-, with е and a lost к) is within two letters of 'Юдейки' (Judejki [?], table 4.4, drafted as 'Юдейки' over 100 times in this book). Іоданы (Jodiany) begins Іо- and has -ан-; the likeness is looser. The Polish names a different village from the one the draft points to.",
+     "was": "we wsi Jodiany [?]",
+     "should_be": "we wsi Judejki [?] (or mechanical 'we wsi Judei [?]' with 'może Judejki' in issues_pl)"
+    },
+    {
+     "field": "issues_pl",
+     "kind": "glossary",
+     "problem": "names_pl and issues_pl still say 'gminy Gintemin [?]' while the sentence (correctly, PL_ROUND_CAUTION 2026-12-09) has 'gminy Gintyliszki'. The mechanical replacement missed the notes.",
+     "was": "Gmina „Гинтелишиой” = gminy Gintemin [?].",
+     "should_be": "Gmina „Гинтелишиой” = gminy Gintyliszki."
+    }
+   ]
+  }
+ ],
+ "patterns": [
+  "Family surname taken from the raw draft even where the English sentence had already repaired a plain misread to a well-attested family of this book. The translator followed 11.6 ('the Cyrillic in names and source decides'), but PL_ROUND_CAUTION, which takes precedence, says to prefer the real surname of the area, else the sentence, and never to build a form from a plain misread. Examples: 0030_L2 Marmont for Narmont (Нармонтовъ), 0072_R3 Tomaneski for Tomaszewski, 0120_L3 Besnowski for Czesnowski, 0173_R2 [..]arkus for Narkus, 0051_L3 Tebrowska for Żebrowska. Fixable by rule: where the English sentence's surname occurs as a drafted family name elsewhere in the book and differs from the draft by one or two letters, use it with [?] and quote the draft in issues_pl.",
+  "Placeholders and asides placed or kept in the sentence where they mislead: '(Petronela?)' in 0082_R4; '[niejasny wtręt: Jan]' for the split word Крестьянъ in 0072_R3; '[..]osti' for the tail of волости in 0166_R2; '[nieczytelne]' for words that were in fact translated in 0201_L2b; mid-word [?] in 0189_R5 'Latak[?]s [?]' and 0133_L2 'Minej[?]kowna'. Rule: guesses and fragment explanations go in issues_pl; one trailing [?] per name.",
+  "[?] handling copied from the English instead of the glossary: a needless [?] on a cleanly drafted listed township (0013_L5 'gminy Olsiady [?]'); a dropped [?] on a loose priest identification (0049_L1 Jacewicz); a supplied letter of the English ('[F]ranc') turned into an unmarked Franciszek (0023_R2).",
+  "Notes not updated after mechanical fixes: 0140_R2 still says 'gminy Gintemin [?]' in names_pl and issues_pl while the sentence has Gintyliszki. Worth a grep over the whole book for 'Gintemin' outside the sentences.",
+  "Smaller mechanical slips in names and villages: ей-diphthong not made j (0008_L5 Reisk → Rejsk); a singular locative kept with its ending (0199_L6 Ulenne → Ulenn [?]); щ not written szcz and not replaced by the English shape (0133_L2 Mineszk); a listed village chosen over a closer one (0140_R2 Jodiany for Юдеыи ≈ Judejki)."
+ ],
+ "english_faults": [
+  "0112_R4: godmother called 'a widow'; the draft has 'довоцею' = дѣвицею (a maiden). The Polish 'panna' is right.",
+  "0166_R2: '[..]osti and Leonora' invents a second parent; 'оссти' is the end of 'волости'.",
+  "0072_R3: '[Stray word: 'Ian'.]' is part of 'Крнесть Янъ' = Крестьянъ.",
+  "0162_L2: parents_en contains editing debris ('Maria̶na ... see corrected: Daughter of ...').",
+  "0120_L3: village given in a Lithuanian-style form 'Stameliai [?]' (draft Стамеляхъ = Станеляхъ, Stanele).",
+  "0121_L3: village 'Olkeniakh [?]' keeps the Russian locative ending (Олькснянахъ, Olksniany).",
+  "0013_L5: 'Olsiadskoi [?] district' leaves the Russian adjective ending on a cleanly drafted, listed township (Olsiady).",
+  "0019_R2: 'Pavel' and 'Konstantyn' use Russian forms where the rest of the book uses Polish given names (Paweł, Konstanty).",
+  "0062_R3: family 'Pinarov' is not supported by the draft 'Тнятовъ'; 0008_L5 'Shillov' is not supported by 'Тиліовъ'; 0201_L2b 'Kudiliusovna' against the draft 'Кубилю совнн'.",
+  "0181_R1: 'with all the rites of the Sacrament' without brackets although the draft has no word for Таинства."
+ ],
+ "summary": "The Polish is grammatical and uniform. The new formula wording (church, 'z dopełnieniem wszystkich obrzędów sakramentu chrztu', child first) is applied in all 30 entries. Dates, days, months, sex, legitimacy, estate (one szlachta entry, one Lipawa burgher entry, three nieślubny) and the listed priests are right everywhere I checked against the draft. The Polish even corrects the English in places: Konstanty for 'Konstantyn', Ignacy for 'Ignatii', 'panna' for the English's wrong 'widow', Józefowicz for 'Юзеровичемъ'. Given names follow section 6, and maiden-name cases 1a/1b and step-3 stems are handled almost without error. The weakest point is family surnames. The translator consistently took the raw recognizer string over the English sentence's repair, so four families in this sample of 30 (Narmont, Tomaszewski, Czesnowski, Narkus) appear under misread forms (Marmont, Tomaneski, Besnowski, [..]arkus) that a genealogist searching the index would not find. Second, several placeholders and asides stand in the sentences where they mislead the reader; they belong in the notes. The rule-driven undeclined stems in genitive slots ('Antoniego Til [?]', 'Dominika Riapt [?]') are correct by the glossary but read oddly to a Polish reader. That is a glossary design choice for a native reviewer, not a translator fault. A Polish genealogist could trust the dates, places of the formula, clergy and given names. They should treat every family surname marked [?] as a lead to check against the image, and should be told that in about one entry in seven the English's reading of the surname is the better one."
+}

@@ -1,0 +1,290 @@
+{
+ "book": "plunge-1827-1-20",
+ "reviewed": 30,
+ "entries": [
+  {
+   "row_id": "0005_L8",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "glossary",
+     "problem": "The draft has a place word ('Д еревыт' = Деревни) before the lost village name; the Polish drops it and leaves a bare bracket after 'roku'. Glossary 11.6: a place word that is present is translated; the name alone is [nieczytelne].",
+     "was": "1856 [?] roku [nieczytelne], parafii [nieczytelne]",
+     "should_be": "1856 [?] roku we wsi [nieczytelne], parafii [nieczytelne]"
+    }
+   ]
+  },
+  {
+   "row_id": "0011_L4",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "faithfulness",
+     "problem": "Birth month drafted 'Моя' (could be a misread Ноя[бря] or Мая). The English and Polish both give November without a mark, so the reader can't tell it was inferred.",
+     "was": "urodzona dnia [?] listopada 1854 roku",
+     "should_be": "urodzona dnia [?] listopada [?] 1854 roku (with the draft 'Моя' quoted in issues_pl)"
+    },
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "The village is drafted 'Іим буцскхъ'. Letter by letter (4.3, -ахъ after к → -i) that is Iimbucsk- + -i; the с was dropped.",
+     "was": "we wsi Iimbucki [?]",
+     "should_be": "we wsi Iimbucski [?]"
+    }
+   ]
+  },
+  {
+   "row_id": "0016_L1",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0018_L3",
+   "severity": "major",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "Family surname. The parents column clearly has Іонушовъ; the margin has Гонушовъ, and Г for І is a recurrent misreading in this book (Госифъ = Іосифъ in 0005_L8). The same margin form is rendered Jonusz in 0032_L6 and 0095_L2. Caution rule (2) (a real surname of the area, not a letter-salad) favours Jonusz. 'Gonusz' puts this family under a different name in any index.",
+     "was": "Michała Gonusz [?]",
+     "should_be": "Michała Jonusz [?] (surname_pl: Jonusz [?])"
+    }
+   ]
+  },
+  {
+   "row_id": "0021_L4",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "glossary",
+     "problem": "Clearly written but impossible birth year (1859 in an 1855 entry). Glossary 3 and 11.6 say: the plain number (or [tak w oryginale]) plus a note. [?] tells the reader the digits are uncertain, which they are not.",
+     "was": "20 lutego 1859 [?] roku",
+     "should_be": "20 lutego 1859 [tak w oryginale] roku (or plain 1859 with the remark already in issues_pl)"
+    }
+   ]
+  },
+  {
+   "row_id": "0028_L2",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "glossary",
+     "problem": "The village is identified beyond what the English and the caution allow. Пукутованисъ differs from Покутовянахъ by у/о, а/я and a non-locative ending -исъ, which is not on the list of misread endings. The English left it as Pukutovanis [?]. Caution (b) and 11.6: a looser likeness stays mechanical, with 'może Pokutowiany' in issues_pl.",
+     "was": "we wsi Pokutowiany [?]",
+     "should_be": "we wsi Pukutowanis [?] (issues_pl: może Pokutowiany)"
+    }
+   ]
+  },
+  {
+   "row_id": "0032_L6",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "godparents_pl",
+     "kind": "names",
+     "problem": "The godmother's name is drafted Розаміего. PL_ROUND_CAUTION (e) gives this misreading as 'Rozalia [?]'; the [?] is missing.",
+     "was": "włościanka Rozalia Jonuszuwna, panna",
+     "should_be": "włościanka Rozalia [?] Jonuszuwna, panna"
+    }
+   ]
+  },
+  {
+   "row_id": "0036_L1",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "glossary",
+     "problem": "Clearly written but impossible year 1655. The same point as in 0021_L4: write [tak w oryginale] or the plain number, not [?].",
+     "was": "22 czerwca 1655 [?] roku",
+     "should_be": "22 czerwca 1655 [tak w oryginale] roku"
+    }
+   ]
+  },
+  {
+   "row_id": "0040_L4",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0043_L1",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "glossary",
+     "problem": "Clearly written but impossible year 1835 in an 1855 entry. The same point as in 0021_L4.",
+     "was": "12 sierpnia 1835 [?] roku",
+     "should_be": "12 sierpnia 1835 [tak w oryginale] roku"
+    }
+   ]
+  },
+  {
+   "row_id": "0047_L6",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0051_L6",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0058_L3",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0061_L2",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0070_L1",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0073_L3",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0082_L1",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "godparents_pl",
+     "kind": "glossary",
+     "problem": "The husband's surname is a Russian genitive singular after a consonant (Бутка). Glossary 7.2 gives the consonant-final base declined with -a. Elsewhere in this book the same type is declined (Stunka, Bitka, Uzna, Teputa, Wirketa, Gedgowda, Kubyla).",
+     "was": "żona włościanina Kazimierza Butk [?]",
+     "should_be": "żona włościanina Kazimierza Butka [?]"
+    }
+   ]
+  },
+  {
+   "row_id": "0086_L4",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "godparents_pl",
+     "kind": "glossary",
+     "problem": "The draft has Войцѣховкій, with no с. The English restored -ski, and 11.6 says such a restoration takes [?].",
+     "was": "włościanin Ignacy Wojcechowski",
+     "should_be": "włościanin Ignacy Wojcechowski [?]"
+    }
+   ]
+  },
+  {
+   "row_id": "0087_L5",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0095_L2",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0101_L6",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0105_L1",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0113_L3",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "godparents_pl",
+     "kind": "glossary",
+     "problem": "Genitive singular Вайтка, left undeclined. This is the same inconsistency as in 0082_L1.",
+     "was": "żona włościanina Ignacego Wajtk [?]",
+     "should_be": "żona włościanina Ignacego Wajtka [?]"
+    }
+   ]
+  },
+  {
+   "row_id": "0122_L3",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0126_L4",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0128_L1",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "godparents_pl",
+     "kind": "names",
+     "problem": "The godfather is drafted Сымсонъ, which is one е/с confusion away from Сымеонъ. Glossary 11.6: Симеонъ / Сымеонъ → Symeon, also where the English has Szymon. 0028_L2 (Сыменоня) uses Symeon.",
+     "was": "włościanin Szymon [?] Lucha [?]",
+     "should_be": "włościanin Symeon [?] Lucha [?]"
+    },
+    {
+     "field": "godparents_pl",
+     "kind": "glossary",
+     "problem": "Genitive singular Строна, left undeclined. This is the same inconsistency as in 0082_L1.",
+     "was": "żona włościanina Antoniego Stron [?]",
+     "should_be": "żona włościanina Antoniego Strona [?]"
+    }
+   ]
+  },
+  {
+   "row_id": "0132_L6",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0137_L6",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "baptism_pl",
+     "kind": "glossary",
+     "problem": "All three columns break off. Glossary 3 has '[tekst się urywa]' for a broken line, and 0058_L3 of the same book uses it; here '[..]' is used instead. The fields also lack the closing full stop (glossary 1: every field ends with a full stop).",
+     "was": "ksiądz altarysta Edward Tukowski [..]",
+     "should_be": "ksiądz altarysta Edward Tukowski [tekst się urywa]. (likewise in parents_pl and godparents_pl)"
+    }
+   ]
+  },
+  {
+   "row_id": "0143_L5",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0144_L4",
+   "severity": "none",
+   "findings": []
+  }
+ ],
+ "patterns": [
+  "A husband's surname that the draft gives as a Russian genitive singular after a consonant is declined in some entries and left as a bare stem in others. Declined: Stunka (0005_L8), Bitka (0043_L1), Uzna (0040_L4), Teputa (0058_L3), Kubyla (0070_L1), Wirketa (0087_L5), Gedgowda (0028_L2), Wawra (0144_L4). Left bare: Butk (0082_L1), Wajtk (0113_L3), Stron (0128_L1). Glossary 7.2 gives the declined form, so one rule fixes all of them.",
+  "The same written family is rendered differently across the book. The margin Гонушовъ is Gonusz in 0018_L3 but Jonusz in 0032_L6, and Іонушовъ is Jonusz in 0095_L2. Сымсонъ is Szymon [?] (0128_L1) while Сыменоня is Symeon [?] (0028_L2), and 11.6 says Symeon. A book-wide pass over margin surnames with initial Г-/І- (Г is a known misreading of І here) is needed.",
+  "Clearly written impossible birth years get [?] (copied from the English) instead of [tak w oryginale] or the plain number with a note: 1859 (0021_L4), 1655 (0036_L1), 1835 (0043_L1). 11856 (0087_L5) is genuinely garbled, so its [?] is fine. To a genealogist [?] means 'digits doubtful', which is the wrong message here.",
+  "The Polish occasionally identifies villages beyond the English, following the Lithuanian version. That is acceptable where the match is within two letters (Merkele 0018_L3, Kekszty 0032_L6, Miszany 0040_L4, Wisztowiany 0128_L1). It goes too far for Pokutowiany from Пукутованисъ (0028_L2).",
+  "There are small placeholder inconsistencies. A broken line is '[tekst się urywa]' in 0058_L3 but '[..]' in 0137_L6. Fields that break off lack the final full stop. A place word that the draft does have is dropped when the name is illegible (0005_L8)."
+ ],
+ "english_faults": [
+  "0018_L3: 'Gonushov' follows the margin Гонушовъ. The column has Іонушовъ, and the same family is 'Ionushov' in 0032_L6 and 0095_L2.",
+  "0011_L4: the birth month is given as November without [?], though the draft reads 'Моя'.",
+  "0128_L1: 'Szymon [?]' for Сымсонъ. That is closer to Сымеонъ (Symeon), the form the English itself uses in 0028_L2.",
+  "0021_L4, 0036_L1, 0043_L1: clearly written impossible years are marked [?] rather than [sic].",
+  "0005_L8: 'in [illegible]' drops the drafted place word (Деревни).",
+  "0005_L8 and elsewhere: women's surnames are left in Russian adjectival form ('Liavdanskaia', 'Chizhrevskaia') next to Polish-style -ovna forms. This is a consistency matter of the English convention, not an error of fact."
+ ],
+ "summary": "This is careful, competent Polish. All 30 baptism dates, all children's sexes, the one illegitimate birth (0113_L3), the twins (0086_L4), the noble godfather (0122_L3) and every priest match the draft. The new formulas ('w kościele parafialnym rzymskokatolickim w Płungianach', 'z dopełnieniem wszystkich obrzędów sakramentu chrztu', child-first parents field) are applied uniformly. Case endings after 'syn/córka', after 'żona' and in the godparents field are correct throughout, including the -la → -li genitives (Dawgeli, Norwili). Given names follow section 6, and the mechanical surname and village rules (Step 3 stems, -owna, -ce/-sze/-le endings, ń before -sk-) are applied accurately. The weakest area is consistency across entries, not language. Genitive husbands' surnames are sometimes declined and sometimes not. One family name appears as both Gonusz and Jonusz. Impossible years carry [?] rather than [tak w oryginale]. The only fault that changes a fact is the Gonusz surname in 0018_L3. A Polish genealogist would find the sentences natural and could trust the dates, people and places, provided they read the [?] marks and issues_pl. For indexing, the surname inconsistencies should be fixed by rule first."
+}

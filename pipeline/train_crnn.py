@@ -6,10 +6,17 @@ Usage (GPU only), .venv-htr/bin/python -I pipeline/train_crnn.py ...
       (the test split is never read). Fixed epoch count, no best-epoch picking. Writes
       OUT_DIR/<variant>.json ({id, text, pred, conf}) and prints character error overall, on
       lines with a word outside the frequent formula vocabulary ("name lines") and on the rest.
-  final OUT.pt [--aug strong] [--epochs 30] [--seed 1] [--with-test] [--splits train] [--repeat BOOK=N ...]
+  final OUT.pt [--aug strong] [--epochs 30] [--seed 1] [--with-test] [--splits train] [--repeat BOOK=N ...] [--resume]
       one model on all checked train+validation lines (with --with-test: every checked line;
       --splits train: train lines only, to compare recipes on the validation lines;
       --repeat salantai-1517-1-1=3: that book's lines appear N times per epoch).
+
+Checkpoints: the training state (model, optimizer, schedule, epoch, random generators, line order)
+is written after every epoch, to a temporary file that is then renamed: OUT.pt.ckpt in final mode
+(removed once OUT.pt is written), OUT_DIR/ckpt/fold<k>_<aug>_s<seed>_p<part>.ckpt in cv mode (one per
+model of a fold; a finished model stays as a weights-only checkpoint until all folds are scored).
+--resume with the same arguments continues from the next epoch; finished cv models are loaded, not
+retrained. Every epoch prints its loss, its duration and the time left, flushed at once.
 
 A line whose annotation carries the proposal's `line` record (sloped writing, segment_lines.py)
 is levelled exactly as predict_crnn.py levels it before recognition (the same function), so
@@ -22,8 +29,10 @@ conf is the mean probability of the chosen class over the non-blank frames of a 
 """
 import argparse
 import json
+import os
 import random
 import sys
+import time
 import zlib
 from collections import Counter
 from pathlib import Path
@@ -125,7 +134,21 @@ def base_model():
     return sd, idx2char
 
 
-def train(lines, idx2char, sd, epochs, seed, kind):
+def save_atomic(obj, path):
+    """torch.save to a temporary file beside `path`, then rename: a crash mid-write leaves the old file."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + '.tmp')
+    torch.save(obj, tmp)
+    os.replace(tmp, path)
+
+
+def train(lines, idx2char, sd, epochs, seed, kind, ckpt=None, resume=False, keep_done=False, tag=''):
+    """Fine-tune from the base weights `sd`. With `ckpt` (a path) the full training state is
+    saved there after every epoch; with resume=True an existing checkpoint is loaded and training
+    goes on from the next epoch (the model, optimizer, schedule, the random generators and the
+    order of the lines are restored, so the remaining epochs see what an uninterrupted run would).
+    keep_done: after the last epoch leave a weights-only checkpoint marked done (cv mode, so a
+    resumed run does not train this model again); otherwise the caller removes the checkpoint."""
     rnd = random.Random(seed)
     torch.manual_seed(seed)
     c2i = {(' ' if v in ('<SPACE>', '<space>') else v): k for k, v in idx2char.items()}
@@ -134,18 +157,52 @@ def train(lines, idx2char, sd, epochs, seed, kind):
     opt = torch.optim.AdamW(net.parameters(), lr=3e-4, weight_decay=1e-5)
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, 6e-4, total_steps=steps + 8)
     ctc = torch.nn.CTCLoss(blank=0, zero_infinity=True)
-    lines = list(lines)
-    for _ in range(epochs):
-        net.train(); rnd.shuffle(lines)
+    original = list(lines)
+    order = list(range(len(original)))            # the lines are reshuffled in place every epoch
+    config = {'epochs': epochs, 'seed': seed, 'kind': kind, 'lines': len(original), 'classes': sd['fc.weight'].shape[0]}
+    first = 0
+    if ckpt is not None and ckpt.exists():
+        if resume:
+            ck = torch.load(ckpt, map_location='cpu', weights_only=False)
+            assert ck['config'] == config, f'{ckpt} was written by another run ({ck["config"]} != {config}); delete it or drop --resume'
+            net.load_state_dict(ck['model'])
+            if ck.get('done'):
+                print(f'{tag}finished model loaded from {ckpt}', flush=True)
+                return net.eval()
+            opt.load_state_dict(ck['optimizer']); sched.load_state_dict(ck['scheduler'])
+            rnd.setstate(ck['python_rng']); np.random.set_state(ck['numpy_rng']); torch.set_rng_state(ck['torch_rng'])
+            if ck.get('cuda_rng') is not None and torch.cuda.is_available():
+                torch.cuda.set_rng_state_all(ck['cuda_rng'])
+            order, first = ck['order'], ck['epoch'] + 1
+            print(f'{tag}resumed from {ckpt}: epoch {first} of {epochs} done', flush=True)
+        else:
+            print(f'{tag}{ckpt} exists and --resume was not given: starting again and overwriting it', flush=True)
+    for ep in range(first, epochs):
+        t0 = time.time()
+        net.train(); rnd.shuffle(order)
+        lines = [original[i] for i in order]
         groups = [sorted(lines[k:k + 320], key=lambda d: d['px'].shape[1] if 'px' in d else 0) for k in range(0, len(lines), 320)]
         batches = [g[k:k + 16] for g in groups for k in range(0, len(g), 16)]
         rnd.shuffle(batches)
+        total = 0.0
         for items in batches:
             X, lens = batch(items, kind, rnd)
             tg = [torch.tensor([c2i[c] for c in it['text'] if c in c2i]) for it in items]
             lp = torch.log_softmax(net(X), 2)
             loss = ctc(lp, torch.cat(tg), torch.tensor(lens), torch.tensor([len(t) for t in tg]))
             opt.zero_grad(); loss.backward(); torch.nn.utils.clip_grad_norm_(net.parameters(), 5); opt.step(); sched.step()
+            total += float(loss)
+        if ckpt is not None:
+            save_atomic({'config': config, 'epoch': ep, 'order': order, 'model': net.state_dict(),
+                         'optimizer': opt.state_dict(), 'scheduler': sched.state_dict(),
+                         'python_rng': rnd.getstate(), 'numpy_rng': np.random.get_state(), 'torch_rng': torch.get_rng_state(),
+                         'cuda_rng': torch.cuda.get_rng_state_all() if torch.cuda.is_available() else None}, ckpt)
+        sec = time.time() - t0
+        left = (epochs - ep - 1) * sec
+        print(f'{tag}epoch {ep + 1}/{epochs}: loss {total / max(1, len(batches)):.4f}, {sec:.0f} s for this epoch, '
+              f'about {left / 60:.1f} min left at this pace' + (f', checkpoint {ckpt.name}' if ckpt is not None else ''), flush=True)
+    if ckpt is not None and keep_done:
+        save_atomic({'config': config, 'done': True, 'model': net.state_dict()}, ckpt)
     return net.eval()
 
 
@@ -196,6 +253,7 @@ def main():
     ap.add_argument('--with-test', action='store_true')
     ap.add_argument('--splits', nargs='+', default=['train', 'validation'])
     ap.add_argument('--repeat', nargs='*', default=[], metavar='BOOK=N')
+    ap.add_argument('--resume', action='store_true', help='continue from the checkpoint(s) of a stopped run with the same arguments')
     args = ap.parse_args()
     assert torch.cuda.is_available(), 'GPU only'
     sd, idx2char = base_model()
@@ -206,9 +264,11 @@ def main():
         times = {b: int(n) for b, n in (r.split('=') for r in args.repeat)}
         assert all(any(l['book'] == b for l in lines) for b in times), 'unknown book in --repeat'
         lines = [l for l in lines for _ in range(times.get(l['book'], 1))]    # repeats share the cached pixels
-        net = train(lines, idx2char, sd, args.epochs, args.seed, args.aug)
-        args.out.parent.mkdir(parents=True, exist_ok=True)
-        torch.save({'model_state_dict': net.state_dict(), 'idx2char': idx2char}, args.out)
+        ckpt = args.out.with_name(args.out.name + '.ckpt')
+        print(len(lines), 'lines,', (len(lines) + 15) // 16, 'batches per epoch,', args.epochs, 'epochs; the first epoch line gives the time per epoch and the expected time left', flush=True)
+        net = train(lines, idx2char, sd, args.epochs, args.seed, args.aug, ckpt=ckpt, resume=args.resume)
+        save_atomic({'model_state_dict': net.state_dict(), 'idx2char': idx2char}, args.out)
+        ckpt.unlink(missing_ok=True)               # the final model is written: the checkpoint is no longer needed
         print(len(lines), 'lines', dict(Counter(l['book'] for l in lines)), '->', args.out)
         return
     lines = checked_lines(('train', 'validation'))
@@ -227,7 +287,9 @@ def main():
             key = (kind, seed, part)
             if key not in nets:
                 sub = tr if part == 1.0 else random.Random(100 + k).sample(tr, int(len(tr) * part))
-                nets[key] = train(sub, idx2char, sd, args.epochs, seed, kind)
+                name = f'fold{k}_{kind}_s{seed}_p{part}'
+                nets[key] = train(sub, idx2char, sd, args.epochs, seed, kind, ckpt=args.out / 'ckpt' / f'{name}.ckpt',
+                                  resume=args.resume, keep_done=True, tag=f'[{name}] ')
             return nets[key]
         plan = {'base': lambda: [get('base', 1)], 'strong': lambda: [get('strong', 1)],
                 'ens3': lambda: [get('strong', s) for s in (1, 2, 3)],
@@ -238,6 +300,10 @@ def main():
                 rows[v].append({'id': l['id'], 'text': l['text'], 'pred': text, 'conf': round(conf, 4)})
             (args.out / f'{v}.json').write_text(json.dumps(rows[v], ensure_ascii=False, indent=1))
         print('fold', k, 'done', flush=True)
+    for f in (args.out / 'ckpt').glob('*.ckpt'):   # every fold is scored: the per-model checkpoints are done with
+        f.unlink()
+    if (args.out / 'ckpt').is_dir() and not any((args.out / 'ckpt').iterdir()):
+        (args.out / 'ckpt').rmdir()
     for v in args.variants:
         report(v, rows[v], formula)
 

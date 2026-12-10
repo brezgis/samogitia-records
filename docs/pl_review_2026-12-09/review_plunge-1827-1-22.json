@@ -1,0 +1,323 @@
+{
+ "book": "plunge-1827-1-22",
+ "reviewed": 30,
+ "entries": [
+  {
+   "row_id": "0009_R2",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "Letter table 7.1: ю after л is 'u' (Алелюн- -> Alelun-), so the margin form Лют[ы?]кавъ gives Lut-, not Liut-. The 'Liut' is the English romanisation carried over.",
+     "was": "Wincentego Liut[y?]k [?]",
+     "should_be": "Wincentego Lut[y?]k [?] (also surname_pl and names_pl)"
+    }
+   ]
+  },
+  {
+   "row_id": "0014_R3",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "godparents_pl",
+     "kind": "names",
+     "problem": "І before a vowel at the start of a word is J (11.6: 'Ія- at the start: Ja-'); 'Ia' is the English romanisation. The PL also joins 'Талъ манта' into one word, which the English kept as two (Tal Mant [?]); defensible but a reading the English did not make, and it is not mentioned in issues_pl.",
+     "was": "żona Iazefrata [?] Talmanta [?]",
+     "should_be": "żona Jazefrata [?] Talmanta [?] (and note the joining in issues_pl)"
+    }
+   ]
+  },
+  {
+   "row_id": "0023_L3",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0036_R1",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0038_R3",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "faithfulness",
+     "problem": "The estate word survives only as the fragment 'янъ'; the English bracketed it as [peasants]. The rules say a bracket in the English stays a bracket in the Polish, and 0203_L6 (same situation, 'ьянъ') does bracket it, so this book now has two treatments.",
+     "was": "Córka włościan, prawowitych małżonków …",
+     "should_be": "Córka [włościan], prawowitych małżonków …"
+    }
+   ]
+  },
+  {
+   "row_id": "0052_R2",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0060_L4",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0068_R2",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0075_L1",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "The mother's garbled name 'явы' is formed from the English shape (Iva) and not from the Cyrillic. By 7.1, я at the start of a word is 'ja'; the caution says a garbled given name stays garbled in its mechanical form + [?], with any guess (Ewa?) in issues_pl.",
+     "was": "i Iwy [?] z domu Żarańska",
+     "should_be": "i Jawy [?] z domu Żarańska (issues_pl: „явы”, może Ewa)"
+    }
+   ]
+  },
+  {
+   "row_id": "0089_R2",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "glossary",
+     "problem": "The draft has no village word ('въ уконтшшкахъ'). 11.6 says a place with no village word is written '[we wsi] X'. 0135_R4 does this; here the PL silently adds 'we wsi' after the English.",
+     "was": "we wsi Ukontszszki [?]",
+     "should_be": "[we wsi] Ukontszszki [?]"
+    }
+   ]
+  },
+  {
+   "row_id": "0094_L1",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0104_R1",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0110_L3",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0116_R2",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0125_R2",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "issues_pl",
+     "kind": "faithfulness",
+     "problem": "The note says the English has 'Jacewicz', but the English sentence it was given reads 'Fr. Pacewicz'. Either the note is stale or it describes a different English version; as it stands it is false.",
+     "was": "W angielskim „Jacewicz”; w tej księdze to Пацевичъ: Pacewicz.",
+     "should_be": "drop the sentence (or say what the English actually has)"
+    }
+   ]
+  },
+  {
+   "row_id": "0135_R4",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0148_R3",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "glossary",
+     "problem": "'Ведейкенхъ' differs from the listed Видейкахъ (variants Водейкахъ, Видейкохъ) by one vowel and a misread locative ending, which is exactly what caution (b) / 11.6 allow to be identified: 'we wsi Widejki [?]'. The issues_pl note calls the likeness too loose. If the mechanical form is kept anyway, it should not keep the Russian locative '-хъ' as '-ch' (4.1: never leave a Russian case ending on the name).",
+     "was": "we wsi Wedejkench [?]",
+     "should_be": "we wsi Widejki [?] (issues_pl: draft „Ведейкенхъ”)"
+    },
+    {
+     "field": "parents_pl",
+     "kind": "faithfulness",
+     "problem": "Not a translator's fault, but a reader should know: the family surname comes from the margin (Рисвекисъ) while the entry text has a quite different name (Ор.Ловскинхъ, plausibly Orłowski). Following the caution rule here replaces a Slavic surname with a Lithuanian one. issues_pl says this, so no change is needed in the sentence. This entry is worth checking against the image.",
+     "was": "Jana Riswekisa [?]",
+     "should_be": "(unchanged; flag for image check)"
+    }
+   ]
+  },
+  {
+   "row_id": "0153_L4",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0161_R4",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0169_R2b",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "issues_pl",
+     "kind": "faithfulness",
+     "problem": "The note says the English has 'Jacewicz'; the English sentence it was given reads 'Fr. Pacewicz'.",
+     "was": "Ksiądz: Pacewicz (angielskie: Jacewicz).",
+     "should_be": "drop the claim about the English"
+    },
+    {
+     "field": "parents_pl",
+     "kind": "glossary",
+     "problem": "'ОЛенянавъ' is in all likelihood a misread plural locative (-авъ for -ахъ; the scribe's а for о and в/х confusion). The mechanical PL form keeps a Russian-looking -aw ending that is not a Polish village nominative. -авъ is not on 11.6's list of misread endings, so this is a doubtful point and not a clear error. Applying 4.3 would give Oleniany [?].",
+     "was": "we wsi Olenianaw [?]",
+     "should_be": "we wsi Oleniany [?] (or keep, if the glossary list of misread endings is meant to be closed)"
+    }
+   ]
+  },
+  {
+   "row_id": "0174_R4",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "issues_pl",
+     "kind": "faithfulness",
+     "problem": "The note says the English has 'Jacewicz [?]'; the English sentence reads 'Fr. Pacewicz [?]'.",
+     "was": "Nazwisko księdza „Палевичемъ”: Pacewicz (angielskie: Jacewicz [?]).",
+     "should_be": "Nazwisko księdza „Палевичемъ”: Pacewicz (angielskie: Pacewicz [?])."
+    }
+   ]
+  },
+  {
+   "row_id": "0183_L4",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "godparents_pl",
+     "kind": "faithfulness",
+     "problem": "The godparents' status is made plural ('włościanie'), but the English has 'the peasant' (singular). The same drafted word (Крестьямъ / Крестьятъ) is 'włościanin' everywhere else in this sample (0192, 0197, 0210, 0218, 0226, 0234), so this is also inconsistent within the book.",
+     "was": "byli włościanie Ignacy Domarkas i Antonina, …",
+     "should_be": "byli włościanin Ignacy Domarkas i Antonina, …"
+    }
+   ]
+  },
+  {
+   "row_id": "0192_R4",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0197_R5",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0203_L6",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "glossary",
+     "problem": "An uncertain month is written with a homemade bracket. The glossary placeholders (section 3) are 'number/word + [?]'.",
+     "was": "dnia 66 [tak w oryginale] [lipca?] 1873 roku",
+     "should_be": "dnia 66 [tak w oryginale] lipca [?] 1873 roku"
+    }
+   ]
+  },
+  {
+   "row_id": "0210_R4",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "issues_pl",
+     "kind": "faithfulness",
+     "problem": "The note says the English has 'Jacewicz'; the English sentence reads 'Fr. Pacewicz'.",
+     "was": "Ksiądz: Пацевичъ (w tłumaczeniu angielskim Jacewicz).",
+     "should_be": "drop the claim about the English"
+    }
+   ]
+  },
+  {
+   "row_id": "0218_L2",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "glossary",
+     "problem": "'Пукнянахъ' is one letter (П for Л, a confusion the glossary itself names in section 5) from the listed Лукнянахъ. Caution (b) and 11.6 say a listed village takes its listed form. Elsewhere in this sample the translators did identify such variants (Парвайшахъ -> Narwojsze, Мернеяяхъ -> Merkele, Мшшанахъ -> Miszany), so this is also inconsistent.",
+     "was": "we wsi Pukniany [?]",
+     "should_be": "we wsi Lukniany [?] (issues_pl: draft „Пукнянахъ”)"
+    }
+   ]
+  },
+  {
+   "row_id": "0226_R3",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0234_L3",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "godparents_pl",
+     "kind": "faithfulness",
+     "problem": "The godmother's surname 'Тыльвиковгаго' has no -ск-; it reads as the misread -ою of Тыльвиковна, the mother's own maiden name in the same entry (Тыль вковной -> Tylwikowna [?]). '-owska' comes from the English 'Tylvikovskaia [?]', which invented the -sk-. The PL follows the English shape as the caution says, so this is an inherited fault, but the draft supports -owna.",
+     "was": "Antonia [?] Tylwikowska [?], panna",
+     "should_be": "Antonia [?] Tylwikowna [?], panna (if the English is corrected)"
+    }
+   ]
+  },
+  {
+   "row_id": "0245_L5",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "7.1 says н before the suffix -ск- is ń (as in Żarańska, 0075_L1).",
+     "was": "z domu Janska [?]",
+     "should_be": "z domu Jańska [?]"
+    },
+    {
+     "field": "parents_pl",
+     "kind": "language",
+     "problem": "The father's garbled name 'Родерна' is a written masculine genitive (like Застра in 0116_R2, kept as 'Zastra [?]'). Turning it into 'Roderny' treats it as a feminine -a noun and invents a declension. 11.6 says: as written with [?] unless the Polish ending is evident.",
+     "was": "prawowitych małżonków Roderny [?] Mejster [?]",
+     "should_be": "prawowitych małżonków Roderna [?] Mejster [?]"
+    },
+    {
+     "field": "issues_pl",
+     "kind": "faithfulness",
+     "problem": "The note says the English has the 14th; the English sentence it was given has 'the 15th day of October'. The PL date (15) is right, but the note is false as it stands.",
+     "was": "tekst angielski ma 14",
+     "should_be": "drop"
+    }
+   ]
+  }
+ ],
+ "patterns": [
+  "Stale notes in issues_pl. They describe English readings that the English supplied with the sample does not contain: 'Jacewicz' where the English reads Pacewicz (0125_R2, 0169_R2b, 0174_R4, 0210_R4), and 'the English has 14' where it has 15 (0245_L5). Probably the English was corrected after the Polish was made. Fix by rule: delete every issues_pl clause of the form '(angielski/w angielskim … Jacewicz)' in this book, then re-check notes that cite an English date.",
+  "Caution (b) / 11.6 identifies listed villages unevenly. The translators correctly mapped Парвайшахъ -> Narwojsze, Мернеяяхъ -> Merkele, Мшшанахъ -> Miszany, Олькенянаръ -> Olksniany, Мордосякъ -> Mardosy, but left Пукнянахъ as 'Pukniany [?]' (listed Lukniany, 0218_L2) and Ведейкенхъ as 'Wedejkench [?]' (listed Widejki, with a Russian -хъ left as -ch, 0148_R3). Other drafted endings that are not Polish nominatives are kept as they stand ('Olenianaw [?]', 0169_R2b). Fix by rule: run all village readings of the book against table 4.4 with the one-or-two-letter test.",
+  "Small letter-table slips where the English romanisation leaked into the Polish: ю after л written 'iu' (Liut[y?]k, 0009_R2; should be Lut-); initial Іа written 'Ia' (Iazefrata, 0014_R3; should be Ja-); 'Iwy' from the English Iva for 'явы' (0075_L1; mechanical Jawy); н before -ск- not written ń (Janska, 0245_L5; compare Żarańska in 0075_L1). Fix by rule: grep the book's sentences for 'Iu', 'Ia', 'Liu', 'nsk'.",
+  "Brackets for words the English supplies are used inconsistently: 'Córka włościan' for the fragment 'янъ' (0038_R3, English [peasants]) against 'Syn [włościan]' for 'ьянъ' (0203_L6), and 'we wsi' with no village word (0089_R2) against '[we wsi]' (0135_R4).",
+  "The godparents' estate number varies for the same drafted word Крестьямъ/Крестьятъ: 'włościanie' in 0183_L4 against 'włościanin' in six other entries. The English is itself inconsistent (0174_R4 'peasants'). The book needs one decision for this scribe's form."
+ ],
+ "english_faults": [
+  "General: the English romanises given names that have standard forms (Vikentii 0060_L4, Ignatii 0036_R1, Jurii 0038_R3, Frants 0068_R2, Stanislav 0075_L1/0218_L2, Kazimir 0169_R2b, Anton 0135_R4/0192_R4, Peter 0210_R4, Pavel/Katarzhina/Vincent 0218_L2, Martsiiana and Ludavika 0125_R2, Teodara 0226_R3, Iuzef/Juzef 0014_R3), and in one place adds a Lithuanian gloss ('Agnieshka [Agnė]', 0068_R2).",
+  "General: villages are left with Russian locative endings (Rimbutsiakh 0009_R2, Lukoslavkakh 0052_R2, Vainaitsiakh 0125_R2, Ukontshkakh 0089_R2, Mshshanakh 0094_L1, Godanakh 0174_R4, Merneiakh 0153_L4) or given invented Lithuanian endings (Olkeniai 0036_R1, Stalgaliai 0068_R2, Puknianai 0218_L2). The surnames keep the Russian genitive plural -ev/-ov (Zheimev, Garbenchev, Viskontov …).",
+  "0060_L4: the sentence has 'Su[e?]rikev [?]' (margin), while the English's own note says the legible entry-text surname Будракевъ was kept.",
+  "0094_L1: the sentence has 'Zherlovskii [?]' (entry text), while the note says the margin form was used.",
+  "0104_R1: the surname 'Vaichakhovskikh [?]' is placed after the mother, with the Russian genitive plural left on it; it should be with the father.",
+  "0161_R4, 0174_R4, 0197_R5: 'the vicar' leaves out 'local' (мѣстнымъ Викарнымъ), which the other entries render.",
+  "0174_R4: 'the peasants Franciszek Ballens' is plural, while the same drafted word is singular elsewhere in the book.",
+  "0234_L3: 'Tylvikovskaia [?]' invents an -sk- that the draft (Тыльвиковгаго) lacks; it is most likely Tylwikowna, the mother's maiden name.",
+  "0009_R2: 'Liut[y?]kav [?]' keeps the Russian genitive plural ending; also 'born on [illegible] January [illegible]' hides a year that is at least 186x."
+ ],
+ "summary": "This Polish is good. Every one of the 30 entries uses the current formula correctly: the church as 'w kościele parafialnym rzymskokatolickim w Płungianach', the rite as 'z dopełnieniem wszystkich obrzędów sakramentu chrztu', the child first in the parents field, the soldier's Template B, numeral dates in day-month-year order, and the placeholders. I found no error of date, sex, legitimacy, priest or place against the Russian draft, and no grammatical slip a Polish reader would stumble on. The rules of the caution page are applied with real care: margin against entry text, Step-3 stems, a surname base taken from a godparent (Wirketis, Rudis), -owna kept where the English clipped it, Pacewicz for every Jacewicz and garbled Пацевичъ, Rozalia [?] for Розамія, and Symeon. Its weak points are small and mechanical. Several issues_pl notes are false against the English supplied (stale 'Jacewicz'). The identification of near-miss villages from table 4.4 is uneven. A few letter-table slips carry the English romanisation over (Liut-, Ia-, Iwy, Janska). Brackets for words the English supplied are not used the same way in every entry. The real limit for a genealogist is not the Polish but the source: many surnames are mechanical stems with [?], and in 0148_R3 the margin surname (Riswekis) replaces a quite different entry-text name (Orłowski?). A Polish genealogist would trust the formula, dates and places, and would rightly read every [?] name as a pointer back to the image."
+}

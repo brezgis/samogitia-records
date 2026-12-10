@@ -1,0 +1,150 @@
+{
+ "book": "plunge-1827-1-18",
+ "reviewed": 30,
+ "entries": [
+  {"row_id": "0005_R2", "severity": "minor",
+   "findings": [
+    {"field": "parents_pl", "kind": "glossary", "problem": "Village урутямъ: -ямъ is a misread locative -яхъ; by 4.3 -яхъ after т gives -ie, not a bare stem. The English keeps the full 'Urutiam'.", "was": "we wsi Urut [?]", "should_be": "we wsi Urutie [?]"}
+   ]},
+  {"row_id": "0013_L6", "severity": "minor",
+   "findings": [
+    {"field": "parents_pl", "kind": "faithfulness", "problem": "The draft and the English keep the start of the place ('Пун-', 'in Plun[cut off]'); the Polish drops it.", "was": "wieczorem [tekst się urywa].", "should_be": "wieczorem w Płun[tekst się urywa]."},
+    {"field": "godparents_pl", "kind": "faithfulness", "problem": "English marks 'wife [?]' (draft 'уиною' is garbled); the Polish states 'żona' without the doubt.", "was": "Marianna, żona Piotra An[tekst się urywa]", "should_be": "Marianna, żona [?] Piotra An[tekst się urywa]"},
+    {"field": "child_pl", "kind": "faithfulness", "problem": "child_pl is empty while the sentence has a placeholder for the lost name.", "was": "", "should_be": "[tekst się urywa]"}
+   ]},
+  {"row_id": "0017_R2", "severity": "minor",
+   "findings": [
+    {"field": "parents_pl", "kind": "faithfulness", "problem": "The draft ends 'въ Деревни Сурбляхъ.' and names no parish at all; the English invented 'of the [illegible] parish' and the Polish copied it. Glossary 4.2: parish missing, nothing added.", "was": "we wsi Surble [?], parafii [nieczytelne].", "should_be": "we wsi Surble [?]."}
+   ]},
+  {"row_id": "0026_L3", "severity": "none", "findings": []},
+  {"row_id": "0030_L1", "severity": "minor",
+   "findings": [
+    {"field": "godparents_pl", "kind": "faithfulness", "problem": "The English keeps a garbled husband's given name 'Pisn[?]' (draft 'Пісноюо'); the Polish drops it and says in issues_pl that it is lost. Do not leave out what the English kept.", "was": "Franciszka, żona Kammrpaimaita [?]", "should_be": "Franciszka, żona Pisn [?] Kammrpaimaita [?]"}
+   ]},
+  {"row_id": "0034_R4", "severity": "major",
+   "findings": [
+    {"field": "parents_pl", "kind": "names", "problem": "Family surname taken from the garbled margin 'Гайчуевиловъ' although the English sentence and note keep the legible entry text 'Ганусавичовъ' (a clear -ичовъ genitive plural, 7.2: -owicz/-icz, declined). 'Gajczuewil' is letter-salad; the caution page says to prefer the reading that is a real surname and to follow the English decision. This changes the family name of the entry.", "was": "Ignacego Gajczuewil [?]", "should_be": "Ignacego Ganusawicza [?] (margin 'Гайчуевиловъ' quoted in issues_pl); surname_pl Ganusawicz [?]"},
+    {"field": "parents_pl", "kind": "faithfulness", "problem": "Birth year: English '1879 [sic]', Polish '18[?]9'. The caution page says a year with a garbled digit takes the English reading. The Polish is in fact the better reading ('18719' is the same 1849 artefact seen in 0017_R2 and 0026_L3), but it departs from the English without saying so in issues_pl.", "was": "18[?]9 roku", "should_be": "18[?]9 roku is defensible, but issues_pl must state that the English reads 1879 [sic]; otherwise 1879 [tak w oryginale]"},
+    {"field": "godparents_pl", "kind": "faithfulness", "problem": "English has '[wife of?]'; the Polish drops the doubt.", "was": "Weronika, żona [nieczytelne]", "should_be": "Weronika, żona [?] [nieczytelne]"}
+   ]},
+  {"row_id": "0042_L3", "severity": "minor",
+   "findings": [
+    {"field": "parents_pl", "kind": "names", "problem": "Father 'Іосмера' was left garbled by the English ('Josmer [?]'); the Polish identifies him as Józef. The caution page forbids identifying a garbled given name beyond the English; the guess belongs in issues_pl.", "was": "Józefa [?] Stenb [?]", "should_be": "Josmera [?] Stenb [?] (issues_pl: może Józef)"},
+    {"field": "parents_pl", "kind": "names", "problem": "Opposite slip for the mother: the English identified 'Ісефата' as Józefata (a standard name in 11.6), the Polish keeps a garbled 'Isefaty [?]'. Inconsistent with the father in the same field.", "was": "Isefaty [?]", "should_be": "Józefaty [?]"},
+    {"field": "baptism_pl", "kind": "faithfulness", "problem": "English keeps the second name fragment 'Du[?]'; the Polish drops it as superfluous.", "was": "imieniem Hieronim [?]", "should_be": "imieniem Hieronim [?] Du[?]"}
+   ]},
+  {"row_id": "0050_R1", "severity": "minor",
+   "findings": [
+    {"field": "issues_pl", "kind": "faithfulness", "problem": "issues_pl describes a different, multi-entry row ('Wpis 1 … Wpis 2 … Wpis 3', a godfather 'Забитесъ'), and names_pl contains 'Яна -> Jan', which is not in this entry. child_pl and surname_pl are empty. The note does not belong to this entry.", "was": "Wpis 1: formuła chrztu urywa się; … Wpis 3: chrzestny pisany „Забитесъ” …", "should_be": "Formuła chrztu urywa się po „со всѣми”. Data urodzenia: „восемнадцатаго сего [месяца]”, bez miesiąca i roku. child_pl Anna; surname_pl Assowska"},
+    {"field": "parents_pl", "kind": "faithfulness", "problem": "The draft says 'the eighteenth of this [month]' with no month and no year; the Polish supplies 'czerwca' silently and '[1850]' in brackets. 11.2: no year is added.", "was": "urodzona dnia 18 czerwca [1850] roku rano", "should_be": "urodzona dnia 18 tegoż miesiąca rano"}
+   ]},
+  {"row_id": "0054_L1", "severity": "minor",
+   "findings": [
+    {"field": "parents_pl", "kind": "glossary", "problem": "English marks the lost beginning of the village with '[...]'; 11.6 says English [..] gives Polish [..], not [?].", "was": "we wsi [?]użunie [?]", "should_be": "we wsi [..]użunie [?]"},
+    {"field": "godparents_pl", "kind": "names", "problem": "Same family in one entry, two shapes: family 'Gruml [?]' but godmother 'Grumliowna' (no [?]). After л, 7.1/11.6 give ю → u, so 'Grumluwna [?]' would match the stem; at least the [?] should match.", "was": "Anna Grumliowna, panna", "should_be": "Anna Grumluwna [?], panna"}
+   ]},
+  {"row_id": "0064_R4", "severity": "minor",
+   "findings": [
+    {"field": "godparents_pl", "kind": "glossary", "problem": "The English says the surname is cut off, not illegible; the placeholder for a break is [tekst się urywa].", "was": "Magdalena, żona Franciszka [nieczytelne].", "should_be": "Magdalena, żona Franciszka [tekst się urywa]."}
+   ]},
+  {"row_id": "0071_L4", "severity": "minor",
+   "findings": [
+    {"field": "parents_pl", "kind": "faithfulness", "problem": "A needless [?] after 'tejże parafii'; the English has 'of the same parish' without doubt.", "was": "tejże parafii [?].", "should_be": "tejże parafii."},
+    {"field": "godparents_pl", "kind": "names", "problem": "'Яасньскаго' is plainly a misread of the Jasinski [?] the English settled on; the caution page says not to build a Polish form from such a string. 'Jaasńskiego' also looks like a typo to a reader.", "was": "Dominika Jaasńskiego [?]", "should_be": "Dominika Jasińskiego [?]"},
+    {"field": "godparents_pl", "kind": "faithfulness", "problem": "English 'the peasant Józef' (singular, draft 'Крестьянт'); Polish has the plural.", "was": "byli włościanie Józef Wowras [?]", "should_be": "byli włościanin Józef Wowras [?]"}
+   ]},
+  {"row_id": "0078_R1", "severity": "minor",
+   "findings": [
+    {"field": "godparents_pl", "kind": "glossary", "problem": "Іеча: by 11.6 І before a vowel at the start of a surname is J.", "was": "Franciszka Iecza [?]", "should_be": "Franciszka Jecza [?]"}
+   ]},
+  {"row_id": "0080_R3", "severity": "minor",
+   "findings": [
+    {"field": "godparents_pl", "kind": "names", "problem": "Ципріянъ is plainly Cyprian, which 11.6 lists as a standard name, and the English has Cyprian without [?]. 'Cyprijan [?]' is a transliteration where a Polish form exists.", "was": "Cyprijan [?] Kugaris", "should_be": "Cyprian Kugaris"}
+   ]},
+  {"row_id": "0087_L5", "severity": "minor",
+   "findings": [
+    {"field": "baptism_pl", "kind": "names", "problem": "Child 'Мареінъ': the English leaves 'Marein [?] (perhaps Martin)'. The Polish puts the guess in the sentence. The caution page says the mechanical form + [?] goes in the sentence and the guess goes in issues_pl.", "was": "imieniem Marcin [?]", "should_be": "imieniem Marein [?] (issues_pl: może Marcin)"},
+    {"field": "godparents_pl", "kind": "names", "problem": "The English has '[illegible] Gutin [?] Zhelia [?]'; the Polish reads 'Augustyna [?] Piużela [?]', an identification of the husband's given name the English did not make.", "was": "Weronika [?], żona Augustyna [?] Piużela [?]", "should_be": "Wero[..] [?], żona [nieczytelne] Gutin [?] Piużela [?] (issues_pl: może Augustyna)"}
+   ]},
+  {"row_id": "0098_R1b", "severity": "minor",
+   "findings": [
+    {"field": "parents_pl", "kind": "glossary", "problem": "The maiden name breaks off after 'Пуг'; the English writes 'Pug[..] [?]'. By 11.6 English [..] gives Polish [..]; [nieczytelne] is the wrong placeholder and the [?] is lost.", "was": "z domu Pug[nieczytelne]", "should_be": "z domu Pug[..] [?]"}
+   ]},
+  {"row_id": "0100_L4b", "severity": "minor",
+   "findings": [
+    {"field": "godparents_pl", "kind": "names", "problem": "The English identifies Мащея/Мацея as Maciej, a standard name (11.6). 'Maceja' is not a Polish name form, and issues_pl itself says Maciej.", "was": "żona Maceja [?] Witna [?]", "should_be": "żona Macieja Witna [?]"}
+   ]},
+  {"row_id": "0112_L2", "severity": "none", "findings": []},
+  {"row_id": "0119_R1", "severity": "none", "findings": []},
+  {"row_id": "0125_R3", "severity": "minor",
+   "findings": [
+    {"field": "baptism_pl", "kind": "names", "problem": "The English has 'Ruzha [?]' and notes that the second name is uncertain; the Polish drops the [?].", "was": "imieniem Petronela Róża", "should_be": "imieniem Petronela Róża [?]"},
+    {"field": "godparents_pl", "kind": "names", "problem": "The English reduces the godmother's garbled surname to a stem 'Narvonsv[?]'; the Polish adds an -na ending the draft ('Нарвонсвпого') does not have. The caution page says a stem stays a stem.", "was": "Petronela Narwonswna [?], panna", "should_be": "Petronela Narwonsw [?], panna"}
+   ]},
+  {"row_id": "0136_L1", "severity": "none", "findings": []},
+  {"row_id": "0139_R1", "severity": "minor",
+   "findings": [
+    {"field": "godparents_pl", "kind": "glossary", "problem": "Баличюсъ: by 11.6, ю after ч is u without i (Печюлисъ → Peczulis).", "was": "Bonawentura Baliczius [?]", "should_be": "Bonawentura Baliczus [?]"}
+   ]},
+  {"row_id": "0146_L4", "severity": "minor",
+   "findings": [
+    {"field": "godparents_pl", "kind": "faithfulness", "problem": "The English keeps the garbled surname 'Rdnsikn [?]'; the Polish replaces it with [nieczytelne]. The rule is the mechanical form + [?].", "was": "żona włościanina Franciszka [nieczytelne]", "should_be": "żona włościanina Franciszka Rdnsikn [?]"}
+   ]},
+  {"row_id": "0150_R4b", "severity": "minor",
+   "findings": [
+    {"field": "parents_pl", "kind": "glossary", "problem": "Old formula order (estate first, ', córka' after the names), not the child-first order that the glossary revision imposes. The parish is also put before the village, against 4.2.", "was": "Włościan, prawowitych małżonków Dominika [?] Walużg [?] i Katarzyny z domu Puszkorowna [?], córka, urodzona dnia 9 czerwca 1853 roku rano, parafii płungiańskiej, we wsi Warkale [?] [tekst się urywa].", "should_be": "Córka włościan, prawowitych małżonków Dolejnika [?] Walużg [?] i Katarzyny z domu Puszkorowna [?], urodzona dnia 9 czerwca 1853 roku rano we wsi Warkale [?] [tekst się urywa], parafii płungiańskiej."},
+    {"field": "parents_pl", "kind": "names", "problem": "The English leaves the father 'Dolejnik [?]' (only 'perhaps Dominik' in the note); the Polish puts Dominik in the sentence, against the caution page.", "was": "Dominika [?]", "should_be": "Dolejnika [?] (issues_pl: może Dominik)"},
+    {"field": "issues_pl", "kind": "faithfulness", "problem": "issues_pl speaks of entries (1) and (2) of a multi-entry row although this row has one entry; child_pl and surname_pl are empty.", "was": "Imię ojca w (2) … Pierwsza litera nazwiska ojca chrzestnego (1) nieczytelna.; child_pl ''; surname_pl ''", "should_be": "notes for this entry only; child_pl Marcjanna; surname_pl Walużg [?]"}
+   ]},
+  {"row_id": "0155_L4", "severity": "none", "findings": []},
+  {"row_id": "0160_R3", "severity": "minor",
+   "findings": [
+    {"field": "parents_pl", "kind": "glossary", "problem": "Old formula order (estate first, ', córka' after the names) instead of the child-first order.", "was": "Włościan, prawowitych małżonków Michała Szlejn [?] i Agnieszki z domu Wojckchowska [?], córka, urodzona …", "should_be": "Córka włościan, prawowitych małżonków Michała Szlejn [?] i Agnieszki z domu Wojckchowska [?], urodzona …"},
+    {"field": "godparents_pl", "kind": "names", "problem": "The same surname in one entry is treated two ways: family 'Szlejn [?]' undeclined (Step 3 stem), godmother's husband 'Szlejna [?]' declined. By the caution page (c) the godparent's form gives the base, so the family should be 'Szlejna' too, or both undeclined.", "was": "Michała Szlejn [?] / Hieronima Szlejna [?]", "should_be": "Michała Szlejna [?] / Hieronima Szlejna [?]"},
+    {"field": "issues_pl", "kind": "faithfulness", "problem": "issues_pl refers to a second entry ('Dzień chrztu (2)', a mother 'Свва') that is not in this row; child_pl and surname_pl are empty.", "was": "Dzień chrztu (2) „саретеьмо” …; child_pl ''; surname_pl ''", "should_be": "notes for this entry only (Кулевскаго прихода → parafii Kule); child_pl Barbara; surname_pl Szlejn [?]"}
+   ]},
+  {"row_id": "0165_R4", "severity": "minor",
+   "findings": [
+    {"field": "issues_pl", "kind": "faithfulness", "problem": "issues_pl is empty, but the English note records a decision the Polish follows: margin Сатіовъ against entry text Саліѣвъ, margin taken.", "was": "", "should_be": "Na marginesie: Сатіовъ; w treści: „Саліѣвъ” – przyjęto margines (Sat [?])."}
+   ]},
+  {"row_id": "0175_L2", "severity": "minor",
+   "findings": [
+    {"field": "issues_pl", "kind": "faithfulness", "problem": "The year is drafted '18547'; the caution page asks for the draft to be quoted in issues_pl, and the English quotes it. The Polish note does not mention it, nor the uncertain maiden name.", "was": "Dzień chrztu niepewny. Ojciec chrzestny nieczytelny.", "should_be": "… Rok urodzenia w szkicu „18547”. Nazwisko panieńskie matki niepewne."}
+   ]},
+  {"row_id": "0177_L3", "severity": "minor",
+   "findings": [
+    {"field": "godparents_pl", "kind": "faithfulness", "problem": "The English keeps the garbled word 'Vostnuego [?]' (draft 'востнуего'); the Polish turns it into [nieczytelne].", "was": "i [nieczytelne] Gidminowna [?], panna", "should_be": "i Wostnuego [?] Gidminowna [?], panna"}
+   ]},
+  {"row_id": "0188_R4", "severity": "minor",
+   "findings": [
+    {"field": "parents_pl", "kind": "glossary", "problem": "The line breaks off at 'При-' (English: '[line breaks off]'); the Polish ends cleanly without the marker.", "was": "parafii płungiańskiej.", "should_be": "parafii płungiańskiej [tekst się urywa]."}
+   ]},
+  {"row_id": "0193_R2", "severity": "minor",
+   "findings": [
+    {"field": "parents_pl", "kind": "names", "problem": "The English sentence and note take the margin surname (Sheputuvich, 'margin used'); the Polish re-decides and takes the entry text 'Шспутувны' (Szputuwna [?]). The choice is defensible (the entry form is a readable feminine) and is explained in issues_pl, but it departs from the English decision on the mother's surname.", "was": "Franciszki Szputuwny [?]", "should_be": "either keep it and flag the disagreement for Anna, or follow the English: Franciszki Szeputuwicz [?]"}
+   ]}
+ ],
+ "patterns": [
+  "Rows cut out of former multi-entry rows were not cleaned. 0050_R1, 0150_R4b and 0160_R3 carry issues_pl (and in 0050 also names_pl) about entries (1)/(2)/'Wpis 3' that are not in the row, have empty child_pl and surname_pl, and two of them (0150_R4b, 0160_R3) still have the old parents order 'Włościan, prawowitych małżonków …, córka', because pl_formula_fix skipped multi-entry rows. In 0150 the parish also comes before the village. Fix: run the child-first rewrite and regenerate issues_pl/child_pl/surname_pl for every row whose issues_pl mentions (1)/(2) or 'Wpis'.",
+  "Given-name identification does not follow the English decision, in both directions. Over-identified, against the caution page: Józefa [?] for Іосмера (0042), Marcin [?] for Мареінъ (0087), Augustyna [?] (0087), Dominika [?] for Долейника (0150). Under-identified where the English had identified it: Isefaty [?] for Józefata (0042), Maceja [?] for Maciej (0100), Cyprijan [?] for Cyprian (0080). A rule check: compare each Polish given name with the English one and flag any change of identity.",
+  "Material the English kept is dropped or turned into the wrong placeholder. Garbled words the English kept become [nieczytelne] or vanish: Pisn[?] (0030), Rdnsikn [?] (0146), Vostnuego [?] (0177), Du[?] (0042), Plun- (0013). English [..] or 'cut off' becomes [?], [nieczytelne] or nothing instead of [..] / [tekst się urywa] (0054, 0064, 0098, 0188).",
+  "The [?] does not follow the English: dropped on 'Róża' (0125) and on 'żona' where the English has 'wife [?]' (0013, 0034); added where the English has none ('tejże parafii [?]', 0071).",
+  "Small letter-rule slips from 11.6 and the caution page: Іеча → Iecza instead of Jecza (0078); Баличюсъ → Baliczius instead of Baliczus (0139); a misread string built into a name the English had settled ('Jaasńskiego', 0071); an ending added to a stem the English clipped ('Narwonswna', 0125)."
+ ],
+ "english_faults": [
+  "0017_R2: 'of the [illegible] parish', but the draft names no parish at all (it ends at 'Сурбляхъ').",
+  "0034_R4: '1879 [sic]' for the draft '18719'. This is the same 1849 artefact that the English reads as 18[?]9 in 0017_R2 and as 1849 in 0026_L3 ('18419'), so it should be 18[?]9 or 1849 [?], not 1879. 'Ganusavich' should be 'Ganusawicz' in the project's romanisation.",
+  "0050_R1: the note ('the second girl's parish …') belongs to another, multi-entry row.",
+  "0054_L1, 0078_R1, 0100_L4b: 'baptised a maiden named …' for дѣвица (the child); it should be 'a girl'.",
+  "0071_L4: 'Vavras' for Воврасъ (Vovras).",
+  "0087_L5: 'Pawel', 'Stanislaw' without diacritics; the godparents' estate (Крестьяне) is omitted.",
+  "0112_L2: 'Iozef' (child), 'Eva', 'Anton' not normalised to Józef, Ewa, Antoni.",
+  "0136_L1: the Lithuanian form 'Petrovičius' for the margin Петровичей (Petrowicz).",
+  "0139_R1: 'with all the rites of the Sacrament' although Таинства is missing; it should be bracketed. 'Bonaventura'.",
+  "0155_L4: the sentence says Sobolevskii [?] (margin), but the note says 'I kept the entry text' (Садолевскихъ). The birth month 'July' is supplied; the draft's parents column does not give it.",
+  "0165_R4: '(township not given)' is added for an 1853 entry; there were no townships before 1861.",
+  "0175_L2: 'Dumiewicz' for the priest, a wrong form listed in the glossary; it should be Dulewicz.",
+  "0193_R2: 'Frantsishka', 'Iosif' not normalised; 'Rumshia Andrei' left in draft order."
+ ],
+ "summary": "The Polish in this sample is good. The sentences are grammatical and natural for a metrical-book translation. The formula is applied consistently (the revised church and rite wording, 'ochrzcił niemowlę imieniem', the time of day after the year, the parish after the village). The case endings are almost always right: genitive after 'syn/córka … małżonków', -owna/-ska kept after 'z domu', -icz/-ski/-is/-us names declined, and Step 3 stems left undeclined. Dates, sexes, legitimacy and estates agree with the draft in all 30 entries, and the Polish fixes several English slips (Dulewicz for 'Dumiewicz', no '(township not given)', Petrowicz for 'Petrovičius'). The one major fault is 0034_R4, where the family surname was switched from the legible entry text (Ganusawicz) to a letter-salad margin form (Gajczuewil [?]). Otherwise, what is weakest is discipline about the English decisions rather than the Polish itself: garbled given names are sometimes identified beyond the English and sometimes not where the English did, and garbled material the English kept is dropped or turned into [nieczytelne]. Three rows that came out of multi-entry rows carry stale notes, empty child/surname fields and the old formula order. A Polish genealogist would trust the dates, places, priests and the overall reading. They would need to treat every [?] name as a mechanical rendering of a bad draft, and should check names against the scan wherever the Polish and English given names differ."
+}

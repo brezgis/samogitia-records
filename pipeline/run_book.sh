@@ -6,6 +6,8 @@
 #        per-year assembly + field extraction -> side-column sheets.
 # Writes progress to stdout; prints the detected years at the end.
 #
+# Optional, off by default: LAYOUT_TEMPLATE=1 runs pipeline/layout_template.py after the layout (text cells
+# from the book's own column template, for forms where a rule is missed on many pages).
 # Optional, off by default: FIELD_TAGGER=1 adds the neural field tagger to the field extraction.
 #   FIELD_TAGGER=1 pipeline/run_book.sh data/<book> crnn-ru-v3
 # Per year, pipeline/neural_parser/apply.py (HTR environment; GPU if free, else CPU, seconds per
@@ -23,6 +25,9 @@ export TMPDIR=${TMPDIR:-/tmp}
 N=$(ls "$BOOK"/pages/*.jpg | wc -l)
 echo "== $BOOK: $N scans"
 nice .venv/bin/python -I pipeline/layout.py "$BOOK/pages" "$BOOK" 1 "$N" | tail -1
+if [[ "${LAYOUT_TEMPLATE:-0}" == 1 ]]; then   # fill missed column rules from the book's own template
+  nice .venv/bin/python -I pipeline/layout_template.py | cut -c1-400
+fi
 if grep -q '"spread"' "$BOOK/form.json" 2>/dev/null; then   # one entry spans both pages (e.g. 1827/1/20)
   rm -rf "$BOOK/layout_pages"
   .venv/bin/python -I pipeline/layout_spread.py "$BOOK"

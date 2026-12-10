@@ -1,0 +1,329 @@
+{
+ "book": "plunge-1827-1-24",
+ "reviewed": 30,
+ "entries": [
+  {
+   "row_id": "0006_R3",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0016_R3",
+   "severity": "major",
+   "findings": [
+    {
+     "field": "godparents_pl",
+     "kind": "names",
+     "problem": "The godmother is drafted 'Маріяного' (instrumental of Маріяна), which section 6 gives as Marianna. The Polish follows the English 'Maria'. In 0026_L5 the same drafted form is rendered Marianna, so the book is also inconsistent. Maria and Marianna are different names to a genealogist.",
+     "was": "Maria Kiaulejkisowna [?], panna",
+     "should_be": "Marianna Kiaulejkisowna [?], panna"
+    }
+   ]
+  },
+  {
+   "row_id": "0026_L5",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0035_R4",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0047_L2",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0049_L2",
+   "severity": "major",
+   "findings": [
+    {
+     "field": "godparents_pl",
+     "kind": "names",
+     "problem": "'Маріяного' is Marianna (section 6), not Maria; the English is wrong here and the Polish copied it.",
+     "was": "i Maria, żona Józefa Wojtwinasa",
+     "should_be": "i Marianna, żona Józefa Wojtwinasa"
+    },
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "The mother's surname is built from the letter-salad draft 'Мкотгосовой' (an impossible Мк- onset), but the English sentence has the real-looking 'Lukoshisova'. The caution's tie-breaker (2) says to prefer the reading that looks like a real surname of the area over letter-salad. Minor on its own: the [?] and the note keep both readings visible.",
+     "was": "Mkotgosowej [?]",
+     "should_be": "Lukoszisowej [?] (quote 'Мкотгосовой' in issues_pl)"
+    }
+   ]
+  },
+  {
+   "row_id": "0066_L2",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0075_L4",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "faithfulness",
+     "problem": "The maiden name is reassigned against the English, which had 'née Rymkus, Rimkus'. The draft's order (first surname = maiden) supports the Polish. But the mechanical 'Jurew [?]' comes from a garbled 'Юревг', and the note does not say that both godparents are Jurewicz/Jurewiczewna, which is the obvious lead. The sentence is defensible. The note should say 'może Jurewiczów (por. rodzice chrzestni)'.",
+     "was": "z domu Jurew [?]",
+     "should_be": "z domu Jurew [?], with issues_pl adding: może Jurewiczów, por. chrzestni Jurewicz / Jurewiczewna"
+    }
+   ]
+  },
+  {
+   "row_id": "0082_R3",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0090_L1",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0106_R3",
+   "severity": "major",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "The father's surname is drafted 'Гамонасовъ', while the godfather in the same entry is 'Рамонасъ' and the English sentence has Ramonas [?]. PL_ROUND_CAUTION says to take the reading that agrees with the same family's name elsewhere in the entry, so Ramonas. Г/Р is an ordinary misread. 'Gamonas' gives the family the wrong surname.",
+     "was": "Piotra Gamonasa [?]",
+     "should_be": "Piotra Ramonasa [?] (quote 'Гамонасовъ' in issues_pl); surname_pl Ramonas [?]"
+    }
+   ]
+  },
+  {
+   "row_id": "0113_L1",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0130_R2",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "godparents_pl",
+     "kind": "names",
+     "problem": "The godmother's husband is drafted 'Пацеви са'. The English settled on Pacewicz [?], and the translator's own note says the names list had Пацевича. The Polish builds a non-name 'Pacewis' from the split misread, against the instruction to form the Polish from the name the English identified.",
+     "was": "żona Antoniego Pacewisa [?]",
+     "should_be": "żona Antoniego Pacewicza [?]"
+    }
+   ]
+  },
+  {
+   "row_id": "0138_R2",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "baptism_pl",
+     "kind": "faithfulness",
+     "problem": "[nie podano] means the source does not give the name. Here the name has been lost in the machine reading of a run-together line, so it is unreadable, not absent.",
+     "was": "imieniem [nie podano]",
+     "should_be": "imieniem [nieczytelne] (child_pl likewise)"
+    },
+    {
+     "field": "baptism_pl",
+     "kind": "glossary",
+     "problem": "The draft ends 'дкреммееТаинства', so 'Таинства' is present. Section 1 says a garbled formula word that is present counts as present. The rite phrase is dropped and replaced by a comment.",
+     "was": "imieniem [nie podano] [dalsza część formuły zniekształcona].",
+     "should_be": "imieniem [nieczytelne] z dopełnieniem wszystkich obrzędów sakramentu chrztu."
+    }
+   ]
+  },
+  {
+   "row_id": "0151_L2",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0166_R1",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "godparents_pl",
+     "kind": "language",
+     "problem": "A comma is missing before the status placeholder. Elsewhere (0201_L1) it is ', [nieczytelne]', the slot of ', wdowa'.",
+     "was": "Domicela Kwedarasowa [?] [nieczytelne].",
+     "should_be": "Domicela Kwedarasowa [?], [nieczytelne]."
+    }
+   ]
+  },
+  {
+   "row_id": "0174_L5",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0179_L3",
+   "severity": "major",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "This is the same family as 0026_L5: Józef and Petronela née Macenis, Bernatow township, village Merkele. There the family is 'Rapalis [?]', here 'Ranalis' with no [?]. The English sentence has Rapalis, and the caution says to take the reading that agrees with the same family elsewhere or reads as a real surname, so Rapalis. The book now shows one family under two surnames.",
+     "was": "Józefa Ranalisa i Petroneli [?] z domu Macenis",
+     "should_be": "Józefa Rapalisa [?] i Petroneli [?] z domu Macenis [?] (as in 0026_L5; quote 'Раналисовъ' in issues_pl)"
+    }
+   ]
+  },
+  {
+   "row_id": "0194_L4",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "The draft 'Чмбутасовъ' has an impossible Чм- cluster. The translator inserted a 'y' (Czymbutas), which is neither the mechanical form nor the English shape ('Shimbutias'). The caution says an impossible cluster takes the English's shape in Polish letters.",
+     "was": "Jana Czymbutasa [?]",
+     "should_be": "Jana Szymbutiasa [?] (English shape), or note the choice in issues_pl"
+    }
+   ]
+  },
+  {
+   "row_id": "0201_L1",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0206_R5",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "The draft 'Опулвскихъ' gives 'Opulwski [?]' mechanically. The Polish silently drops the в, giving Opulski (a name known from the Book 22 clergy list). That is a repair, and issues_pl does not record it.",
+     "was": "Feliksa Opulskiego [?]",
+     "should_be": "Feliksa Opulwskiego [?] (or keep Opulski [?] and say in issues_pl that в was dropped)"
+    },
+    {
+     "field": "godparents_pl",
+     "kind": "glossary",
+     "problem": "The placeholder for trailing garbage is worded differently from the rest of the book (see patterns).",
+     "was": "[Dalsza część nieczytelna.]",
+     "should_be": "[dalej nieczytelny tekst] (one wording for the whole book)"
+    }
+   ]
+  },
+  {
+   "row_id": "0214_R2",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0223_R4",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0237_R3",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "The family surname is built from the split draft 'Маце Ескехъ' (no -скихъ ending), giving 'Maceski'. The English sentence has 'Matseevskii', i.e. Macejewski by the -еев- → -ejew- rule. By the caution's tie-breaker (2), the real-looking surname wins over a fragment.",
+     "was": "Ignacego Maceskiego [?]",
+     "should_be": "Ignacego Macejewskiego [?] (quote 'Маце Ескехъ' in issues_pl)"
+    }
+   ]
+  },
+  {
+   "row_id": "0242_L1",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0249_R5",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0263_L4",
+   "severity": "none",
+   "findings": []
+  },
+  {
+   "row_id": "0276_R5",
+   "severity": "major",
+   "findings": [
+    {
+     "field": "godparents_pl",
+     "kind": "names",
+     "problem": "'Маріяного' is Marianna (section 6). The English has the Lithuanian 'Marija', and the Polish turned it into Maria.",
+     "was": "Maria Kamkusowna [?], panna",
+     "should_be": "Marianna Kamkusowna [?], panna"
+    }
+   ]
+  },
+  {
+   "row_id": "0278_R5",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "names",
+     "problem": "The English sentence (Kliukitas) and the draft (Киюкитасовъ) disagree. The caution says to keep a [?] on the chosen form and quote the other reading. The Polish has no [?].",
+     "was": "Ignacego Kijukitasa",
+     "should_be": "Ignacego Kijukitasa [?]"
+    },
+    {
+     "field": "godparents_pl",
+     "kind": "names",
+     "problem": "The godmother's name starts with the same drafted stem Киюк- but is spelled 'Kiuk-' here and 'Kijuk-' for the family. The book should spell the same Cyrillic stem one way.",
+     "was": "Anna Kiuktikwyodoiu [?]",
+     "should_be": "Anna Kijuktikwyodoju [?] (or leave as is and note the likely Kijukitas link in issues_pl)"
+    },
+    {
+     "field": "baptism_pl",
+     "kind": "glossary",
+     "problem": "The draft has 'тоикева', a garbled but present Таинства. Section 1 keeps a present-but-garbled formula word, so the full phrase should stand. The Polish followed the English '[illegible]'.",
+     "was": "z dopełnieniem wszystkich obrzędów [nieczytelne].",
+     "should_be": "z dopełnieniem wszystkich obrzędów sakramentu chrztu."
+    }
+   ]
+  },
+  {
+   "row_id": "0287_R4",
+   "severity": "minor",
+   "findings": [
+    {
+     "field": "parents_pl",
+     "kind": "faithfulness",
+     "problem": "The draft 'въ окомицѣ' is околицѣ with the listed л/м confusion. Section 4.1 gives 'w okolicy X'. The Polish follows the English 'village', which loses a fact about the settlement type. The note already suspects it.",
+     "was": "we wsi Lskemiany [?]",
+     "should_be": "w okolicy Lskemiany [?]"
+    }
+   ]
+  }
+ ],
+ "patterns": [
+  "Маріяною / Маріяного rendered 'Maria' when the English says Maria or Marija, although section 6 makes every Маріян- form Marianna: 0016_R3, 0049_L2, 0276_R5 (correct in 0026_L5 and 0138_R2). Fixable by rule: wherever the draft has Маріян-/Марія ною, write Marianna.",
+  "Where the English sentence and the draft disagree on a surname, the Polish nearly always takes the draft letters, even where PL_ROUND_CAUTION's tie-breakers point the other way (same family elsewhere in the entry or book, real surname over letter-salad). Examples: 0106_R3 Gamonas against godfather Ramonas; 0179_L3 Ranalis against the same couple's Rapalis in 0026_L5; 0049_L2 Mkotgosowa against Lukoshisova; 0237_R3 Maceski against Matseevskii; 0130_R2 Pacewis against Pacewicz. Each time the issues_pl note even names the better reading. A cross-check of each family (father + mother + maiden name + village) across the book would catch the inter-entry cases.",
+  "Placeholders are not unified. Trailing garbage appears as '[dalej nieczytelny zniekształcony tekst]' (0035_R4), '[dalej nieczytelny tekst]' (0214_R2), '[Dalsza część nieczytelna.]' (0206_R5), '[nieczytelne]' (0237_R3), '[dopisane na końcu: nieczytelne]' (0223_R4) and '[nieczytelny dopisek na marginesie]' (0287_R4). Also: [nie podano] is used for a name lost in the reading (0138_R2), and a present-but-garbled Таинства is replaced by a placeholder (0138_R2, 0278_R5) against section 1.",
+  "Silent or unmarked repairs of garbled surnames, against the 'English shape in Polish letters' rule: 0194_L4 Czymbutas (inserted y), 0206_R5 Opulski (dropped в, not noted). A reading chosen against the English is left without [?]: 0278_R5 Kijukitas, 0179_L3 Ranalis, the same couple's 'Macenis' without the [?] of 0026_L5."
+ ],
+ "english_faults": [
+  "0006_R3: the surnames are left as Russian genitive plurals ('Jan Pavlovskikh', 'née Ryikevichei').",
+  "0016_R3, 0049_L2: 'Maria' for Маріяною (Marianna). 0276_R5: 'Marija', a Lithuanian form.",
+  "0026_L5: 'Ratamis' in the sentence, but the draft reads рапалисовъ (Rapalis).",
+  "0035_R4: Lithuanian forms in an English sentence (Jurgis, Domicelė, Malevskis, Kulių, Pranciškus).",
+  "0049_L2: 'Lukoshisova' does not match the draft Мкотгосовой and is not explained in the note.",
+  "0066_L2, 0151_L2, 0194_L4, 0214_R2, 0016_R3, 0287_R4: Russian romanisations of given names (Varvara, Kazimir, Iosif, Domitsela, Frantsishek, Ivan, Ignatii, Vikentii), inconsistent with the Polish forms used elsewhere in the English.",
+  "0075_L4: 'née Rymkus, Rimkus' gives one surname twice and ignores the drafted first surname Юревг.",
+  "0090_L1: 'Norvais' for drafted Порвайневъ.",
+  "0138_R2: 'Bałtruken [?]', with ł and an unneeded [?] for a listed priest. 0214_R2, 0223_R4, 0263_L4: 'Baltrukenas [?]', a form the glossary lists as wrong.",
+  "0174_L5: 'Ignas', Lithuanian, for Игнатій.",
+  "0179_L3: adds the rank 'vicar' that the draft (Ксендзомъ) does not have; 'Ona [Anna]'.",
+  "0206_R5: 'parish administrator' for Настоятелемъ (parish priest); 'Francis', 'Joseph'; 'Otdobskii' bears no relation to the draft Опулвскихъ.",
+  "0237_R3: the maiden name is given in a masculine form ('née Simanovskii').",
+  "0242_L1: drops 'local' (мѣстнымъ) before vicar.",
+  "0276_R5: 'Pukliai', an invented Lithuanian-looking village name for Пуклянах.",
+  "0278_R5: 'Kliukitas' given without [?] although the draft reads Киюкитасовъ; Таинства treated as illegible although present.",
+  "0287_R4: 'Burievskii' for drafted Бурневскихъ; околица rendered 'village'."
+ ],
+ "summary": "The Polish of this book is good and very regular. Every entry has the revised formula (w kościele parafialnym rzymskokatolickim w Płungianach, z dopełnieniem wszystkich obrzędów sakramentu chrztu, child first in the parents field). Dates are correct numerals in day–month–year order. Priests have their listed forms (Baltruken, Szołkowski, Pujdak, Tomaszewicz, Paszkanis, Kirszyn [?], Jarulajtis). Case endings are right throughout: genitive after the parents' formula, -owna/-ska in the nominative for godmothers, 'żona' + genitive, the -owej genitive of the illegitimate mother. I found no date, sex or legitimacy error in 30 entries. The weakest point is surnames where the English sentence and the draft disagree: the translator mechanically prefers the draft letters, and in a few entries this gives a family the wrong surname or splits one family across two spellings (Gamonas/Ramonas, Ranalis/Rapalis). Second, Маріяною is three times rendered Maria instead of Marianna. Placeholders for unreadable tails are worded six different ways. A Polish genealogist would find the sentences natural and trustworthy for dates, places, priests and given names. They would need to treat the [?] surnames as provisional, and would be best served by a book-wide family cross-check before the surnames are indexed."
+}

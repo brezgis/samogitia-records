@@ -381,9 +381,9 @@ Established historical Polish names are used, with Polish ł, ó etc., and **wit
 | Россіенскій уѣздъ | Raseiniai | "powiatu rosieńskiego" (town: Rosienie) | KSNG; SGKP spells "rossieński" (old spelling, not used) |
 | Ковенская губернія | (Kaunas) | "guberni kowieńskiej" (nom. gubernia kowieńska) | SGKP |
 | Либава | Liepāja (Latvia) | Lipawa | KSNG (which also gives the historical form "Libawa", not used) |
-| Бернатовская волость | ? | gminy Bernatow [?] | not identified |
-| Гинтеминская / Гантеминская / Бинтемнинская (one township) | ? | gminy Gintemin [?] | not identified |
-| Лабардзевская / Лабарезевская (one township) | ? | gminy Labardzew [?] | not identified |
+| Бернатовская волость | Bernotavas | gminy Bernatow [?] (kept for now: the township is identified, 2026-12-09, as Bernotavo valsčius, Telšiai district, seat Bernotavas, later Paukštakiai; no Polish form found yet, sentences not changed) | ru.wikipedia Тельшевский уезд (1890 list, № 1 Бернатовская, д. Паукштаки); lt.wikipedia Bernotavo valsčius |
+| Гинтелишская волость (drafted Гинтеминская / Гантеминская / Бинтемнинская / Пинтелишская / Тантелишская and many more) | Gintališkė | Gintyliszki; "gminy Gintyliszki" (no [?]). Identified 2026-12-09; replaced "gminy Gintemin [?]" in all sentences | Russian list of volosts of Тельшевский уезд for 1890 (ru.wikipedia, after "Волости и гмины 1890 года", SPb 1892): № 4 Гинтелишская, seat м. Гинтелишки; lt.wikipedia Gintališkės valsčius (1861–1915; seniūnijos Beržoras, Gintališkė, Notėnai, Plateliai, Paežeriai, Šateikiai); Polish form Gintyliszki after SGKP II, p. 573 (as cited by lt.wikipedia; the SGKP page itself not read) |
+| Лабардзевская / Лабарезевская (one township) | Labardžiai | gminy Labardzew [?] (kept for now: identified, 2026-12-09, as Labardžių valsčius, Raseiniai district, the township of Rietavas; printed Russian form Лобардевская; no Polish form found yet, sentences not changed) | ru.wikipedia Россиенский уезд (1890 list, № 9 Лобардевская, д. Ретово); lt.wikipedia Rietavo valsčius ("carmečiu Labardžių valsčius") |
 
 **Township rule (mechanical fallback).** For a township not in the table, remove the Russian
 adjective ending (-ская, -ской, -скаго, -скій, -скою, -ско, and a dangling -ск) and write
@@ -1186,3 +1186,175 @@ or a historian should confirm. Changing any of them later would be a mechanical 
 24. **Period vocabulary** (włościanin, jednodworzec, przystaw, radca dworu, folwark, zaścianek,
     okolica, chutor) was not checked against a period source such as a Polish-language
     metrical book from the Kovno governorate.
+
+---
+
+## 11. The other books (added 2026-12-08): Plungė 1854–1857, Salantai 1856–1862, Rietavas 1877–1882
+
+Sections 1–9 apply to these three books unchanged. This section adds only what is particular
+to them. It mirrors LT_GLOSSARY sections 11 (Salantai) and 12 (Rietavas). **Not reviewed by a
+native speaker of Polish**; the place names marked "historical" are the established Polish
+names of these towns as given in the Słownik geograficzny Królestwa Polskiego, written here
+from memory and not looked up again.
+
+### 11.1 Which earlier book each one follows
+
+| Book | Wording follows | Notes |
+|---|---|---|
+| Plungė 1827/1/20 (Oct 1854 – Aug 1857) | Book 18 (1849–1854): same church, same priests, time of day, no townships | Clergy: the Book 18 table of section 5. Туковскимъ is often drafted "Жуковскимъ": Edward Tukowski. The parish priest drafted "Юрьемъ / Іержимъ … Семеновичемъ" is "Jerzy [?] Semenowicz [?]" every time. |
+| Salantai 1517/1/1 (Nov 1856 – 1862) | Book 18 | Three clerks; dates in digits in 1858. One Polish formula for all three. |
+| Rietavas 1828/1/7 (1877 – Feb 1881) | Book 1 (1886–1890): township named, "изъ [maiden, gen. pl.]" | "именами X Y" for one child with two names: "imieniem X Y" ("imionami" only for twins). |
+
+### 11.2 Church, parish, town
+
+| Russian | Polish |
+|---|---|
+| въ Салантовскомъ Р.К. Приходскомъ Костелѣ | w kościele parafialnym rzymskokatolickim w Sałantach |
+| Салантовскаго Прихода | parafii Sałanty |
+| въ мѣстечкѣ Салантахъ | w miasteczku Sałanty |
+| въ мѣстечкѣ Салантахъ итоговъ / и тогожъ Прихода | w miasteczku Sałanty, tejże parafii |
+| Здѣшнихъ Прихожанъ / сего / здѣшняго Прихода | tej parafii |
+| Масядскаго / Плунгянскаго / Плотельскаго / Сядскаго Прихода | parafii Masiady / parafii Płungiany / parafii Płotele / parafii Siady (historical names of Mosėdis, Plungė, Plateliai, Seda) |
+| родившійся сего года Ноября … дня (no year in digits) | urodzony dnia … listopada tegoż roku (the year is not supplied) |
+| родившійся 2 сего Августа / 5 Мая (no year) | urodzony dnia 2 sierpnia / 5 maja (no year is added) |
+| въ Ретовскомъ Р.К. Приходскомъ Костелѣ | w kościele parafialnym rzymskokatolickim w Retowie |
+| Ретовскаго Прихода | parafii Retów |
+| въ М. Ретовѣ / въ мѣстечкѣ Ретовѣ | w miasteczku Retów |
+| въ односеліи X | w jednosielu X (proposed; a single homestead) |
+
+### 11.3 Clergy
+
+The fixed form of every priest of these books is the form that stands in the entry's finished
+English sentence (it is the Polish-spelled form of LT_GLOSSARY sections 5, 11.2 and 12.2), with
+its [?] where it has one. Use it unchanged, with one mechanical change: a surname written
+there in Lithuanian letters is respelled as section 5 does for Paszkanis and Jarulajtis
+(š → sz, č → cz, ž → ż, -aitis → -ajtis).
+
+| Book | Fixed forms |
+|---|---|
+| Salantai | Jan Monkiewicz; Kasper Januszewicz; Franciszek Klimowicz; Jan Kontrym; Kazimierz Bielski; Piotr Staszkowski; Kasper Chmielewski [?]; Jan Arwasewicz; Józef Zaleski; Józef Daukszas; Donat Szygżdowicz [?] (wikary parafii Masiady) |
+| Rietavas | Józef Dobkiewicz; Jan Petronajtis; Antoni Zowkiewicz (proboszcz); Jan Keturakis [?]; Ignacy / Jan Skudowicz [?] |
+
+| Russian | Polish |
+|---|---|
+| Мѣстнымъ Администраторомъ Кс. X | miejscowy administrator ksiądz X |
+| Викаріемъ Кс. X | ksiądz wikary X (as Викарнымъ) |
+| no rank written (Salantai, 1858) | ksiądz X |
+| Его Преосвященствомъ Епархіальнымъ Епископомъ Матвеемъ Волончевскимъ | Jego Ekscelencja biskup diecezjalny Maciej Wołonczewski |
+| [X]скимъ Викарнымъ Ксендзомъ Y | ksiądz wikary parafii [X] Y |
+| Князь Михаилъ Огинскій | książę Michał Ogiński |
+
+### 11.4 Townships and counties (Rietavas)
+
+| Russian (drafts' misreadings in brackets) | Polish |
+|---|---|
+| Лабардзевской Волости | gminy Labardzew [?] (section 4.5) |
+| Андреевской Волости | gminy Andrzejewo [?] (historical name of Andriejavas; the [?] marks that it was not looked up) |
+| Жоранской (Форанской, Моранской, Торанской) Волости | gminy Żorany [?] (section 4.5) |
+| Плунгянской Волости | gminy Płungiany |
+| Бернотовской Волости | gminy Bernatow [?] (section 4.5) |
+| Константиновской Волости | gminy Konstantinow [?] |
+| Ольсядской Волости | gminy Olsiady |
+| Тельшевскаго уѣзда / Тельшевскихъ мѣщанъ | powiatu telszewskiego / mieszczan miasta Telsze |
+| Прусскихъ подданныхъ | poddanych pruskich |
+
+### 11.5 Villages
+
+No village of Salantai or Rietavas parish has a fixed Polish form. Every village is formed
+mechanically from the **Russian** spelling by section 4.3 and carries [?] ("Лабардзяхъ" →
+"we wsi Labardzie [?]", "Жеймяхъ" → "we wsi Żejmie [?]"). Do not transfer the Lithuanian or
+English form of the finished translations into Polish (not "we wsi Labardžiai", not "Żeimiai"),
+and do not replace the village by a Polish name you know. Where the finished translations
+identify a garbled draft with a listed village ("Лабардняхъ" read as Лабардзяхъ), form the
+Polish name from the identified Russian spelling.
+
+### 11.6 Decisions from the first translators' reports (2026-12-08; these hold for all seven books of this round)
+
+- **A given name that is not in section 6** but is plainly a standard name (Пульхерія, Саломея,
+  Леопольдъ, Амелія, Леокадія, Кунегунда, Іеронимъ): write the standard Polish form (Pulcheria,
+  Salomea, Leopold, Amelia, Leokadia, Kunegunda, Hieronim), with [?] only where the reading itself
+  is doubtful. Only a name with no evident Polish form is transliterated with [?].
+- **І / Й before a vowel at the start of a surname or village is J**: Іомонтлавкахъ → Jomontlawki [?],
+  Іотко → Jotko, Іопушъ → Jopusz. (Section 7.1's "і → i" is for і between consonants and after a
+  consonant.)
+- **л + ю**: the letter table decides (Ковлюсъ → Kowlus [?]); ю after a vowel is "ju" (Валоніюсъ →
+  Walonijus [?]).
+- **Misread locative endings** -охъ, -оръ, -аръ, -яръ, -охь are -ахъ / -яхъ (Ветушохъ = Ветушахъ,
+  Солавкоръ = Сословкахъ) and are formed by 4.3.
+- **Men's surnames in -ій that are not -скій / -цкій**: transliterate, -ij, with [?].
+- **Surnames in -го / -ко met in the genitive** (Ляги, Венцки): restore the nominative in -go / -ko
+  (Lago [?], Wencko [?]); do not write the genitive.
+- **побилетный / безсрочно-отпускной солдатъ**: żołnierz urlopowany [?] (in the case the sentence needs).
+- **Twins**: the child-first order applies ("Synowie (bliźnięta) włościan …"); two names each:
+  "imionami (1) X Y i (2) Z W", numbered as the English does.
+- **Россіенскій уѣздъ**: powiatu rosieńskiego (4.5).
+- **Rietavas villages that recur** (mechanical forms, fixed here only so that every translator writes
+  the same; all keep the [?]): Лабардзяхъ → Labardzie [?]; Юцайцяхъ → Jucajce [?]; Ветушахъ →
+  Wetusze [?]; Справдзяхъ → Sprawdzie [?]; Пявляхъ → Piawle [?]; Жадвойняхъ → Żadwojnie [?];
+  Кунгяхъ → Kungi [?]; Стумбряхъ → Stumbry [?]; Будрикахъ → Budryki [?]; Ведегянахъ → Wedegiany [?];
+  Іомонтлавкахъ → Jomontlawki [?]; Ляляхъ → Lale [?]; Довгядахъ → Dowgiady [?]; Пелайцяхъ →
+  Pelajce [?]; Гиранахъ → Girany [?]; Сословкахъ → Sosłowki is NOT written: Soslowki [?] (l, not ł).
+- The names on the "to add to §6" list at the top of this glossary are covered by the first point:
+  Maciej (Мацѣй), Krystyna, Marcjan, Cyprian, Meliton, Romuald, Hieronim, Krzysztof, and likewise
+  Łucja (Люція), Albin, Albertyna, Izabela, Placyda, Marcelin, Dionizy, Ludomir.
+- **A garbled village or township that is plausibly a listed one** (4.4, 4.5, 11.4) takes the listed
+  form, with the draft's spelling in issues_pl; add [?] if the English has it or the match is loose.
+  "Торанской / Таранской" is "gminy Żorany [?]" in every book.
+- **Where the English sentence and `names` disagree on a surname**, the Cyrillic in `names` and
+  `source` decides; say so in issues_pl.
+- **An impossible date** stays as drafted: "[tak w oryginale]" after it where the English marks it
+  ([sic]), otherwise the plain number and a remark in issues_pl.
+- **A priest's name too garbled to identify** stays as the English has it, with [?]; no priest
+  written: "ksiądz [nie podano]".
+- **богадѣльникъ**: mieszkaniec przytułku.
+- More standard given names covered by the first point: Józafat (Іозафатъ / Іозифатъ), Józefata,
+  Kalikst, Ferdynand, Olimpia, Kolumba, Apolinary, Filip.
+- **Surnames in -кій / -кихъ** (Пакальнишкій) are treated like -скій: Pakalniszki.
+- **Terms**: пополудни → po południu; "Въ присутствіи были …" → "Obecni byli …"; a confession after a
+  parent's name → "wyznania rzymskokatolickiego / luterańskiego"; a year with an unreadable digit →
+  "185[?] roku".
+- A listed priest carries no [?] even where the English adds one (section 5); the rank is the one
+  the source writes ("мѣстнымъ Кс." → "miejscowy ksiądz", not proboszcz).
+- **Мировой посредникъ**: pośrednik pokojowy. A plural locative after a vowel (Божеахъ): the stem + e
+  with [?] ("Boże [?]"). Remember 7.1: y, not i, after ż, sz, cz, szcz, c (Żyl, Cyrtowt).
+- **Genitive of a man's surname in -la / -ia** follows Polish grammar: -i after l and j (Montwałła is
+  not written: Montwalla → Montwalli [?]). **ю / я after ч, ш, ж, щ**: u / a without i (Вайчюлевъ →
+  Wajczul [?], Печюлисъ → Peczulis). **Ія- at the start**: Ja- (Іячевъ → Jacz [?]).
+- Misread locative endings also -еръ, -ер, -ехъ. "Зомонтловкахъ" is Іомонтлавкахъ: Jomontlawki [?].
+- A day or month the draft does not give: [nie podano]. **Ковенскихъ мѣщанъ**: mieszczan miasta Kowno.
+- A garbled father's given name outside §6: the stem as the English reduces it, with [?], in the
+  genitive the sentence needs only if the Polish ending is evident; otherwise as written with [?].
+- A fixed clergy form that is listed WITH [?] (Kasper Chmielewski [?], Jerzy [?] Semenowicz [?],
+  Jan Keturakis [?]) keeps it every time. An unmarried mother written with "урожденной" keeps
+  "z domu". "Солдата за билетомъ" is the "żołnierz urlopowany [?]" above. Godparents' estate in
+  the number the source writes (włościanin / włościanie; szlachcic / szlachcice). A literal т+с is
+  "ts" (Matsuta); only ц is never "ts".
+- **Townships** (historical Polish names, from memory, hence the [?]): Кретинговская → gminy
+  Kretynga [?]; Горждовская / Горгудовская → gminy Gorżdy [?]; Вевиржанская / Вевпржанская → gminy
+  Wewirżany [?]. "Plausibly a listed one" means: the drafted word differs from the listed Russian
+  spelling only by the usual confusions (one or two letters, a misread ending); a looser likeness
+  stays mechanical with "może X" in issues_pl. A single twin: "…, jeden / jedna z bliźniąt, urodzony …".
+- The -кій rule is for real -кій names; where the English restores a dropped с (Бумбловкій →
+  Bumblowski), write -ski with [?]. Genitive plurals in -іевъ, -іавъ, -ивъ are treated like -іовъ.
+  **Дорбянская** → gminy Dorbiany [?]. A village drafted the same way keeps one form within a book
+  even when the entry names another parish; say so in issues_pl.
+- `surname_pl` is the family surname in the nominative (the base form), with its [?]. Where the
+  English has [..] for something the draft lacks, the Polish has [..]; [nie podano] is for a priest
+  or a part of a date the source itself does not write. A place with no village word: "[we wsi] X".
+- **і / й after a vowel and before a consonant is j** (Воітъкѣвичь → Wojtkewicz, Шаитуписъ →
+  Szajtupis, Рувнаице → Ruwnajce). The priest's rank is the one the source writes, also where the
+  English differs (note it in issues_pl).
+- **A garbled priest's name that is plausibly a listed priest of the book takes the listed form**
+  (section 5 decides, also where the English kept the garbled form; note it in issues_pl). Only a
+  name that fits no listed priest stays as the English has it.
+- Сикстъ → Sykstus, Ксаверій → Ksawery, Серафима → Serafina.
+- More townships (historical names from memory, with [?]): Иллокская → gminy Iłłoki [?];
+  Тавроггенская / Тавроговская → gminy Taurogi [?]. 7.1's "y after ż, sz, cz" also holds inside the
+  ending -исъ (Rupszys, Walużys). Where the English calls a village illegible it stays [nieczytelne].
+  Entry numbers the English keeps ("No. 21") are written "Nr 21." at the start of baptism_pl.
+- **A garbled surname keeps the shape the English gave it**: where the English reduces it to a stem
+  (Byerek [?]), the Polish is the same stem in Polish letters, whatever ending rule might apply; a
+  garbled surname in -o stays undeclined with [?]. The -кій and -го / -ко rules above are for
+  names that read as real names.
+- Симеонъ / Сымеонъ: Symeon (section 6), also where the English has Szymon.
+- A fragment inserted or appended in the draft: "[niejasny wtręt: …]" / "[dopisane na końcu: …]".

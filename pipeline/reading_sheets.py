@@ -1,6 +1,6 @@
 """Pick entries of one book for a blind double-reading round and render numbered line sheets.
 
-Usage: SAMOGITIA_BOOK=data/<book> .venv/bin/python -I pipeline/reading_sheets.py OUT_DIR [--train 22 --val 4 --test 4]
+Usage: SAMOGITIA_BOOK=data/<book> .venv/bin/python -I pipeline/reading_sheets.py OUT_DIR [--train 22 --val 4 --test 4] [--scans FIRST LAST]
 
 Entries are spread evenly over the book's scans within each split (splits are by spread, set
 at line segmentation); entries that already have annotations are skipped. Writes
@@ -26,6 +26,7 @@ def main():
     ap.add_argument('--val', type=int, default=4)
     ap.add_argument('--test', type=int, default=4)
     ap.add_argument('--min-lines', type=int, default=14)
+    ap.add_argument('--scans', type=int, nargs=2, help='only entries of these scans (one hand of a book)')
     args = ap.parse_args()
     props = json.loads((BOOK / 'training/line_proposals_years_v2.json').read_text())
     done = {a['id'] for a in json.loads((BOOK / 'training/annotations.json').read_text())}
@@ -34,6 +35,8 @@ def main():
         rows[p['row_id']].append(p)
     by_split = defaultdict(list)
     for r, ls in rows.items():
+        if args.scans and not args.scans[0] <= ls[0]['scan'] <= args.scans[1]:
+            continue
         if len(ls) >= args.min_lines and not any(l['id'] in done for l in ls):
             by_split[ls[0]['split']].append(r)
     sel = {}
@@ -61,7 +64,7 @@ def main():
                 f = args.out / f'{r}_{k // 8}.jpg'
                 s.save(f, quality=88)
                 sheets.append(str(f))
-            man[r] = {'split': split, 'sheets': sheets, 'ids': [x['id'] for x in L], 'cells': [x['cell'] for x in L]}
+            man[r] = {'split': split, 'row_image': f'{BOOK.relative_to(ROOT)}/processed/rows/{r}.jpg', 'sheets': sheets, 'ids': [x['id'] for x in L], 'cells': [x['cell'] for x in L]}
     (args.out / 'manifest.json').write_text(json.dumps(man, indent=1))
     batches = []
     for split, rs in sel.items():

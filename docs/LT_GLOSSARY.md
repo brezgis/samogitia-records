@@ -322,9 +322,9 @@ mechanical genitives and keep the [?].
 | Либава | Liepoja |
 | Жоранская волость | Žarėnų [?] valsčiaus (Russian Жораны = Žarėnai; the [?] stays until a native reader confirms) |
 | Корцянская / Корщянская волость | Kartenos [?] valsčiaus (Russian Корцяны = Kartena; the [?] stays) |
-| Бернатовская волость | Bernatov [?] valsčiaus (replaces the earlier "Bernatovo [?]") |
-| Гинтеминская / Гантеминская / Бинтемнинская (one township) | Gintemin [?] valsčiaus |
-| Лабардзевская / Лабарезевская (one township) | Labardzev [?] valsčiaus |
+| Бернатовская волость | Bernatov [?] valsčiaus (replaces the earlier "Bernatovo [?]"). Identified 2026-12-09 as **Bernotavo valsčius** (Telšiai district; seat Bernotavas, later Paukštakiai; 1890 list № 1 Бернатовская); sentences not yet changed |
+| Гинтелишская волость (drafted Гинтеминская / Гантеминская / Бинтемнинская / Пинтелишская …) | **Gintališkės valsčiaus** (no [?]); English "Gintališkė district/township". Identified 2026-12-09 (1890 list of volosts of Тельшевский уезд: № 4 Гинтелишская, seat Гинтелишки; lt.wikipedia Gintališkės valsčius, 1861–1915, with Plateliai, Beržoras, Notėnai, Šateikiai); replaced "Gintemin [?]" in every sentence |
+| Лабардзевская / Лабарезевская (one township) | Labardzev [?] valsčiaus in the Plungė books; identified 2026-12-09 as **Labardžių valsčius** (Raseiniai district, the township of Rietavas; 1890 list № 9 Лобардевская, seat Ретово), as section 12 already writes it; Plungė sentences not yet changed |
 
 **Township rule (mechanical fallback).** For a township not in the table, remove the Russian
 adjective ending (-ская, -ской, -скаго, -скій, -скою, -ско, and a dangling -ск) and write the
@@ -1370,3 +1370,11 @@ Lithuanian mechanically with [?], English romanised from the draft with [?].
   name of its ending (Kuprijono, Juozapato, Dovydo) and carries [?] only if the reading is doubtful.
 - A month heading ("Мѣсяцъ Апрѣль") or entry numbers ("62 28 29") at the start of the baptism
   column are not part of the entry: leave them out and say so in issues.
+- **Years of the clergy, corrected 2026-12-09** from the 348 entries of February 1881 – July 1882
+  (translators' reports; drafts, not checked lines): Dobkiewicz, Petronaitis and Zowkiewicz all go on
+  baptising through 1881 into 1882, not only to 1880 / 1881 as the table above says. From May 1882
+  Dobkiewicz is written "мѣстнымъ Альтаристомъ Кс. Добкевичемъ" (the local altarist), surname only.
+  Keturakis appears once (0205_R3), Skudowicz not at all in these months.
+- A third clerk writes from about scan 199 (May 1882): no "Р.К.", "окрещена дочь", the parish often left
+  out after the village. In the hand of 1881–1882 the plural locative -ахъ / -яхъ is drafted -амъ, -алъ,
+  -ялъ; Андреевской is drafted Лодреевской / Ладревской; Жоранской as Моранской / Мыранской.
