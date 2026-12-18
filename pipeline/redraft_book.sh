@@ -7,7 +7,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 BOOK=$1; MODEL=$2
 export SAMOGITIA_BOOK=$BOOK
-PRED=$(.venv-htr/bin/python pipeline/predict_crnn.py --model "/mnt/ssd240gb/anna/samogitia-htr/models/$MODEL/best_model.pt" --ids-from years_v2 | tail -1)
+PRED=$(flock "${GPU_LOCK:-/tmp/samogitia-gpu.lock}" .venv-htr/bin/python pipeline/predict_crnn.py --model "/mnt/ssd240gb/anna/samogitia-htr/models/$MODEL/best_model.pt" --ids-from years_v2 | tail -1)
 echo "drafts: $PRED"
 echo "$PRED" > "$BOOK/processed/latest_predictions.txt"
 .venv/bin/python -I pipeline/infer_years.py "$PRED" > "$BOOK/processed/years_pass1.json"

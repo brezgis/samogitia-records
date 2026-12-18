@@ -42,7 +42,7 @@ rm -rf "$BOOK/training/proposals_years" "$BOOK/debug"   # first-stage crops/over
 mkdir -p "$BOOK/training" "$BOOK/processed"
 [ -f "$BOOK/training/annotations.json" ] || echo "[]" > "$BOOK/training/annotations.json"   # a new book has no labels yet
 if [[ "$MODEL" == crnn-* ]]; then   # CRNN recognizer (pipeline/predict_crnn.py): one process, a few minutes per book
-  PRED=$(.venv-htr/bin/python pipeline/predict_crnn.py --model "/mnt/ssd240gb/anna/samogitia-htr/models/$MODEL/best_model.pt" --ids-from years_v2 | tail -1)
+  PRED=$(flock "${GPU_LOCK:-/tmp/samogitia-gpu.lock}" .venv-htr/bin/python pipeline/predict_crnn.py --model "/mnt/ssd240gb/anna/samogitia-htr/models/$MODEL/best_model.pt" --ids-from years_v2 | tail -1)
 else
   PRED=$(pipeline/draft_shards.sh "/mnt/ssd240gb/anna/samogitia-htr/models/$MODEL/model.safetensors" years_v2 6 | tail -1)
   rm -rf "$BOOK"/training/predictions/*shard*

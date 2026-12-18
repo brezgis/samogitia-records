@@ -218,6 +218,7 @@ def main():
         source=cache[scan]; h=source.shape[0]
         rise=abs(t['slope'])*(xb-xa)/2
         bbox=[int(xa),int(max(0,np.floor(t['a']-rise))),int(xb),int(min(h,np.ceil(t['b']+rise)))]
+        if bbox[3]-bbox[1]<2 or bbox[2]-bbox[0]<2: continue   # an empty band (rows squeezed out between neighbours): no crop, no proposal
         path=crop_dir/f"{t['id']}.png"
         Image.fromarray(source[bbox[1]:bbox[3],bbox[0]:bbox[2]]).save(path)
         proposals.append({'id':t['id'],'scan':scan,'row_id':row['row_id'],'cell':t['cell'],

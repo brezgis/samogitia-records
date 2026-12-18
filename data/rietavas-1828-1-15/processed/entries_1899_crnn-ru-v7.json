@@ -1,0 +1,8320 @@
+{
+ "source": "data/rietavas-1828-1-15/processed/year_draft_1899_crnn-ru-v7.json",
+ "model": "/mnt/ssd240gb/anna/samogitia-htr/models/crnn-ru-v7/best_model.pt",
+ "note": "Machine-extracted fields from machine drafts. Unverified.",
+ "tagger": {
+  "spans": "/home/anna/projects/samogitia-parishes/data/rietavas-1828-1-15/processed/tagger_spans_1899_crnn-ru-v7.json",
+  "model": "/mnt/ssd240gb/anna/samogitia-htr/models/field-tagger-v1/char__none__s1.pt",
+  "model_md5": "3b08c544db6fd73c3d97de6ddd920833",
+  "stale": 0,
+  "threshold": {
+   "default": 0.8,
+   "SURNAME": 0.5
+  },
+  "priest": "combine",
+  "township_wording": true
+ },
+ "entries": [
+  {
+   "row_id": "0002_R1",
+   "register_year": 1899,
+   "scan": 2,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0002_R1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "priest": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "child_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "estate": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "village": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.5275
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.5275
+    }
+   },
+   "text": {
+    "baptism": "- - 9 1853 . - - - - - - - - - - - - - - - - - цчая навовувго руазакскуго осоосддс К8Р. Р8К. естс -",
+    "parents": "- - - 1r. 197 1908 то -",
+    "godparents": "- - - - - - - - а -"
+   }
+  },
+  {
+   "row_id": "0003_L1",
+   "register_year": 1899,
+   "scan": 3,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0003_L1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 9,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "baptism_day": {
+     "value": 9,
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "priest": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "child_name": {
+     "value": "деранцъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9677
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабароговъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9953
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": "1899-09-09",
+     "source": "model",
+     "by": "both",
+     "conf": 1.0
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.4183,
+     "alt": {
+      "value": "рія",
+      "by": "tagger",
+      "conf": 0.4183
+     }
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "village": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девя носто девятаго годас тября 9вѣлодъе дня въ Дес всвою К. приходстъ ононъ мѣты растм ченъ отреч денецъ именемъ деранцъ со дсѣми обрядами таинства",
+    "parents": "Крестьянъ Лабароговъ вочости Юрія ро денк да",
+    "godparents": "-- -"
+   }
+  },
+  {
+   "row_id": "0003_L2",
+   "register_year": 1899,
+   "scan": 3,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0003_L2.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 10,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Томашевичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9762
+    },
+    "child_name": {
+     "value": "Ивост",
+     "source": "model",
+     "by": "both",
+     "conf": 0.8269
+    },
+    "estate": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "township": {
+     "value": "Крестъ ан",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9915
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": "1899-10-12",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "father": {
+     "value": "Десна",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9706
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.7007,
+     "alt": {
+      "value": "раксынъ",
+      "by": "tagger",
+      "conf": 0.7007
+     }
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.7448,
+     "alt": {
+      "value": "Окрите",
+      "by": "tagger",
+      "conf": 0.7448
+     }
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "village": {
+     "value": "г опдиловках",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8863
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.4931
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.4931
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ де вяносто девятого года ктябся двѣнадцатаго дня въ Ретовсромка РК. приходскомъ Костелѣ Альтарстомъ Кс Томашевичемъ окрещенъ маттсезо именемъ Ивостъ всѣми обрядамииа -ѣ",
+    "parents": "- Крестъ ан волости Деснаи р ак сынъ ой1: Окрите 99 года въ дер ог опдиловках. овскаго приходск",
+    "godparents": ""
+   }
+  },
+  {
+   "row_id": "0003_L2b",
+   "register_year": 1899,
+   "scan": 3,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0003_L2.jpg",
+   "split_from": "0003_L2",
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 10,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Ланновск",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9593
+    },
+    "child_name": {
+     "value": "Вронсятвъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9831
+    },
+    "estate": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "village": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    }
+   },
+   "text": {
+    "baptism": "Тысяча воосмсооо носто девятаго года тября четына дня въ Ретовско К:. приходскомъ те Настостелѣмъ до Ланновско крщенъ младе именемъ Врон сятвъ со всѣ годомцтго с",
+    "parents": "",
+    "godparents": "-"
+   }
+  },
+  {
+   "row_id": "0004_L1",
+   "register_year": 1899,
+   "scan": 4,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "validation",
+   "image": "data/rietavas-1828-1-15/processed/rows/0004_L1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "priest": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.7616,
+     "alt": {
+      "value": "мени, прозваню",
+      "by": "tagger",
+      "conf": 0.7616
+     }
+    },
+    "child_name": {
+     "value": "Петръуранцкуъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8157
+    },
+    "estate": {
+     "value": "де",
+     "source": "model",
+     "by": "both",
+     "conf": 0.5413
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.4322,
+     "alt": {
+      "value": "Мопотяди",
+      "by": "tagger",
+      "conf": 0.4322
+     }
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "village": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.7961
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.7961
+    }
+   },
+   "text": {
+    "baptism": "мени, прозваню воспріемиками при св. крещеніи и ствовалъ Воспріемни ками были: Петръ уранцкуъ съ Терезію Венцковнею дѣвицею Воспріемниками были: Антонъ ылисъ съ Барбарою Венцкувну дѣвицею. - Воспріемнидами были: Антонъ Ба трушисъ. ъ Петронеліею Томаша Поцуса упругою. спріми ми были: енъ нковскійъ дерониию гнатія онися пругою.",
+    "parents": "де К Мо по тя ди -Кс ще е 30 Юла ѣ ко щею о м с нах тября гоя деес гс: А ен чем одя Тосе ност е -",
+    "godparents": "огда, гдѣ, кто одною-ли водою всѣми обрядами окрещенъ сяча восемьсотъ сто девяиеоо бря дасьтодѣ въ Ретовкъ иходском тныхъ Енс Ргшиковичем нъ младеяесц мъ Іозефа всѣми обрядамяча воосмьсот ста девятаго го ст Пршкев сѣмли сява си сод тва шавсѣ девяти 10отяна въ доствсѣи ходскомъ дыиненъ ншкъ ъ стьяна дам евосемсотовъ одевсаго 1двадцати явРстов ра окрещ иленею со всѣ таи"
+   }
+  },
+  {
+   "row_id": "0004_R1",
+   "register_year": 1899,
+   "scan": 4,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "validation",
+   "image": "data/rietavas-1828-1-15/processed/rows/0004_R1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 10,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "baptism_day": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "priest": {
+     "value": "Ашковичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9853
+    },
+    "child_name": {
+     "value": "Іозефатъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9967
+    },
+    "estate": {
+     "value": "Двдрянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.8555
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": "1899-10-11",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "father": {
+     "value": "Іосифа",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9969
+    },
+    "mother": {
+     "value": "стронели",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9971
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.626,
+     "alt": {
+      "value": "8гон",
+      "by": "tagger",
+      "conf": 0.626
+     }
+    },
+    "family_surname": {
+     "value": "тядяовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.614
+    },
+    "village": {
+     "value": "Либарозім",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9953
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.8555
+    }
+   },
+   "text": {
+    "baptism": "КТысяча восемьссотъ до въ носто девяаго года тября деннадцатаг дня въ Ретовскомъ Р.К приходскомкостелѣ мѣстныхъ Еносариъ Кс: Ашковичемъ окос щенъ младенецъ име немъ Іозефатъ со всѣми обрядами та",
+    "parents": "Двдрянъ Іосифа и стронели урожасня и 18гон тядяовъ зак.о пу сынъ одившійся кодября 1899 года ъдер: Либарозім Ретовскаго При хода. - -",
+    "godparents": "В"
+   }
+  },
+  {
+   "row_id": "0004_R2",
+   "register_year": 1899,
+   "scan": 4,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "validation",
+   "image": "data/rietavas-1828-1-15/processed/rows/0004_R2.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9762
+    },
+    "priest": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "child_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "estate": {
+     "value": "Кстянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9997
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9762
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.4651,
+     "alt": {
+      "value": "Ладрекъествшим",
+      "by": "tagger",
+      "conf": 0.4651
+     }
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.4145,
+     "alt": {
+      "value": "ви Со",
+      "by": "tagger",
+      "conf": 0.4145
+     }
+    },
+    "village": {
+     "value": "Ликан",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8402
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9762
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    }
+   },
+   "text": {
+    "baptism": "мысяча вооемьсотъ девя дсти девятаго годадг ѣ ам мѣст ко:Мнев щенъ мла неъ сва всѣми дод инства",
+    "parents": "Кстянъ Ладрекъ ествшима сымйца ви Со : анаяся ря198 год ен Ликан етовскаго пр хода.",
+    "godparents": ""
+   }
+  },
+  {
+   "row_id": "0004_R3",
+   "register_year": 1899,
+   "scan": 4,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "validation",
+   "image": "data/rietavas-1828-1-15/processed/rows/0004_R3.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9994
+    },
+    "priest": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.5741,
+     "alt": {
+      "value": "Ти",
+      "by": "tagger",
+      "conf": 0.5741
+     }
+    },
+    "child_name": {
+     "value": "Мгатяна",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9675
+    },
+    "estate": {
+     "value": "Кестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "village": {
+     "value": "ы Яз ерускъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9994
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.7609,
+     "alt": {
+      "value": "2дднеамт",
+      "by": "tagger",
+      "conf": 0.7609
+     }
+    },
+    "mother": {
+     "value": "Фрронде",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9717
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.7289,
+     "alt": {
+      "value": "Яз ерускъ",
+      "by": "tagger",
+      "conf": 0.7289
+     }
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9994
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    }
+   },
+   "text": {
+    "baptism": "Кыека все намти девяти тября довнаднад днявъРетвскамъ Р.К приходскомъ Кн м соминцъ кс: Тишенъ щенъмеецъе немъ Мгатяна со всѣми инстъ досеще восем ностодевятаго дября двадцать пемесъ вев окрещ илене са всѣм таи кто и кѣмъ, накиху, родителе ю или сокомвеловіи и они принадлежаг и таинства гдѣ, т. е. въ в дюдодъ родился в есотъ девя Крестьянъ А го года ОК. кого волости нъсеврцаи Мвар новскомъ Венцкуви комъ костегайскиго ъ викар дочь ходи бышкевичемъ23 Октябр. ладенецъ года въ де ъ со всѣминат Рето таинства. приходаесять девяеаго года Рк-Владиств онякаго миня 2 ымъ РКозснскаг ност вирейго нсанымъ косивша окре кября нецъ имъ въ станяся тоскаго в рядами за сотъ девято Лабандтвс госци Дѣ Крестьянъ адесяног иомилен свнчемъ РК. Зикарц еъ костелѣ косовъ е Викарнымъ Родцвше тесомъ ок тября 188 ладеецъъдер: Марсяна тышкат обрядамискаго Прнъ двямнкив с сувне ск",
+    "parents": "Кестьянъ 2ддне амти Фрронде и еены Яз ерускъ до данхъ о родивша де Аниоъ овснаго дертадКи къ ка- дист, прозда.- ли обществу кію воспріемъ, когда и никами при св. акомъ при-мо рещаены х ствовамъ абардзевъ Воспріемн Франками были іяны иромъ Доминикъ и Юрй Тоитацек въ заксу: въ Маріяны вшаяся тзимазен бя 1899вною го вно дѣвицею вскаго Воспріемни а и Пла ками были: додея Вкр Курла сомъ Ртовской К.стдаонаеъ омянкос 9892 года ддвииею хода - - кой денянти ВоспріемниАнтонаРцеибвли: кем оны Наровнкаго внъ и сгдссъ Марною ея8280г Коркодною 8 года девицею озаксрков ходастраноинъоспремни и Агія обы ками дыли ховь незаю нтехъ ал гею",
+    "godparents": "- - == === === - ю -"
+   }
+  },
+  {
+   "row_id": "0005_R1",
+   "register_year": 1899,
+   "scan": 5,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "test",
+   "image": "data/rietavas-1828-1-15/processed/rows/0005_R1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 10,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 27,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Тишкевичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9805
+    },
+    "child_name": {
+     "value": "Викторъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9965
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзевск",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9986
+    },
+    "maiden_and_surname": {
+     "value": "Тревнчувны Ми халовскихъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Доминика",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9962
+    },
+    "mother": {
+     "value": "Катарины",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9986
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 10,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9574
+    },
+    "birth_day": {
+     "value": 26,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9574
+    },
+    "village": {
+     "value": "Наргольвшиках",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9724,
+     "alt": {
+      "value": "чувны Ми халовскихъ",
+      "by": "rules"
+     }
+    },
+    "godparents": {
+     "value": "Іосифъ Плябысъ съ Петрон Іосифа Уригамось супругов",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-10-27",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-10-26",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9574
+    },
+    "maiden_name": {
+     "value": "Тревнчувны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9921,
+     "alt": {
+      "value": "Тревнчувны Ми",
+      "by": "rules"
+     }
+    },
+    "family_surname": {
+     "value": "Ми халовскихъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9256,
+     "alt": {
+      "value": "халовскихъ",
+      "by": "rules"
+     }
+    },
+    "godfather": {
+     "value": "Іосифъ Плябысъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9969
+    },
+    "godmother": {
+     "value": "Петрон",
+     "source": "model",
+     "by": "both",
+     "conf": 0.996
+    },
+    "godmother_status": {
+     "value": "Іосифа Уригамось супругов",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9627
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ дев носто девятаго года Ок тября двадцать седь маго дня въ Ретовском Р:К. поиходскомъ Костелѣ мѣстнымъ въ карнымъ Кс. Тишкевичемъ окрещенъ Мла денецъ именемъ Викторъ со всѣми обрядами ттаинства",
+    "parents": "Крестьянъ Лабардзевскволости Доминика и Катарины урожд: Тревнчувны Ми халовскихъ зак: су сынъ родившійся 26 Октября 1899 года въ дер: Наргольвшиках етовскаго прихо да.",
+    "godparents": "и ВВоспріе ками были Іосифъ Плябысъ съ Петрон Іосифа Уригамось супругов"
+   }
+  },
+  {
+   "row_id": "0005_R2",
+   "register_year": 1899,
+   "scan": 5,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "test",
+   "image": "data/rietavas-1828-1-15/processed/rows/0005_R2.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 10,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 29,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбантисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9785
+    },
+    "child_name": {
+     "value": "Казимира",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9987
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзев ской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9978
+    },
+    "maiden_and_surname": {
+     "value": "Гедвилусши Вер таинтовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Игнатій",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9945
+    },
+    "mother": {
+     "value": "Маріяны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9984
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 10,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9599
+    },
+    "birth_day": {
+     "value": 18,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9599
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": "1899-10-29",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-10-18",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9599
+    },
+    "maiden_name": {
+     "value": "Гедвилусши",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9918
+    },
+    "family_surname": {
+     "value": "таинтовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9509
+    },
+    "village": {
+     "value": "Авпяна",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9862
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девя носто девятаго года Ок тября двадцать девя таго дня въ Ретовскомъ Р.К. приходскомъ Костелѣ мѣст нымъ Викарнымъ Кс Урбантисомъ окре щенъ младенецъ им немъ Казимира со всѣми обрядами таинства",
+    "parents": "Крестьянъ Лабардзев ской волости Игнатій и Маріяны урожд: Гедвилусши Вер таинтовъ зак:су дочь родившаяся 18 Октября 1899 года въ дер: Авпяна Ретовс каго прихода. вѣсяцъ",
+    "godparents": ""
+   }
+  },
+  {
+   "row_id": "0005_R3",
+   "register_year": 1899,
+   "scan": 5,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "test",
+   "image": "data/rietavas-1828-1-15/processed/rows/0005_R3.jpg",
+   "split_from": null,
+   "heading": "Ноябрь",
+   "heading_month": 11,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 4,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Агинов скимъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9914
+    },
+    "child_name": {
+     "value": "Антонъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9927
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабаразевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9992
+    },
+    "maiden_and_surname": {
+     "value": "3ого циловской Япушевской",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Михаила",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9969
+    },
+    "mother": {
+     "value": "Петронелі",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9983
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9426
+    },
+    "birth_day": {
+     "value": 3,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9426
+    },
+    "village": {
+     "value": "Поюряхъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9914
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": "1899-11-04",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-11-03",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9426
+    },
+    "maiden_name": {
+     "value": "3ого циловской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.8868
+    },
+    "family_surname": {
+     "value": "Япушевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9604
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девят стодевяего года Ноября четверта годня въ Ретов скомъ Р.К приходскомъ остелѣ мѣстнымъ На стоятелѣ Кс: Агинов скимъ окрещенъмлад нецъ именемъ Антонъ о всѣми обрядами таинства.",
+    "parents": "Крестьянъ Лабаразевской волости Михаила и Петронелі урожд 3ого циловской Япушевской зак: суп: сынъ родившійся 3 Ноября 1899 года въ дер. Поюряхъ Ретов скаго прихода -",
+    "godparents": "-"
+   }
+  },
+  {
+   "row_id": "0005_R4",
+   "register_year": 1899,
+   "scan": 5,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "test",
+   "image": "data/rietavas-1828-1-15/processed/rows/0005_R4.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Агиовскимъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9906
+    },
+    "child_name": {
+     "value": "Петръ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.992
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    },
+    "maiden_and_surname": {
+     "value": "цели урожд. Войцихо вской Матицейсовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Іосифа",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9959
+    },
+    "mother": {
+     "value": "Домцели",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9914,
+     "alt": {
+      "value": "Дом",
+      "by": "rules"
+     }
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9371
+    },
+    "birth_day": {
+     "value": 2,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9371
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-11-02",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9371
+    },
+    "maiden_name": {
+     "value": "Войцихо вской",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.992,
+     "alt": {
+      "value": "цели урожд. Войцихо вской",
+      "by": "rules"
+     }
+    },
+    "family_surname": {
+     "value": "Матицейсовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9925
+    },
+    "village": {
+     "value": "Лабардвяк",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9901
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9999
+    }
+   },
+   "text": {
+    "baptism": "ысяча восемьсотъ девянесто девятсг аксяся четвераго дня въ Ретовск  Р.К. конходскемъ Костелѣ мѣстныхъ частьиелемъ Кс. Агиовскимъ окрещенъ мла денецъ именемъ Петръ со всѣми обрядами ттаинст",
+    "parents": "Крестьянъ Лабардзевской волости Іосифа и Дом цели урожд. Войцихо вской Матицейсовъ зак. суп сынъ родившійся 2 Ноября 189г года въ дер: Лабардвяк. Ретовскаго прие да",
+    "godparents": "е о"
+   }
+  },
+  {
+   "row_id": "0006_L1",
+   "register_year": 1899,
+   "scan": 6,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0006_L1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 5,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9676
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9676
+    },
+    "priest": {
+     "value": "нымъ Кс. 3",
+     "source": "model",
+     "by": "rules",
+     "conf": 0.6162,
+     "alt": {
+      "value": "Аннновс",
+      "by": "tagger",
+      "conf": 0.6162
+     }
+    },
+    "child_name": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.5736,
+     "alt": {
+      "value": "вич",
+      "by": "tagger",
+      "conf": 0.5736
+     }
+    },
+    "estate": {
+     "value": "нысотъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.8689
+    },
+    "township": {
+     "value": "девянати Крестьянъ Ла даНоября чет",
+     "source": "model",
+     "by": "both",
+     "conf": 0.8977
+    },
+    "maiden_and_surname": {
+     "value": "всѣми товскаго пр таинства. шесотъ девяносъ Крестьяни КоНоября сыть волости Людо ъ Ретовскомъ Бзерской и дскомъ Кос лорожденныйъ тымъ викардившійся 38 обайтисомъ года въ М. младенецъ Ретовскаго Эитольдъ хода обрядами есемъ девянадъ Крестьянъ Жоранс аНоября шест вности Франца ловскомъ Р.К. Людовики гре костелѣ нувни Жлиб викарнымъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "КотрвъРетовскомъстыурожд:КскомъкостелѣвныТолиастоянелъКс.суп:сынъродимъокрещенъ2Ноября189ъименемъ9е.Скушбр",
+     "source": "model",
+     "by": "rules"
+    },
+    "mother": {
+     "value": "со",
+     "source": "model",
+     "by": "rules",
+     "conf": 0.7126,
+     "alt": {
+      "value": "КотрвъРетовскомъсты",
+      "by": "tagger",
+      "conf": 0.7126
+     }
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.6562
+    },
+    "village": {
+     "value": "ы Толи астоянелъ",
+     "source": "model",
+     "by": "rules",
+     "conf": 0.5949,
+     "alt": {
+      "value": "мъ",
+      "by": "tagger",
+      "conf": 0.5949
+     }
+    },
+    "godparents": {
+     "value": "Стонку Игнати овъ за лойк явинеосъ Ватрон тан Зобѣлъ супруго",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9676
+    },
+    "maiden_name": {
+     "value": "всѣми товскаго пр таинства. шесотъ девяносъ Крестьяни КоНоября сыть волости Людо ъ Ретовскомъ Бзерской и дскомъ Кос лорожденныйъ тымъ викардившійся 38 обайтисомъ года въ М. младенецъ Ретовскаго Эитольдъ хода обрядами есемъ девянадъ Крестьянъ Жоранс аНоября шест вности Франца ловскомъ Р.К. Людовики гре костелѣ нувни Жлиб",
+     "source": "model",
+     "by": "rules",
+     "conf": 0.6037,
+     "alt": {
+      "value": "костелѣ вны",
+      "by": "tagger",
+      "conf": 0.6037
+     }
+    },
+    "family_surname": {
+     "value": "викарнымъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "godfather": {
+     "value": "Стонку Игнати овъ",
+     "source": "model",
+     "by": "rules",
+     "conf": 0.5729,
+     "alt": {
+      "value": "вшій",
+      "by": "tagger",
+      "conf": 0.5729
+     }
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.6291,
+     "alt": {
+      "value": "Кунет 9 г",
+      "by": "tagger",
+      "conf": 0.6291
+     }
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.6562
+    }
+   },
+   "text": {
+    "baptism": "27. 2. 7. Тысяча восемдевятаго го вертаго дня Р.К. приход мѣстный Ю Аннновск Младенец Игнатъ обрядами 13. 3. К. Тысяча восе девятаго год таго дня в Р.К. прихо телѣ мѣст нымъ Кс. 39 крещенъ ценемъ всѣми аинства. сячя восем сытаго года Ная гдня въ Рен приходскомъ сѣстнымъ 18Урбайти ченъ мла мъ Ант обрядами 88д юс восем десннаг статаго дня емъ Р.К. пр костелѣ мѣст йкарнымъ евичемъ ок стъ ми целія со ата ва.",
+    "parents": "нысотъ девянати Крестьянъ Ла даНоября чет волости Котр въ Ретовскомъсты урожд: К скомъ костелѣ вны Толи астоянелъ Кс. суп: сынъ род имъ окрещенъ 2 Ноября 189 ъименемъ9е. Скушбр и со всѣми товскаго пр таинства. шесотъ девяносъ Крестьяни КоНоября сыть волости Людо ъ Ретовскомъ Бзерской и дскомъ Кос лорожденныйъ тымъ викардившійся 38 обайтисомъ года въ М. младенецъ Ретовскаго Эитольдъ хода обрядами есемъ девянадъ Крестьянъ Жоранс аНоября шест вности Франца ловскомъ Р.К. Людовики гре костелѣ нувни Жлиб викарнымъ зак: суп: М немъ окре дившіся 3 Но енецъ име 1899 года въ онъ со всѣчахъ Ретовска галиета хода. есемь девяи Крестьянъ Берна ода Ноабря волости Казими въ Ретов-Аны урожд стходскомъ вили Лубие нымъ суп додрой Кс. Тыги 7 1вября 182 рещенъ млавъ дер: Л енемъ ДоРетовскйй всѣми хода. таин",
+    "godparents": "бардзевской Воспріе сой Ката ками бы уекуФран совъ зок: Мицаея дившійся съ Кунет 9 года въ Ранев хъ рерихода. ранской Воспріем вики камиде скайІосиа сынъ ро Лунгин Соабря 1872 съ Марія ого Ретовъ Антонприонцку ной Воспріем и комиы ене. 2ъ-Антон инасовъ Моцку мъ ро съ Рарбар оо си дос Кун-гою по при товйской Воспріем гуга и ками были Стонку Игнати овъ за лойк явинеосъ Ватрон тан Зобѣлъ супруго"
+   }
+  },
+  {
+   "row_id": "0006_R1",
+   "register_year": 1899,
+   "scan": 6,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0006_R1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбайтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9817
+    },
+    "child_name": {
+     "value": "Павлина",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9986
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    },
+    "maiden_and_surname": {
+     "value": "рьяны урежд: Пикшувкай Матинсисовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Теодия",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9966
+    },
+    "mother": {
+     "value": "Марьяны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9398,
+     "alt": {
+      "value": "Ма",
+      "by": "rules"
+     }
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9151
+    },
+    "birth_day": {
+     "value": 6,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9151
+    },
+    "godparents": {
+     "value": "Францъ Машиисъ съ Марціяна Казимира Матеися супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-11-06",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9151
+    },
+    "maiden_name": {
+     "value": "Пикшувкай",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.991,
+     "alt": {
+      "value": "рьяны урежд: Пикшувкай",
+      "by": "rules"
+     }
+    },
+    "family_surname": {
+     "value": "Матинсисовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9889
+    },
+    "village": {
+     "value": "Лабардзмъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9934
+    },
+    "godfather": {
+     "value": "Францъ Машиисъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9983
+    },
+    "godmother": {
+     "value": "Марціяна",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9842
+    },
+    "godmother_status": {
+     "value": "Казимира Матеися супругою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9832
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяност девятаго года Ноабря идемадня въ Ретовскомъ Р.К. при ходскомъ косемъ мѣст нымъ викарнымъ Кс. Урбайтисомъ окрещенъ маа денецъ именемъ Павлина со всѣми обрдами та инства.",
+    "parents": "Крестьянъ Лабардзевской волости Теодия и Ма рьяны урежд: Пикшувкай Матинсисовъ зак. суидочь родившаяся 6 Рол бря 1899 года въ дер 99: Лабардзмъ Рее товскаго прихода.",
+    "godparents": "Воспріемни кам и были Францъ Машиисъ съ Марціяна Казимира Матеися супругою."
+   }
+  },
+  {
+   "row_id": "0006_R2",
+   "register_year": 1899,
+   "scan": 6,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0006_R2.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 9,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Іабай тискомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9873
+    },
+    "child_name": {
+     "value": "Мадылише",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9939
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": "Жоранской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    },
+    "maiden_and_surname": {
+     "value": "ріяни урожд: Тамошевской Бублевскихъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Викентія",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9974
+    },
+    "mother": {
+     "value": "Маріяни",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9672,
+     "alt": {
+      "value": "Ма",
+      "by": "rules"
+     }
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.948
+    },
+    "birth_day": {
+     "value": 2,
+     "source": "model",
+     "by": "both",
+     "conf": 0.948
+    },
+    "godparents": {
+     "value": "Иванъ Юцисъ съ Вабарбар Балендатъ дѣвицею",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-11-09",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-11-02",
+     "source": "model",
+     "by": "both",
+     "conf": 0.948
+    },
+    "maiden_name": {
+     "value": "Тамошевской",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9956,
+     "alt": {
+      "value": "ріяни урожд: Тамошевской",
+      "by": "rules"
+     }
+    },
+    "family_surname": {
+     "value": "Бублевскихъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9877
+    },
+    "village": {
+     "value": "Каргаль вишнхъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9822
+    },
+    "godfather": {
+     "value": "Иванъ Юцисъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9957
+    },
+    "godmother": {
+     "value": "Вабарбар Балендатъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9873
+    },
+    "godmother_status": {
+     "value": "дѣвицею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9988
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяно сто девятаго года Ноября девятаго дня въ Ретовс кемъ Р.К. прихходскомъ Костелѣ мѣстнымъ викарнымъ Кс Іабай тискомъ окрещенъ мла денецъ именемъ Ма дылише с всѣмиъ кбря и таинства. - -",
+    "parents": "Крестьянъ Жоранской во лости Викентія и Ма ріяни урожд: Тамошевской Бублевскихъ зак. суп. дочь роди вшаяся 2 Ноябр я 1899 года въ дер: Каргаль вишнхъ Ретовскаго прихода.",
+    "godparents": "Воспріемни ками были: Иванъ Юцисъ съ Вабарбар Балендатъ дѣвицею."
+   }
+  },
+  {
+   "row_id": "0006_R3",
+   "register_year": 1899,
+   "scan": 6,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0006_R3.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 9,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Тыскевочмъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9843
+    },
+    "child_name": {
+     "value": "Матецнъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9977
+    },
+    "estate": {
+     "value": "Косстьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Жоранской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9994
+    },
+    "maiden_and_surname": {
+     "value": "тримд: Сасбанцвиш Маралловъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Машеута",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9979
+    },
+    "mother": {
+     "value": "Анни",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9947
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_day": {
+     "value": 8,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9608
+    },
+    "godparents": {
+     "value": "Антоні Спркойтъ съ Слизовътаю Казимиета антримас ругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-11-09",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "maiden_name": {
+     "value": "Сасбанцвиш",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9948,
+     "alt": {
+      "value": "тримд: Сасбанцвиш",
+      "by": "rules"
+     }
+    },
+    "family_surname": {
+     "value": "Маралловъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9879
+    },
+    "village": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.6834,
+     "alt": {
+      "value": "дикаъ Ретовскаго",
+      "by": "tagger",
+      "conf": 0.6834
+     }
+    },
+    "godfather": {
+     "value": "Антоні Спркойтъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9964
+    },
+    "godmother": {
+     "value": "Слизовътаю",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9901
+    },
+    "godmother_status": {
+     "value": "Казимиета антримас ругою",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9866
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9608
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девякато песятаго года Ноября деятаго дня въ Рестовскомъ Р.К. при ходскомъ Космекъ мѣст нымъ виркомъ Кс Тыскевочмъ окрещенъ младенецъ именемъ Матецнъ со всѣми обрядами таинства",
+    "parents": "Косстьянъ Жоранской во лости Машеута и Анни тримд: Сасбанцвиш Маралловъ зак.с: сынъ родившійся 8 Нонтя 1879 года въ дер: дикаъ Ретовскаго приходас",
+    "godparents": "Воспріемни ками были Антоні Спркойтъ съ Слизовътаю Казимиета антримас ругою"
+   }
+  },
+  {
+   "row_id": "0006_R4",
+   "register_year": 1899,
+   "scan": 6,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0006_R4.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.981
+    },
+    "priest": {
+     "value": "стияъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8446
+    },
+    "child_name": {
+     "value": "смденецъимеренивъсирдамитаин",
+     "source": "model",
+     "by": "rules",
+     "conf": 0.6992,
+     "alt": {
+      "value": "ирдамитаин",
+      "by": "tagger",
+      "conf": 0.6992
+     }
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": "Лабардоевской",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9844
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.8932
+    },
+    "birth_day": {
+     "value": 17,
+     "source": "model",
+     "by": "both",
+     "conf": 0.8932
+    },
+    "godparents": {
+     "value": "ліе Зенцицовс Петронел ло сувеа двка в",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.981
+    },
+    "birth_date": {
+     "value": "1899-11-17",
+     "source": "model",
+     "by": "both",
+     "conf": 0.8932
+    },
+    "father": {
+     "value": "Павла",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9949
+    },
+    "mother": {
+     "value": "Баркаари",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9809
+    },
+    "maiden_name": {
+     "value": "Лаурувли",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9958
+    },
+    "family_surname": {
+     "value": "Кугинскихъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9882
+    },
+    "village": {
+     "value": "Ктвовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.979
+    },
+    "godfather": {
+     "value": "ліе Зенцицовс",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9539,
+     "alt": {
+      "value": "ліе Зенцицовс Петронел",
+      "by": "rules"
+     }
+    },
+    "godmother": {
+     "value": "Петронел ло сувеа двка в",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8648
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.981
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ дея года сятаго года Но вбрясема надцатагоя въ ре товскоми РК. приходКо скемъ косщенъ мѣст нымъдмъ Кс. стияъ оѣ немсмденецъ и ме ренивъси рдами таин",
+    "parents": "Крестьянъ Лабардоевской Кдести Павла и Барка ари трронд: Лаурувли І Кугинскихъ зад: суп: сынъ родившій и ся 17 Ноября 1899 года да въ ду: Ктвовъ Фетовскаго прихада.",
+    "godparents": "Воспріемни ми были ліе Зенцицовс Петронел ло сувеа двка в -"
+   }
+  },
+  {
+   "row_id": "0007_L1",
+   "register_year": 1899,
+   "scan": 7,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0007_L1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 17,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбайтис сомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9832
+    },
+    "child_name": {
+     "value": "Анна",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9962
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.951
+    },
+    "birth_day": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.951
+    },
+    "village": {
+     "value": "Соро дляхъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9898
+    },
+    "godparents": {
+     "value": "тацешъ Кледесъ съ Агатон Петра Баландиса супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-11-17",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-11-11",
+     "source": "model",
+     "by": "both",
+     "conf": 0.951
+    },
+    "father": {
+     "value": "Франца",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9912
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.7036,
+     "alt": {
+      "value": "Ани",
+      "by": "tagger",
+      "conf": 0.7036
+     }
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.5202,
+     "alt": {
+      "value": "Іовансцв",
+      "by": "tagger",
+      "conf": 0.5202
+     }
+    },
+    "family_surname": {
+     "value": "Певановскихъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.93
+    },
+    "godfather": {
+     "value": "тацешъ Кледесъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9959
+    },
+    "godmother": {
+     "value": "Агатон",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9941
+    },
+    "godmother_status": {
+     "value": "Петра Баландиса супругою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9738
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девятод девятаго года Ноября семь надцатаго дня въ Ретов скомъ Р.К. приходскомъ костелѣ мѣстнымъ ви карнымъ Кс. Урбайтис сомъ окрещенъ младенецъ именемъ Анна со всѣми обрядами та инства.",
+    "parents": "Крестьянъ Лабардзевской волости Франца и А ни уосед Іовансцв но первомимуну Ва нслава Певановскихъ заклуп. дочьроди ввшаяся 11. Ноября 1899 года въ дер. Соро дляхъ Ретовскаго прихода.",
+    "godparents": "Воспріемни ками были тацешъ Кледесъ съ Агатон Петра Баландиса супругою -"
+   }
+  },
+  {
+   "row_id": "0007_L2",
+   "register_year": 1899,
+   "scan": 7,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0007_L2.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 18,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбайтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9814
+    },
+    "child_name": {
+     "value": "Павелъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9972
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": "Форанской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9991
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "father": {
+     "value": "Досицика",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9944
+    },
+    "mother": {
+     "value": "Франциски",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9985
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_day": {
+     "value": 17,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.8776
+    },
+    "godparents": {
+     "value": "Раронимъ лъ съ Мартіянаго свой стяо",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-11-18",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "maiden_name": {
+     "value": "Тладоцеы",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9844
+    },
+    "family_surname": {
+     "value": "тарисовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9738
+    },
+    "village": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godfather": {
+     "value": "Раронимъ лъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9891
+    },
+    "godmother": {
+     "value": "Мартіянаго свой",
+     "source": "model",
+     "by": "both",
+     "conf": 0.8985
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.8776
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девякат девятаго года Доября во семнадцатаго дня въ Ре товскомъ Р.К. приход скомъ Костелѣ мѣст нымъ викарнымъ Кс. Урбайтисомъ окрещенъ младенецъ именемъ Павелъ со всѣми обрядами таинства",
+    "parents": "Крестьянъ Форанской волости Досицика и Франциски урожд. Тладоцеы 1и тарисовъ засуп: сынъ родившій ся 17 Нодня 1829 года 2 года прихода. -",
+    "godparents": "Воспріемни ками были: Раронимъ лъ съ Мартіянаго свой стяо"
+   }
+  },
+  {
+   "row_id": "0007_L3",
+   "register_year": 1899,
+   "scan": 7,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0007_L3.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 25,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "У байтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9773
+    },
+    "child_name": {
+     "value": "Казимиръ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9981
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Констани новской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9883
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_day": {
+     "value": 23,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9502
+    },
+    "village": {
+     "value": "Випиника",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9923
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": "1899-11-25",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "father": {
+     "value": "Михаила",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.992
+    },
+    "mother": {
+     "value": "Анны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9972
+    },
+    "maiden_name": {
+     "value": "Мо ландвми",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.992
+    },
+    "family_surname": {
+     "value": "Жайеи тидовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8669
+    },
+    "godfather": {
+     "value": "Ковилайтисъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9936
+    },
+    "godmother": {
+     "value": "Емыціею Петкятовио",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9893
+    },
+    "godmother_status": {
+     "value": "дѣвии",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9859
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9502
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяносто девятаго года Ноября два цать пятаго дня въ Ре товскомъ Р.К. по иход скомъ Костелѣ мѣст нымъ викарнымъ Кс. У байтисомъ окрещенъ мцаденецъ именемъ Казимиръ со всѣми обрядами таинства",
+    "parents": "Крестьянъ Констани новской волости Миха ила и Анны уоодед Мо ландвми Жайеи тидовъ закода сынъ родившійся 23 Кон бр 1879 года въ дер Випиника ского -",
+    "godparents": "Воспріеми кос домбею Ковилайтисъ съ Емыціею Петкятовио дѣвии - -"
+   }
+  },
+  {
+   "row_id": "0007_L4",
+   "register_year": 1899,
+   "scan": 7,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0007_L4.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 25,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Тышке вичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9842
+    },
+    "child_name": {
+     "value": "Томатъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9963
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Канеранти новской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9907
+    },
+    "maiden_and_surname": {
+     "value": "прожд Гревнсовны Ринкесовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Тта",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9777
+    },
+    "mother": {
+     "value": "Камерили",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9982
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_day": {
+     "value": 11,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.989
+    },
+    "village": {
+     "value": "совны Ринкесовъ зак",
+     "source": "model",
+     "by": "rules",
+     "conf": 0.4728,
+     "alt": {
+      "value": "охъ",
+      "by": "tagger",
+      "conf": 0.4728
+     }
+    },
+    "godparents": {
+     "value": "Майсутъ Вптанови съ Анкаю покри ридовною дѣвицею",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-11-25",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "maiden_name": {
+     "value": "Гревнсовны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9915
+    },
+    "family_surname": {
+     "value": "Ринкесовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9912
+    },
+    "godfather": {
+     "value": "Майсутъ Вптанови",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9971
+    },
+    "godmother": {
+     "value": "Анкаю покри ридовною",
+     "source": "model",
+     "by": "both",
+     "conf": 0.969
+    },
+    "godmother_status": {
+     "value": "дѣвицею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9992
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.989
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяно со девятаго года Ноября двадцать пятаго дня въ Ретовскомъ Р.К. приход скомъ Костелѣ мѣстныхъ викаснымъ Кс. Тышке вичемъ окрещенъ младенецъ именемъ То матъ со всѣми обря дами таинства.",
+    "parents": "Крестьянъ Канеранти новской волост Т та и Камерили прожд Гревнсовны Ринкесовъ зак.суп сынъ родившійся ся11 года с Жадвойнохъ Раков скаго прихода",
+    "godparents": "Воспріемни кам были: Майсутъ Вптанови съ Анкаю покри ридовною дѣвицею."
+   }
+  },
+  {
+   "row_id": "0007_R1",
+   "register_year": 1899,
+   "scan": 7,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0007_R1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 26,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Уррятисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9871
+    },
+    "child_name": {
+     "value": "нтонъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9926
+    },
+    "estate": {
+     "value": "Дворянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": "Мих нувны Спрнтови чей",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Антона",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9968
+    },
+    "mother": {
+     "value": "Анны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9983
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9524
+    },
+    "birth_day": {
+     "value": 24,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9524
+    },
+    "godparents": {
+     "value": "Іеонъ Шая вкусъ съ Домицелею Довекпувъ дѣвицею",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-11-26",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-11-24",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9524
+    },
+    "maiden_name": {
+     "value": "Мих нувны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9849,
+     "alt": {
+      "value": "Мих нувны Спрнтови",
+      "by": "rules"
+     }
+    },
+    "family_surname": {
+     "value": "Спрнтови чей",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8117,
+     "alt": {
+      "value": "чей",
+      "by": "rules"
+     }
+    },
+    "village": {
+     "value": "Будрика",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.987
+    },
+    "godfather": {
+     "value": "Іеонъ Шая вкусъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9938
+    },
+    "godmother": {
+     "value": "Домицелею Довекпувъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9825
+    },
+    "godmother_status": {
+     "value": "дѣвицею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяносто евятаго года Носбря двад на шестаго дня въ Ретовскомъ Р.К. приодскомъ Костелѣ мѣст ымъ викарнымъ Кс. Уррятисомъ окощенъ младенецъ именемъ нтонъ со всѣми орядами таинства.",
+    "parents": "Дворянъ Антона и Анны урожд. Мих нувны Спрнтови чей зак. суп. сынъ родившійся 24 Ноября 1899 года въ дер Будрика Роговскаго прихода.",
+    "godparents": "Воспріемни ками были Іеонъ Шая вкусъ съ Домицелею Довекпувъ дѣвицею"
+   }
+  },
+  {
+   "row_id": "0007_R2",
+   "register_year": 1899,
+   "scan": 7,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0007_R2.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "србайтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9835
+    },
+    "child_name": {
+     "value": "цаннъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.995
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Плунгянской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9996
+    },
+    "maiden_and_surname": {
+     "value": "ыеми урожд: Силайтисовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Петра",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9968
+    },
+    "mother": {
+     "value": "Петраыеми",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9452,
+     "alt": {
+      "value": "Петра",
+      "by": "rules"
+     }
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9577
+    },
+    "birth_day": {
+     "value": 26,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9577
+    },
+    "godparents": {
+     "value": "Игнатій ракутисъ и Юліянско сво супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-11-26",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9577
+    },
+    "maiden_name": {
+     "value": "Силайтисовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8149,
+     "alt": {
+      "value": "ыеми урожд",
+      "by": "rules"
+     }
+    },
+    "family_surname": {
+     "value": "Силайтисовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "village": {
+     "value": "Геавой няхъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9886
+    },
+    "godfather": {
+     "value": "Игнатій ракутисъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9851
+    },
+    "godmother": {
+     "value": "Юліянско",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9599
+    },
+    "godmother_status": {
+     "value": "сво супругою",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9863
+    }
+   },
+   "text": {
+    "baptism": "ысяча восемьсотъ девянат девятаго года Ноября двад сымъ шестаго дня въ Ре товскомъ Р.К. приходскомъ костелѣ мѣст ымъ викарнымъ Кс. србайтисомъ окрещенъ младенецъ именемъ цаннъ со всѣми обрядами таинства.",
+    "parents": "Крестьянъ Плунгянской волости Петра и Петра ыеми урожд: Силайтисовъ зак: суп: сынъ родив шійся 26 Ноября 1899 года въ дер: Геавой няхъ Ретовскаго при хода.",
+    "godparents": "Воспріемни ками были Игнатій ракутисъ и Юліянско сво супругою"
+   }
+  },
+  {
+   "row_id": "0007_R3",
+   "register_year": 1899,
+   "scan": 7,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0007_R3.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 28,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Уродаинисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9802
+    },
+    "child_name": {
+     "value": "задлав",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9979
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": "Жоранской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9992
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "father": {
+     "value": "Михаила",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9972
+    },
+    "mother": {
+     "value": "Вероники",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9982
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9583
+    },
+    "birth_day": {
+     "value": 27,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9583
+    },
+    "godparents": {
+     "value": "Павелъ Дертовскій съ Маріяною Феликса Ясевею упругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-11-28",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-11-27",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9583
+    },
+    "maiden_name": {
+     "value": "Дертовскувны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9931
+    },
+    "family_surname": {
+     "value": "Кундротасовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9916
+    },
+    "village": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godfather": {
+     "value": "Павелъ Дертовскій",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9968
+    },
+    "godmother": {
+     "value": "Маріяною",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9966
+    },
+    "godmother_status": {
+     "value": "Феликса Ясевею упругою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9632
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяносто девятаго года родбря двад цатя восьмого дня въ детовскомъ Р.К. поилед комъ Костелѣ мѣст ныцецъ викарнымъ Кс. Уродаинисомъ окрещенъ рлнденъъ именемъ задлав: со всѣми родами таинства. --",
+    "parents": "Крестьянъ Жоранской волести Михаила и Вероники: урожд: Дертовскувны Кундротасовъ зан: суп: сынъ родившійся 27 Ноя бря 1899 года въ дер:",
+    "godparents": "Воспріемни ками были: Павелъ Дертовскій съ Маріяною Феликса Ясевею упругою."
+   }
+  },
+  {
+   "row_id": "0007_R4",
+   "register_year": 1899,
+   "scan": 7,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0007_R4.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 28,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "брбайнис соемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9797
+    },
+    "child_name": {
+     "value": "Францъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9977,
+     "alt": {
+      "value": "именемъФранцъ",
+      "by": "rules"
+     }
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": "Жоранской Р",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9891
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "father": {
+     "value": "Досиииика",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9932
+    },
+    "mother": {
+     "value": "омими",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9974
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9279
+    },
+    "birth_day": {
+     "value": 24,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9279
+    },
+    "village": {
+     "value": "Куунгяхъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9896,
+     "alt": {
+      "value": "Куунгяхъ Ретова зовня",
+      "by": "rules"
+     }
+    },
+    "godparents": {
+     "value": "Викентій Жлюдикас Франци Антона хон супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "maiden_name": {
+     "value": "Смер Бувни",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9259
+    },
+    "family_surname": {
+     "value": "Нлгюбика совъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.6981
+    },
+    "godfather": {
+     "value": "Викентій Жлюдикас",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9872,
+     "alt": {
+      "value": "Викентій Жлюдикас Франци",
+      "by": "rules"
+     }
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.665,
+     "alt": {
+      "value": "Франци Антона",
+      "by": "tagger",
+      "conf": 0.665
+     }
+    },
+    "godmother_status": {
+     "value": "хон супругою",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9317
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девя дестьдевяаго года Но я вадцатьт вось магъ дня въ Ретовскомъ г приходскомъ Кос съмѣстыммъ ви ымъ Кс. брбайнис соемъ окрещенъ мла денецъ именемъ именемъ Францъ со всѣми обрядами таинства.",
+    "parents": "Крестьянъ Жоранской Р волости Досиииика и омими урожд: Смер Бувни Нлгюбика совъ закоул. сынъ съ родившійся 24 Нояского бря 1899 года въ дер. Куунгяхъ Ретова зовня каго прихода -",
+    "godparents": "оспріемни ками были: Викентій Жлюдикас Франци Антона хон супругою"
+   }
+  },
+  {
+   "row_id": "0008_L1",
+   "register_year": 1899,
+   "scan": 8,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0008_L1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9934
+    },
+    "baptism_day": {
+     "value": 28,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9934
+    },
+    "priest": {
+     "value": "Урбатисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9826
+    },
+    "child_name": {
+     "value": "Антонъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9961
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзевско",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9992
+    },
+    "maiden_and_surname": {
+     "value": "Войшви лдвны Кузминскихъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Антона",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9971
+    },
+    "mother": {
+     "value": "Анны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9701,
+     "alt": {
+      "value": "Ан",
+      "by": "rules"
+     }
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 10,
+     "source": "model",
+     "by": "both",
+     "conf": 0.8299
+    },
+    "birth_day": {
+     "value": 13,
+     "source": "model",
+     "by": "both",
+     "conf": 0.8299
+    },
+    "godparents": {
+     "value": "Антонъ Контрима съ Марціян ствипу вною дѣвица",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-11-28",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9934
+    },
+    "birth_date": {
+     "value": "1899-10-13",
+     "source": "model",
+     "by": "both",
+     "conf": 0.8299
+    },
+    "maiden_name": {
+     "value": "Войшви лдвны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9843
+    },
+    "family_surname": {
+     "value": "Кузминскихъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9891
+    },
+    "village": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.7189,
+     "alt": {
+      "value": "ешовскам",
+      "by": "tagger",
+      "conf": 0.7189
+     }
+    },
+    "godfather": {
+     "value": "Антонъ Контрима",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9976
+    },
+    "godmother": {
+     "value": "Марціян ствипу вною",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9728
+    },
+    "godmother_status": {
+     "value": "дѣвица",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9953
+    }
+   },
+   "text": {
+    "baptism": "8. Тысяча восемьсотъ девяно девятаго года Ноября два цать восьмого дня въ Ретовскомъ Р.К. приход скомъ костелѣ мѣст нымъ викарнымъ Кс. Урбатисомъ окрещенъ младенецъ именемъ Антонъ со всѣми обрядами таинства",
+    "parents": "Крестьянъ Лабардзевско волости Антона и Ан ны урожа: Войшви лдвны Кузминскихъ зак: суп: сынъ роди вшійся 13 Оетября 1899 года въ оевица бря Решовскамо прихода.",
+    "godparents": "Восфіем ками был Антонъ Контрима съ Марціян ствипу вною дѣвица"
+   }
+  },
+  {
+   "row_id": "0008_L2",
+   "register_year": 1899,
+   "scan": 8,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0008_L2.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 29,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Ур байтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9834
+    },
+    "child_name": {
+     "value": "Доминикъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9979
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Андзеевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9991
+    },
+    "maiden_and_surname": {
+     "value": "Рншковны Вагисовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Доминика",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9955
+    },
+    "mother": {
+     "value": "Магдалены",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9983
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9733
+    },
+    "birth_day": {
+     "value": 27,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9733
+    },
+    "godparents": {
+     "value": "Изидаръ Сорнусъ съ Маріяною Антона дециса супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-11-29",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-11-27",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9733
+    },
+    "maiden_name": {
+     "value": "Рншковны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9892
+    },
+    "family_surname": {
+     "value": "Вагисовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9855
+    },
+    "village": {
+     "value": "М. Ретовѣ Ретовскаго",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8281
+    },
+    "godfather": {
+     "value": "Изидаръ Сорнусъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9972
+    },
+    "godmother": {
+     "value": "Маріяною",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9974
+    },
+    "godmother_status": {
+     "value": "Антона дециса супругою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9806
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девякос девятаго года Ноября два цата девятаго дня въ Ретовскомъ Р.К. приход скомъ Костелѣ мѣст нымъ викарнымъ Кс Ур байтисомъ окрещенъ ладенецъ именемъ Доминикъ со всѣми обрядами тали ства",
+    "parents": "Крестьянъ Андзеевской волости Доминика и Магдалены урожд: Рншковны Вагисовъ зак: суп: сынъ родив шійся 27 Ноября 1899 года въ М. Ретовѣ Ретовскаго прихода",
+    "godparents": "Воспріемни ками были Изидаръ Сорнусъ съ Маріяною Антона дециса супругою"
+   }
+  },
+  {
+   "row_id": "0008_L3",
+   "register_year": 1899,
+   "scan": 8,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0008_L3.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 30,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "нышкевичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9789
+    },
+    "child_name": {
+     "value": "Маріяна",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9986
+    },
+    "estate": {
+     "value": "Крестьянъи",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9952
+    },
+    "township": {
+     "value": "Лабардзевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9881
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9858
+    },
+    "godparents": {
+     "value": "сифъ Четрило Еыншіею Лановскоюо вдовою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-11-30",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "mother": {
+     "value": "БарбарыСулйловны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8453
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "village": {
+     "value": "Бро костъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9341
+    },
+    "godfather": {
+     "value": "сифъ Четрило Еыншіею",
+     "source": "model",
+     "by": "rules",
+     "conf": 0.7914,
+     "alt": {
+      "value": "сифъ Четрило",
+      "by": "tagger",
+      "conf": 0.7914
+     }
+    },
+    "godmother": {
+     "value": "Еыншіею Лановскоюо",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9268
+    },
+    "godmother_status": {
+     "value": "вдовою",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.981
+    },
+    "birth_day": {
+     "value": 30,
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9858
+    },
+    "birth_date": {
+     "value": "1899-11-30",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9858
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяно со девятаго года Ноября тридцатаго дня въ Ре за товскомъ Р.К. приход-о комъ костелѣ мѣстдив ымъ викарнымъ Кс. нышкевичемъ окрещенъ младенецъ именемъ Маріяна со всѣ ми обрядами таинства.",
+    "parents": "Крестьянъи Лабардзевской олости Барбары Сул йловны незаконрожденная дочьоошаяся 30 Ноября съ 1899 года въ ос Бро костъ Ретвскано прихода. -",
+    "godparents": "Воспріемни ами Рыли: сифъ Четрило Еыншіею Лановскоюо вдовою. -"
+   }
+  },
+  {
+   "row_id": "0008_L4",
+   "register_year": 1899,
+   "scan": 8,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0008_L4.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 30,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Тышкевичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.952
+    },
+    "child_name": {
+     "value": "Констангинъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9921
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    },
+    "maiden_and_surname": {
+     "value": "ліомены урожд. Венцкувны Тихаловскихъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Антона",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9953
+    },
+    "mother": {
+     "value": "Филіомены",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9839,
+     "alt": {
+      "value": "Фи",
+      "by": "rules"
+     }
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9657
+    },
+    "birth_day": {
+     "value": 19,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9657
+    },
+    "godparents": {
+     "value": "дминикъ Мтхаловгтніи съ яною конту ыго вицею",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-11-30",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-11-19",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9657
+    },
+    "maiden_name": {
+     "value": "Венцкувны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9941,
+     "alt": {
+      "value": "ліомены урожд. Венцкувны",
+      "by": "rules"
+     }
+    },
+    "family_surname": {
+     "value": "Тихаловскихъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.988
+    },
+    "village": {
+     "value": "аргальвишках",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9788
+    },
+    "godfather": {
+     "value": "дминикъ Мтхаловгтніи",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9951
+    },
+    "godmother": {
+     "value": "яною конту ыго",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9037
+    },
+    "godmother_status": {
+     "value": "вицею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.995
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяност девятаго года Неября тряд цетаго дня въ Ретовском Р.К. приходскомъ кссщелѣ мѣстнымъ вика ымъ Кс. Тышкевичемъ крещенъ младенецъ енемъ Констан гинъ со всѣми обряр ами таинствад е-",
+    "parents": "Крестьянъ Лабардзевской волости Антона и Фи ліомены урожд. Венцкувны Тихаловскихъ зак: суп: сы родившійся 19 Ноября 1899 года въ деся аргальвишках етовскаго приход",
+    "godparents": "Воспріемни ками были: дминикъ Мтхаловгтніи съ яною конту ыго вицею."
+   }
+  },
+  {
+   "row_id": "0008_R1",
+   "register_year": 1899,
+   "scan": 8,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0008_R1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 30,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "сышкевичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.978
+    },
+    "child_name": {
+     "value": "Казимиръ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9982
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзев",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9989
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "father": {
+     "value": "Тихалля",
+     "source": "model",
+     "by": "both",
+     "conf": 0.997
+    },
+    "mother": {
+     "value": "Барбары",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9975
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9404
+    },
+    "birth_day": {
+     "value": 30,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9404
+    },
+    "village": {
+     "value": "Пиворал",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9935
+    },
+    "godparents": {
+     "value": "Казимиръ Іошко съ Маріяною Симеона Нарвайня супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-11-30",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-11-30",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9404
+    },
+    "maiden_name": {
+     "value": "Ткубайтовны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9919
+    },
+    "family_surname": {
+     "value": "Ми халовскихъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9248
+    },
+    "godfather": {
+     "value": "Казимиръ Іошко",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9978
+    },
+    "godmother": {
+     "value": "Маріяною",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9973
+    },
+    "godmother_status": {
+     "value": "Симеона Нарвайня супругою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9789
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девя носто девятаго года Но ября тридцатаго дня въ Ретовскомъ Р.К. приход сомъ костелѣ мѣст нымъ викарнымъ Кс: сышкевичемъ окрещенъ младенецъ име немъ Казимиръ со всѣми обрядами таинства.",
+    "parents": "Крестьянъ Лабардзев волости Тихалля и Барбары урожд: Ткубайтовны Ми халовскихъ заксуп: сынъ родившійся 30 Ноября 1899 года въ дер. Пиворал РРетовскаго при хода. - ды Мѣсяцъ.",
+    "godparents": "Воспріем коди были Казимиръ Іошко съ Маріяною Симеона Нарвайня супругою"
+   }
+  },
+  {
+   "row_id": "0008_R2",
+   "register_year": 1899,
+   "scan": 8,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0008_R2.jpg",
+   "split_from": null,
+   "heading": "Декабр",
+   "heading_month": 12,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 1,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Пышкевичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9795
+    },
+    "child_name": {
+     "value": "сельча",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9895
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзевск",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9992
+    },
+    "maiden_and_surname": {
+     "value": "Іннувны Павлакисовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Іосифа",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9963
+    },
+    "mother": {
+     "value": "Анны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9977
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9434
+    },
+    "birth_day": {
+     "value": 27,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9434
+    },
+    "village": {
+     "value": "Ветуши",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9976
+    },
+    "godparents": {
+     "value": "Антонъ Невардовс съ Емиліею своло супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-01",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-11-27",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9434
+    },
+    "maiden_name": {
+     "value": "Іннувны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9923
+    },
+    "family_surname": {
+     "value": "Павлакисовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9906
+    },
+    "godfather": {
+     "value": "Антонъ Невардовс",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9969
+    },
+    "godmother": {
+     "value": "Емиліею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9917
+    },
+    "godmother_status": {
+     "value": "своло супругою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9799
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяно сто девятаго года Декабря перваго дня въ Ре товскомъ Р.К. приходскомъ Костелѣ мѣст семъ викарнымъ Кс. Пышкевичемъ окрещенъ младенецъ именемъ сельча со всѣми од родами таинства.",
+    "parents": "Крестьянъ Лабардзевск волости Іосифа и Анны урожд: Іннувны Павлакисовъ зак: суп. дочь родившаяся 27 Ноября 1899 года въ дер: Ветуши Ре товскаго прихо да",
+    "godparents": "Воспріемни ками были Антонъ Невардовс съ Емиліею своло супругою"
+   }
+  },
+  {
+   "row_id": "0008_R3",
+   "register_year": 1899,
+   "scan": 8,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0008_R3.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 2,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбайтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9738
+    },
+    "child_name": {
+     "value": "Павелъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9974
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Сндреевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "father": {
+     "value": "Павла",
+     "source": "model",
+     "by": "both",
+     "conf": 0.996
+    },
+    "mother": {
+     "value": "Маріяны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9614
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9928
+    },
+    "birth_day": {
+     "value": 31,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9928
+    },
+    "village": {
+     "value": "Янкой Рек цяхъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9513
+    },
+    "godparents": {
+     "value": "Пліянъ Медейк Маріяною Казимира ниса сугою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-02",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-11-31",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9928
+    },
+    "maiden_name": {
+     "value": "Медей ковны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9912
+    },
+    "family_surname": {
+     "value": "Кончусовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9909
+    },
+    "godfather": {
+     "value": "Пліянъ Медейк",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9952,
+     "alt": {
+      "value": "Пліянъ Медейк Маріяною",
+      "by": "rules"
+     }
+    },
+    "godmother": {
+     "value": "Маріяною",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8528
+    },
+    "godmother_status": {
+     "value": "Казимира ниса сугою",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8021
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девя носто девятаго года Де абря второго дня въ Ретовскомъ Р.К. прих дскомъ Костелѣ ѣстнымъ Викарнымъ Урбайтисомъ окре ненъ младенецъ име немъ Павелъ со всѣ ми обрядами таинства",
+    "parents": "Крестьянъ Сндреевской волости Павла и Ма ріяны урожд: Медей ковны Кончусовъ зомсуп: сынъ родившійсъ ся 31 Ноября 1899го да въ дер: Янкой Рек цяхъ Ретовскаго супр прихода.",
+    "godparents": "Воспріемни ками были Пліянъ Медейк Маріяною Казимира ниса сугою."
+   }
+  },
+  {
+   "row_id": "0008_R4",
+   "register_year": 1899,
+   "scan": 8,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0008_R4.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "baptism_day": {
+     "value": 2,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "priest": {
+     "value": "Тышке вичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9844
+    },
+    "child_name": {
+     "value": "Варбара",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9981
+    },
+    "estate": {
+     "value": "сянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.8222
+    },
+    "township": {
+     "value": "Лабардзевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9988
+    },
+    "maiden_and_surname": {
+     "value": "Маріяны урожд Дар Фран гуяовны Саубар говъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Игнатія",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9902
+    },
+    "mother": {
+     "value": "Маріяны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9955,
+     "alt": {
+      "value": "кам",
+      "by": "rules"
+     }
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9866
+    },
+    "birth_day": {
+     "value": 2,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9866
+    },
+    "village": {
+     "value": "Стра дняхъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9804
+    },
+    "godparents": {
+     "value": "своневски Агатою четра аландечпругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-11-02",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "birth_date": {
+     "value": "1898-12-02",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9866
+    },
+    "maiden_name": {
+     "value": "Дар Фран гуяовны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8508,
+     "alt": {
+      "value": "Маріяны урожд Дар Фран гуяовны Саубар",
+      "by": "rules"
+     }
+    },
+    "family_surname": {
+     "value": "Саубар говъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.7409,
+     "alt": {
+      "value": "говъ",
+      "by": "rules"
+     }
+    },
+    "godfather": {
+     "value": "своневски Агатою четра",
+     "source": "model",
+     "by": "rules",
+     "conf": 0.7856,
+     "alt": {
+      "value": "своневски Агатою ч",
+      "by": "tagger",
+      "conf": 0.7856
+     }
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.6786,
+     "alt": {
+      "value": "етра аландечпругою",
+      "by": "tagger",
+      "conf": 0.6786
+     }
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяно Крест съдевятаго года Дека -во бря втокого дня въ Ре ви оскомъ Р.К. приходска коснелѣ мѣстнымъ викирнымъ Кс. Тышке вичемъ окрещенъ мла денецъ именемъ Вар бара со всѣми оббрядами таинства.",
+    "parents": "сянъ Лабардзевской В лости Игнатія и кам Маріяны урожд Дар Фран гуяовны Саубар говъ зак: суп. дочь съ родившаяся 2 Де кабря въ дер. Стра дняхъ Ретовскаго су прихода.",
+    "godparents": "оспріемни ибыли. своневски Агатою четра аландечпругою."
+   }
+  },
+  {
+   "row_id": "0009_L1",
+   "register_year": 1899,
+   "scan": 9,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0009_L1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 2,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбай тисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9854
+    },
+    "child_name": {
+     "value": "КонСтантинъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9932
+    },
+    "estate": {
+     "value": "Кресвтьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзевском",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9991
+    },
+    "maiden_and_surname": {
+     "value": "тронеліи урожд. Сав даргувны Михалов скихъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Игнатія",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9967
+    },
+    "mother": {
+     "value": "Кетронеліи",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.986,
+     "alt": {
+      "value": "Ке",
+      "by": "rules"
+     }
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9442
+    },
+    "birth_day": {
+     "value": 2,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9442
+    },
+    "village": {
+     "value": "Пивораъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9922
+    },
+    "godparents": {
+     "value": "Симсонъ Шихаловск съ Петронел Пейптувною дѣвицею",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-02",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-02",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9442
+    },
+    "maiden_name": {
+     "value": "Сав даргувны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9502,
+     "alt": {
+      "value": "тронеліи урожд. Сав даргувны Михалов",
+      "by": "rules"
+     }
+    },
+    "family_surname": {
+     "value": "Михалов скихъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8358,
+     "alt": {
+      "value": "скихъ",
+      "by": "rules"
+     }
+    },
+    "godfather": {
+     "value": "Симсонъ Шихаловск",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9965
+    },
+    "godmother": {
+     "value": "Петронел Пейптувною",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9912
+    },
+    "godmother_status": {
+     "value": "дѣвицею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9992
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяно стадевятаго года Дека бря второго дня въ Ре товскомъ Р.К. приходс комъ костелѣ мѣстнымъ викарнымъ Кс Урбай тисомъ окрещенъ младенецъ именемъ Кон Стантинъ со всѣ ми обрядами таиинства",
+    "parents": "Кресвтьянъ Лабардзевском волости Игнатія и Ке тронеліи урожд. Сав даргувны Михалов скихъ зак: суп: сынъ родившійся 2 Дека бря 1899 года въ дер. Пивораъ Ретов скаго прихода.",
+    "godparents": "Воспріем ками были Симсонъ Шихаловск съ Петронел Пейптувною дѣвицею"
+   }
+  },
+  {
+   "row_id": "0009_L2",
+   "register_year": 1899,
+   "scan": 9,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0009_L2.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 3,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Тышкевичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.982
+    },
+    "child_name": {
+     "value": "Францъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9978
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардезвской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9992
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "father": {
+     "value": "Павла",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9962
+    },
+    "mother": {
+     "value": "Маріяны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9669
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9456
+    },
+    "birth_day": {
+     "value": 2,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9456
+    },
+    "godparents": {
+     "value": "Іванц Жцинсъ съ Барбалою Мешковску вною дѣвицею",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-03",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-02",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9456
+    },
+    "maiden_name": {
+     "value": "Кави вны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9884
+    },
+    "family_surname": {
+     "value": "Зауктисовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9832
+    },
+    "village": {
+     "value": "Курта",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9813
+    },
+    "godfather": {
+     "value": "Іванц Жцинсъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9959
+    },
+    "godmother": {
+     "value": "Барбалою Мешковску вною",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9766
+    },
+    "godmother_status": {
+     "value": "дѣвицею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9992
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяно сто девятаго года Дека бря третяго дня въ Ре товскомъ Р.К. приход скомъ Костелѣ мѣст нымъ викарнымъ Кс. Тышкевичемъ окрещенъ младенецъ име немъ Францъ со всѣ ми обрядами таинства.",
+    "parents": "Крестьянъ Лабардезвской волости Павла и Ма ріяны урожд: Кави вны Зауктисовъ зако суп: сынъ роди вшійся 2 Декабря 1899 года въ дер Курта Ретов скаго прихода.",
+    "godparents": "Воспріемни ками были: Іванц Жцинсъ съ Барбалою Мешковску вною дѣвицею"
+   }
+  },
+  {
+   "row_id": "0009_L3",
+   "register_year": 1899,
+   "scan": 9,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0009_L3.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 4,
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбайтисомъ",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9812
+    },
+    "child_name": {
+     "value": "Іоаннъ",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9977
+    },
+    "estate": {
+     "value": "Прусскихъ",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9053
+    },
+    "township": {
+     "value": null,
+     "source": "mixed",
+     "by": "none",
+     "conf": 0.5397,
+     "alt": {
+      "value": "роддан",
+      "by": "tagger",
+      "conf": 0.5397
+     }
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "mixed",
+     "by": "none"
+    },
+    "sex": {
+     "value": "M",
+     "source": "mixed",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9504
+    },
+    "birth_day": {
+     "value": 2,
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9504
+    },
+    "village": {
+     "value": "Всумах",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9949
+    },
+    "godparents": {
+     "value": "Францъ Венцкцею съ Елисаветою Игнатія дениса супругою",
+     "source": "mixed",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-04",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-02",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9504
+    },
+    "father": {
+     "value": null,
+     "source": "mixed",
+     "by": "none",
+     "conf": 0.7098,
+     "alt": {
+      "value": "ыхъФанна",
+      "by": "tagger",
+      "conf": 0.7098
+     }
+    },
+    "mother": {
+     "value": "Маріяны",
+     "source": "mixed",
+     "by": "tagger",
+     "conf": 0.9967
+    },
+    "maiden_name": {
+     "value": "Петрилу вн",
+     "source": "mixed",
+     "by": "tagger",
+     "conf": 0.8599
+    },
+    "family_surname": {
+     "value": "ызанисовъъ",
+     "source": "mixed",
+     "by": "tagger",
+     "conf": 0.9017
+    },
+    "godfather": {
+     "value": "Францъ Венцкцею",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9979
+    },
+    "godmother": {
+     "value": "Елисаветою",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9967
+    },
+    "godmother_status": {
+     "value": "Игнатія дениса супругою",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9816
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяносто девятаго года Декабря четвертаго дня въ Ретовскомъ Р.К. приходскомъ Костелѣ мѣстнымъ викарнымъ Кс. Урбайтисомъ окре щенъ младенецъ име немъ Іоаннъ совсѣми обрядами та инства.",
+    "parents": "Прусскихъ родданыхъ Фанна и Маріяны Суронед: Петрилу внызанисовъъ зак: суп: сынъ родившійся 2 Декабря 1899 года въ дер: Всумах Ретовскаго при хода.",
+    "godparents": "Воспріемни ками были: Францъ Венцкцею съ Елисаветою Игнатія дениса супругою."
+   }
+  },
+  {
+   "row_id": "0009_L4",
+   "register_year": 1899,
+   "scan": 9,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0009_L4.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 5,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбайтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9809
+    },
+    "child_name": {
+     "value": "Михаилъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.998
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзевскас",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9992
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "father": {
+     "value": "Михаила",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9968
+    },
+    "mother": {
+     "value": "Барбары",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9974
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9521
+    },
+    "birth_day": {
+     "value": 3,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9521
+    },
+    "village": {
+     "value": "Бувянахъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9797
+    },
+    "godparents": {
+     "value": "Викентій зпкусъ съ Зарбарою икентія Вертовскаго супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-05",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-03",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9521
+    },
+    "maiden_name": {
+     "value": "П но вны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9721
+    },
+    "family_surname": {
+     "value": "Саубара совъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.7179
+    },
+    "godfather": {
+     "value": "Викентій зпкусъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9939
+    },
+    "godmother": {
+     "value": "Зарбарою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9962
+    },
+    "godmother_status": {
+     "value": "икентія Вертовскаго супругою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9679
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяно сто девятаго года Дека бря пятаго дня въ Ре товскомъ Р.К. приходс комъ Костелѣ мѣст нымъ викарнымъ Ка. Урбайтисомъ окрещенъ младенецъ именемъ Михаилъ со всѣми обрядами таинства.",
+    "parents": "Крестьянъ Лабардзевскас волости Михаила и Барбары урожд: П но вны Саубара совъ зако суп: сынъ родившійся 3 Дека бря 1899 года въ дер. Бувянахъ ро товскаго прихода",
+    "godparents": "Воспріемни ками были: Викентій зпкусъ съ Зарбарою икентія Вертовскаго супругою."
+   }
+  },
+  {
+   "row_id": "0009_R1",
+   "register_year": 1899,
+   "scan": 9,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0009_R1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 5,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбайтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9813
+    },
+    "child_name": {
+     "value": "Казимиръ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9981
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": "Авсйданской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    },
+    "maiden_and_surname": {
+     "value": "Ген нувны Явнисовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Тамаша",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9959
+    },
+    "mother": {
+     "value": "Варбары",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9978
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9585
+    },
+    "birth_day": {
+     "value": 4,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9585
+    },
+    "godparents": {
+     "value": "Адами Демфовскій съ Анного Бенеинта Кавловскаго супруою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-05",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-04",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9585
+    },
+    "maiden_name": {
+     "value": "Ген нувны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9889
+    },
+    "family_surname": {
+     "value": "Явнисовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9849
+    },
+    "village": {
+     "value": "Спровдзя",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9802
+    },
+    "godfather": {
+     "value": "Адами Демфовскій",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9975
+    },
+    "godmother": {
+     "value": "Анного",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9949
+    },
+    "godmother_status": {
+     "value": "Бенеинта Кавловскаго супруою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9881
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяно сто девятаго года Декабря пятаго дня въ Реетовском Р.К. приходскомъ косте лѣ мѣстнымъ викарнымъ Кс. Урбайтисомъ окрещенъ младенецъ именемъ Казимиръ со всѣми обрядам и таинства.",
+    "parents": "Крестьянъ Авсйданской волости Тамаша и Варбары урожд.- Ген нувны Явнисовъ зак. суп: сынъ роди вшійся 4 Декабря 1899 года въ дер Спровдзя7 Ралов скойрихода.",
+    "godparents": "Восріемни ками были Адами Демфовскій съ Анного Бенеинта Кавловскаго супруою"
+   }
+  },
+  {
+   "row_id": "0009_R2",
+   "register_year": 1899,
+   "scan": 9,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0009_R2.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 5,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбай тисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.987
+    },
+    "child_name": {
+     "value": "уренцъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9884
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9992
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "father": {
+     "value": "Яна",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9899
+    },
+    "mother": {
+     "value": "Іозеф",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9941
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9568
+    },
+    "birth_day": {
+     "value": 2,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9568
+    },
+    "godparents": {
+     "value": "Станиславъ Берниксъ съ Марцикою Ререне вдовою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-05",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-02",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9568
+    },
+    "maiden_name": {
+     "value": "Анднеувны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9944
+    },
+    "family_surname": {
+     "value": "Войткусовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9896
+    },
+    "village": {
+     "value": "Бури ках",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9871
+    },
+    "godfather": {
+     "value": "Станиславъ Берниксъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9972
+    },
+    "godmother": {
+     "value": "Марцикою Ререне",
+     "source": "model",
+     "by": "both",
+     "conf": 0.8876
+    },
+    "godmother_status": {
+     "value": "вдовою",
+     "source": "model",
+     "by": "rules"
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяабо девятаго года Декабр я рытаго дня въ Ретовскомъ Р.К. приходскомъ Костелѣ мѣстнымъ викарнымъ Кс. Урбай тисомъ окрещенъ мла денецъ именемъуренцъ со всѣми обрядами таинства",
+    "parents": "Крестьянъ Лабардзевской волости Яна и Іозеф урожд: Анднеувны Войткусовъ зад: суп: сынъ родившій с 2 Декабря 1899 года въ дер: Бури ках Ретовскаго прихвда.",
+    "godparents": "Воспріемни ками были Станиславъ Берниксъ съ Марцикою Ререне вдовою."
+   }
+  },
+  {
+   "row_id": "0009_R3",
+   "register_year": 1899,
+   "scan": 9,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0009_R3.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 6,
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбайтисомъ",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9812
+    },
+    "child_name": {
+     "value": "Станислава",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9986
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": "Жоранской",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9993
+    },
+    "maiden_and_surname": {
+     "value": "Клодовны въ мблисовъ",
+     "source": "mixed",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Казимира",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9968
+    },
+    "mother": {
+     "value": "Пелагіи",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9981
+    },
+    "sex": {
+     "value": "F",
+     "source": "mixed",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9903
+    },
+    "birth_day": {
+     "value": 5,
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9903
+    },
+    "village": {
+     "value": "Стонкав",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9911
+    },
+    "godparents": {
+     "value": "Казимиръ тайкевичъ съ Анною Бувною вицею",
+     "source": "mixed",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-06",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-05",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9903
+    },
+    "maiden_name": {
+     "value": "Клодовны",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9911
+    },
+    "family_surname": {
+     "value": "мблисовъ",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9816
+    },
+    "godfather": {
+     "value": "Казимиръ тайкевичъ",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9956
+    },
+    "godmother": {
+     "value": "Анною Бувною",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9922
+    },
+    "godmother_status": {
+     "value": "вицею",
+     "source": "mixed",
+     "by": "both",
+     "conf": 0.9933
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяносто девятаго года Дека бря шестаго дня въ Ретовскомъ Р.К. приход скомъ Костелѣ мѣст нымъ викарнымъ Кс. Урбайтисомъ окрещенъ младенецъ именемъ Станислава со всѣ рѣдми таинства",
+    "parents": "Крестьянъ Жоранской волости Казимира и Пелагіи урожд: Клодовны въ мблисовъ зак: суп: дочь родивша дея 5 Декабря 1899го рло да въ дер. Стонкав Ретовскаго прихода.",
+    "godparents": "Воспріемни ками были: Казимиръ тайкевичъ съ Анною Бувною вицею."
+   }
+  },
+  {
+   "row_id": "0009_R4",
+   "register_year": 1899,
+   "scan": 9,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0009_R4.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 6,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбайтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9813
+    },
+    "child_name": {
+     "value": "Петронелія",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9964
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": "Жоранской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9994
+    },
+    "maiden_and_surname": {
+     "value": "прожд: Пукувны Сс Юцисовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Игнатія",
+     "source": "model",
+     "by": "both",
+     "conf": 0.997
+    },
+    "mother": {
+     "value": "Ееерми",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9929,
+     "alt": {
+      "value": "Ееер",
+      "by": "rules"
+     }
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9169
+    },
+    "godparents": {
+     "value": "инъ тковсли съ Маріяною едвнили супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-06",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "maiden_name": {
+     "value": "Пукувны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9923,
+     "alt": {
+      "value": "прожд: Пукувны Сс",
+      "by": "rules"
+     }
+    },
+    "family_surname": {
+     "value": "Юцисовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9676
+    },
+    "village": {
+     "value": "Довгодах",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9892
+    },
+    "godfather": {
+     "value": "инъ тковсли",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9778
+    },
+    "godmother": {
+     "value": "Маріяною",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9954
+    },
+    "godmother_status": {
+     "value": "едвнили супругою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.8907
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9169
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяносто девятаго года Дека бря шестаго дня въ Ретовскомъ Р.К. приходскомъ костелѣ мѣст нымъ викарнымъ Кс. Урбайтисомъ окрещенъладенеце именемъ Петро нелія со всѣми обря мми таинства.",
+    "parents": "Крестьянъ Жоранской во вости Игнатія и Ееер ми прожд: Пукувны Сс Юцисовъ зак: суп: -додродившаяся Р съ Ма Декабря 1899 года въ Пав дер: Довгодах р8р товскаго приххдда -",
+    "godparents": "Воспріемн ами были: инъ тковсли съ Маріяною едвнили супругою -"
+   }
+  },
+  {
+   "row_id": "0010_L1",
+   "register_year": 1899,
+   "scan": 10,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0010_L1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 6,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбайтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9814
+    },
+    "child_name": {
+     "value": "Маріяна",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9971
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": "Жоранской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "father": {
+     "value": "Іосифа",
+     "source": "model",
+     "by": "both",
+     "conf": 0.996
+    },
+    "mother": {
+     "value": "Маріяны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9884
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9588
+    },
+    "birth_day": {
+     "value": 3,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9588
+    },
+    "godparents": {
+     "value": "Доминикъ Мошейкосъ Резаліею Диблувною дѣвицею",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-06",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-03",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9588
+    },
+    "maiden_name": {
+     "value": "Юргувны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9919
+    },
+    "family_surname": {
+     "value": "Шнявкасовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9879
+    },
+    "village": {
+     "value": "Кунтяхъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9901
+    },
+    "godfather": {
+     "value": "Доминикъ Мошейкосъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9735,
+     "alt": {
+      "value": "Доминикъ Мошейкосъ Резаліею",
+      "by": "rules"
+     }
+    },
+    "godmother": {
+     "value": "Резаліею Диблувною",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9831
+    },
+    "godmother_status": {
+     "value": "дѣвицею",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9985
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяо сто девяаго года Декабря шестаго дня въ Реовскомъ Р.К. приходскомъ Косте лѣ мѣстнымъ викарнымъ Кс. Урбайтисомъ окрещенъ младенецъ именемъ Маріяна с всѣми обрядами та инства.",
+    "parents": "Крестьянъ Жоранской во лости Іосифа и Марія ны урожд: Юргувны Шнявкасовъ зад суп: дочь родившаяся 3 Декабря 1899 года въ дер: Кунтяхъ Ретовскаго прихо да.",
+    "godparents": "Воспріемни ками были: Доминикъ Мошейкосъ Резаліею Диблувною дѣвицею"
+   }
+  },
+  {
+   "row_id": "0010_L2",
+   "register_year": 1899,
+   "scan": 10,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0010_L2.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 6,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбайтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9819
+    },
+    "child_name": {
+     "value": "Михаилъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.998
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    },
+    "maiden_and_surname": {
+     "value": "Людилувни Кунинскихъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Яна",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9908
+    },
+    "mother": {
+     "value": "Маріяны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9863,
+     "alt": {
+      "value": "Марія",
+      "by": "rules"
+     }
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9476
+    },
+    "birth_day": {
+     "value": 9,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9476
+    },
+    "village": {
+     "value": "Каз шках",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9919
+    },
+    "godparents": {
+     "value": "Михаилъ Тоникасъ съ Леокадіею Црийся Іоникася супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-06",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-09",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9476
+    },
+    "maiden_name": {
+     "value": "Людилувни",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9943
+    },
+    "family_surname": {
+     "value": "Кунинскихъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9908
+    },
+    "godfather": {
+     "value": "Михаилъ Тоникасъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9975
+    },
+    "godmother": {
+     "value": "Леокадіею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9959
+    },
+    "godmother_status": {
+     "value": "Црийся Іоникася супругою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9814
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяходъ девяносто года Декабря шестаго дня въ Ретовскомъ Р.К. приходскомъ кос щелѣ мѣстнымъ викар нымъ Кс. Урбайтисомъ окрещенъ младенецъ именемъ Михаилъ со всѣми обрядами таинства.",
+    "parents": "Крестьянъ Лабардзевской волести Яна и Марія ны урожд: Людилувни Кунинскихъ зак: супл: сынъ роди вшійся 9 Декабря 1899 года въ дер. Каз шках Ретовскаго прихода.",
+    "godparents": "Воспріемни ками были: Михаилъ Тоникасъ съ Леокадіею Црийся Іоникася супругою. -"
+   }
+  },
+  {
+   "row_id": "0010_L3",
+   "register_year": 1899,
+   "scan": 10,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0010_L3.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбайтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9831
+    },
+    "child_name": {
+     "value": "Анка",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9951
+    },
+    "estate": {
+     "value": "Пюокидима",
+     "source": "model",
+     "by": "rules"
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.7865
+    },
+    "birth_day": {
+     "value": 7,
+     "source": "model",
+     "by": "both",
+     "conf": 0.7865
+    },
+    "godparents": {
+     "value": "Іоаннъ Станисъ съ Анной свое. супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-07",
+     "source": "model",
+     "by": "both",
+     "conf": 0.7865
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.7041,
+     "alt": {
+      "value": "Пюокидима",
+      "by": "tagger",
+      "conf": 0.7041
+     }
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "village": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godfather": {
+     "value": "Іоаннъ Станисъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9973
+    },
+    "godmother": {
+     "value": "Анной",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9928
+    },
+    "godmother_status": {
+     "value": "свое. супругою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9685
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяодъ девятаго года Декабря идъ маго дня въ Ретовскомъ Р.К. приходскомъ Кос щелъ мѣстнымъ викар нымъ Кс. Урбайтисомъ окрещенъ младенецъ санемъ Анка со всѣми обрядами таинства",
+    "parents": "Пюокидима въ м Ретовс дочь 7 Де кабря 1899 года рстовскаго прихода",
+    "godparents": "Воспріемни ками были: Іоаннъ Станисъ съ Анной свое. супругою. -"
+   }
+  },
+  {
+   "row_id": "0010_L4",
+   "register_year": 1899,
+   "scan": 10,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0010_L4.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 15,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Іозефина) Урбайти сомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9683
+    },
+    "child_name": {
+     "value": "Іозефина",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9976
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9992
+    },
+    "maiden_and_surname": {
+     "value": "Ка ковны жеденкусов",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Казимира",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9966
+    },
+    "mother": {
+     "value": "Маріяны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9984
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9599
+    },
+    "birth_day": {
+     "value": 1,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9599
+    },
+    "godparents": {
+     "value": "Осипъ Кулетисъ съ Евою Кунстувною дѣвицею",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-15",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-01",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9599
+    },
+    "maiden_name": {
+     "value": "Ка ковны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9693
+    },
+    "family_surname": {
+     "value": "жеденкусов",
+     "source": "model",
+     "by": "both",
+     "conf": 0.8589
+    },
+    "village": {
+     "value": "Дронетахъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9885
+    },
+    "godfather": {
+     "value": "Осипъ Кулетисъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9949
+    },
+    "godmother": {
+     "value": "Евою Кунстувною",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9827
+    },
+    "godmother_status": {
+     "value": "дѣвицею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9994
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяносто девятаго года Декабря пятнадцатаго дня въ Ретовскомъ Р.К. приход скомъ костелѣ мѣст нымъ Сикарнымъ Кс. Іозефина) Урбайти сомъ окрещенъ мла денецъ именемъ Іозефина со всѣми обрядами таинства. - -",
+    "parents": "Крестьянъ Лабардзевской волости Казимира и Маріяны урожд Ка ковны жеденкусовзак: сп: дочь родившаяся 1 Декабря 1899 года въ дер: Дронетахъ ретовскаго прихода. -",
+    "godparents": "Воспріемни ками были Осипъ Кулетисъ съ Евою Кунстувною дѣвицею."
+   }
+  },
+  {
+   "row_id": "0010_R1",
+   "register_year": 1899,
+   "scan": 10,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0010_R1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9997
+    },
+    "baptism_day": {
+     "value": 17,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9997
+    },
+    "priest": {
+     "value": "Тышкевичемъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9816
+    },
+    "child_name": {
+     "value": "Маріяна",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9986
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Бернатовской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    },
+    "maiden_and_surname": {
+     "value": "уройд Дер гувны Пукимисовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Виктарина",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9971
+    },
+    "mother": {
+     "value": "Маріяны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9983
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9588
+    },
+    "birth_day": {
+     "value": 11,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9588
+    },
+    "village": {
+     "value": "Ретовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9908,
+     "alt": {
+      "value": "ы Пукимисовъ зак:",
+      "by": "rules"
+     }
+    },
+    "godparents": {
+     "value": "Антонъ прконтъ съ Петронелію Мароловико дѣвицею",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-17",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9997
+    },
+    "birth_date": {
+     "value": "1899-12-11",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9588
+    },
+    "maiden_name": {
+     "value": "Дер гувны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9662
+    },
+    "family_surname": {
+     "value": "Пукимисовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9365
+    },
+    "godfather": {
+     "value": "Антонъ прконтъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9943
+    },
+    "godmother": {
+     "value": "Петронелію Мароловико",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9888
+    },
+    "godmother_status": {
+     "value": "дѣвицею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяносто девятаго года Де кабря семьнадцатаго дая въ Ретовскомъ Р.К. приходскомъ Костелѣ мѣстнымъ викарнымъ Кс. Тышкевичемъ окрещенъ младенецъ именемъ Маріяна со всѣ сим обрядами таинства.",
+    "parents": "Крестьянъ Бернатовской волости Виктарина и Маріяны уройд Дер гувны Пукимисовъ зак: суп: дочь роди вшаяся 11 Декабря 1899 года въ дер. Ретовъ Ретовскаго прихода.",
+    "godparents": "осми ками были Антонъ прконтъ съ Петронелію Мароловико дѣвицею"
+   }
+  },
+  {
+   "row_id": "0010_R2",
+   "register_year": 1899,
+   "scan": 10,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0010_R2.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9987
+    },
+    "baptism_day": {
+     "value": 19,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9987
+    },
+    "priest": {
+     "value": "Урбайтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9816
+    },
+    "child_name": {
+     "value": "Маріяна",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9987
+    },
+    "estate": {
+     "value": "Дворянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": "Забелу овны Сибертасовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Петра",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9962
+    },
+    "mother": {
+     "value": "Розами",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9929
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9691
+    },
+    "birth_day": {
+     "value": 18,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9691
+    },
+    "godparents": {
+     "value": "Иванъ Бидимасъ съ Маріянаю Антона рюдел я супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9987
+    },
+    "birth_date": {
+     "value": "1899-12-18",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9691
+    },
+    "maiden_name": {
+     "value": "Забелу овны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9897
+    },
+    "family_surname": {
+     "value": "Сибертасовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9915
+    },
+    "village": {
+     "value": "Сирана",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9824
+    },
+    "godfather": {
+     "value": "Иванъ Бидимасъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9978
+    },
+    "godmother": {
+     "value": "Маріянаю",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9971
+    },
+    "godmother_status": {
+     "value": "Антона рюдел я супругою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9508
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девя ность девятаго года Докал8 девятьнадцатаго двя въ Ретовскомъ Р.К. при ходскомъ Костелѣ мѣстнымъ викарнымъ Кс. Урбайтисомъ окре щенъ младенецъ име емъ Маріяна со всѣ ми обрядами таинства",
+    "parents": "Дворянъ Петра и Ро зами урожд: Забелу овны Сибертасовъ зак: суп: дочь роди вшаяся 18 Декабря 1899 года въ доль Сирана Ретовс каго прихода.",
+    "godparents": "Воспріемни ками были: Иванъ Бидимасъ съ Маріянаю Антона рюдел я супругою."
+   }
+  },
+  {
+   "row_id": "0010_R3",
+   "register_year": 1899,
+   "scan": 10,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0010_R3.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 20,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбвйти сомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9853
+    },
+    "child_name": {
+     "value": "88генія",
+     "source": "model",
+     "by": "both",
+     "conf": 0.99
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": "Жаранской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9995
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "father": {
+     "value": "Осика",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9957
+    },
+    "mother": {
+     "value": "Марины",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9919
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9503
+    },
+    "village": {
+     "value": "дикокретовскаго",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8568,
+     "alt": {
+      "value": "дикокретовскаго прихо супри",
+      "by": "rules"
+     }
+    },
+    "godparents": {
+     "value": "Францъ Келенстисъ съ Анною Осипа Клебы супругюю",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "maiden_name": {
+     "value": "Шлекстувцы",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9933
+    },
+    "family_surname": {
+     "value": "Моцкусовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9906
+    },
+    "godfather": {
+     "value": "Францъ Келенстисъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9972
+    },
+    "godmother": {
+     "value": "Анною",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9965
+    },
+    "godmother_status": {
+     "value": "Осипа Клебы супругюю",
+     "source": "model",
+     "by": "both",
+     "conf": 0.972
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9503
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяость девятаго года Дмкатя двадцатаго дня въ Ре товскомъ Р.К. приход скомъ Костелѣ мѣстымъ викарнымъ Кс. Урбвйти сомъ окрещенъ младе нецъ именемъ 88 ге нія со всѣми обрядами Таинства.",
+    "parents": "Крестьянъ Жаранской во кости Осика и Мари ны урожд: Шлекстувцы Моцкусовъ зад: суп: дочь родившаяся 109 Декабря 1899 года въ дер. дикокретовскаго прихо супри да.",
+    "godparents": "Воспріемни ками были Францъ Келенстисъ съ Анною Осипа Клебы супругюю."
+   }
+  },
+  {
+   "row_id": "0010_R4",
+   "register_year": 1899,
+   "scan": 10,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0010_R4.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 20,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урогйтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9835
+    },
+    "child_name": {
+     "value": "Семенъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9881
+    },
+    "estate": {
+     "value": "Кретьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9716
+    },
+    "birth_day": {
+     "value": 19,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9716
+    },
+    "village": {
+     "value": "Скрабллъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.993
+    },
+    "godparents": {
+     "value": "Таріянаю вфата давадцка пругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-20",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-19",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9716
+    },
+    "father": {
+     "value": "Іосифа",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9963
+    },
+    "mother": {
+     "value": "Маріякамины",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9789
+    },
+    "maiden_name": {
+     "value": "Келинувны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9936
+    },
+    "family_surname": {
+     "value": "Ввублисовъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9837
+    },
+    "godfather": {
+     "value": "Таріянаю вфата давадцка",
+     "source": "model",
+     "by": "both",
+     "conf": 0.71
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяносго девяаго года Де кабря двадцатаго дня въ Ретовскомъ Р.К. при ходскомъ Костелѣ мк нымъ викариымъ Кс. Урогйтисомъ окрещенъ младенецъ име немъ Семенъ совсѣ ми обрядами та инства.",
+    "parents": "Кретьянъ Лабардзевской волости Іосифа и Маріяками ны уровд: Келинувны Ввублисовъ закумите сынъ родившійся ъ 19 декабря 1899 года тоз въ дер. Скрабллъ Ретовскаго прихода.",
+    "godparents": "оспромнии ками были Таріянаю вфата давадцка пругою"
+   }
+  },
+  {
+   "row_id": "0011_L1",
+   "register_year": 1899,
+   "scan": 11,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0011_L1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 21,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "УрСаминсомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.983
+    },
+    "child_name": {
+     "value": "Станислава",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9985
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    },
+    "maiden_and_surname": {
+     "value": "зефиы уронди нстувны Микути совъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Іосифа",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9954
+    },
+    "mother": {
+     "value": "Іозефиы",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9854,
+     "alt": {
+      "value": "Іо",
+      "by": "rules"
+     }
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "godparents": {
+     "value": "Игнатій сипятъ съ Эльвпріею Ровайшовнаю девицею",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-21",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "maiden_name": {
+     "value": "нстувны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8091,
+     "alt": {
+      "value": "зефиы уронди нстувны Микути",
+      "by": "rules"
+     }
+    },
+    "family_surname": {
+     "value": "икути совъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.6127,
+     "alt": {
+      "value": "совъ",
+      "by": "rules"
+     }
+    },
+    "village": {
+     "value": "Пурвиги кая",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9675
+    },
+    "godfather": {
+     "value": "Игнатій сипятъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9872
+    },
+    "godmother": {
+     "value": "Эльвпріею Ровайшовнаю",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9832
+    },
+    "godmother_status": {
+     "value": "девицею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9991
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9571
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.9571
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девялост девятаго года Декабря двадцать перваго дня въ Ретовскомъ Р.К. при ходскомъ Костелѣ мѣст нымъ викарнымъ Кс. УрСаминсомъ окрещенче младенецъ именемъ Станислава со всѣми обрядами таинства.",
+    "parents": "Крестьянъ Лабардзевской волости Іосифа и Іо зефиы уронди нстувны Микути совъ зак: суп: доч родившаяся 190 Декабря 1877 года въ дер: Пурвиги кая Ретовскаго прихода.",
+    "godparents": "Воспріемни ками были Игнатій сипятъ съ Эльвпріею Ровайшовнаю девицею"
+   }
+  },
+  {
+   "row_id": "0011_L2",
+   "register_year": 1899,
+   "scan": 11,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0011_L2.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 23,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбайтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9797
+    },
+    "child_name": {
+     "value": "раннъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9941
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Андреевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9991
+    },
+    "maiden_and_surname": {
+     "value": "Сурплувны Агимунтовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Августина",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9957
+    },
+    "mother": {
+     "value": "влены",
+     "source": "model",
+     "by": "both",
+     "conf": 0.997
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.955
+    },
+    "birth_day": {
+     "value": 22,
+     "source": "model",
+     "by": "both",
+     "conf": 0.955
+    },
+    "village": {
+     "value": "Сира вдзяхъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9865
+    },
+    "godparents": {
+     "value": "Доминикъ Гедвилло съ Емилею Павла Вайшкуса супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-23",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-22",
+     "source": "model",
+     "by": "both",
+     "conf": 0.955
+    },
+    "maiden_name": {
+     "value": "Сурплувны",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9879
+    },
+    "family_surname": {
+     "value": "Агимунтовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9836
+    },
+    "godfather": {
+     "value": "Доминикъ Гедвилло",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9977
+    },
+    "godmother": {
+     "value": "Емилею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9982
+    },
+    "godmother_status": {
+     "value": "Павла Вайшкуса супругою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9793
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяно сто девятаго года Дека бря двадцать третьяо дня въ Ретовскомъ Р.К. приходскомъ Костелѣ мѣстнымъ викарнымъ Кс Урбайтисомъ окре щенъ младенецъ име немъ раннъ со всѣми обрядами таинства.",
+    "parents": "Крестьянъ Андреевской волости Августина и влены урожд: Сурплувны Агимунтовъ зак: суп: сынъ роди вшійся 22 Декабря 1899 года въ дер. Сира вдзяхъ Ретовскаго прихода.",
+    "godparents": "Воспріемни ками были: Доминикъ Гедвилло съ Емилею Павла Вайшкуса супругою"
+   }
+  },
+  {
+   "row_id": "0011_L3",
+   "register_year": 1899,
+   "scan": 11,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0011_L3.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 25,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбайшисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9834
+    },
+    "child_name": {
+     "value": "Аннцета",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9973
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзовской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9991
+    },
+    "maiden_and_surname": {
+     "value": "Пукощувды Бендикасовъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Игнатія",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9967
+    },
+    "mother": {
+     "value": "Петронеліи",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9978
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9932
+    },
+    "birth_day": {
+     "value": 24,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9932
+    },
+    "godparents": {
+     "value": "Антонъ Гедговда съ Аннышкою Іосифа Иаря супругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-25",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-24",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9932
+    },
+    "maiden_name": {
+     "value": "Пукощувды",
+     "source": "model",
+     "by": "both",
+     "conf": 0.974
+    },
+    "family_surname": {
+     "value": "Бендикасовъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.957
+    },
+    "village": {
+     "value": "Стра нах",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9845
+    },
+    "godfather": {
+     "value": "Антонъ Гедговда",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9972
+    },
+    "godmother": {
+     "value": "Аннышкою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9952
+    },
+    "godmother_status": {
+     "value": "Іосифа Иаря супругою",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9611
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девя носто девятаго года До кабря двадцата пямаго дня въ Ретовскомъ Р. К. приходскомъ косте лѣ мѣстнымъ викарнымъ Кс. Урбайшисомъ окрещенъ младенецъ именемъ Аннцета со всѣми обрядами та инства.",
+    "parents": "Крестьянъ Лабардзовской волости Игнатія и Петронеліи урожд Пукощувды Бендикасовъ зак: суп: дочьродившаяся 24 Декабря 1899 го да въ дер: Стра нах Раетовскаго прихода.",
+    "godparents": "Воспріемни ками были Антонъ Гедговда съ Аннышкою Іосифа Иаря супругою - -"
+   }
+  },
+  {
+   "row_id": "0011_L4",
+   "register_year": 1899,
+   "scan": 11,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0011_L4.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 26,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Ур байтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.985
+    },
+    "child_name": {
+     "value": "Іосифъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9892
+    },
+    "estate": {
+     "value": "Дворянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "father": {
+     "value": "Адольфа",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9976
+    },
+    "mother": {
+     "value": "Маріи",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9983
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9637
+    },
+    "birth_day": {
+     "value": 23,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9637
+    },
+    "godparents": {
+     "value": "ддамъ брадьвскій всъ Саннела евою упругою",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-26",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-23",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9637
+    },
+    "maiden_name": {
+     "value": "Ку дрыковшы",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9866
+    },
+    "family_surname": {
+     "value": "Судовиней",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9915
+    },
+    "village": {
+     "value": "Имканцяхъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9913
+    },
+    "godfather": {
+     "value": "ддамъ брадьвскій",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9912,
+     "alt": {
+      "value": "ддамъ брадьвскій всъ",
+      "by": "rules"
+     }
+    },
+    "godmother": {
+     "value": "Саннела ево",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8397
+    },
+    "godmother_status": {
+     "value": "ю упругою",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.8877
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяносто девятаго года Декабр я двадцати шестаго дня въ Ретовскомъ Р.К. приход скомъ Костелѣ мѣстнымъ викарнымъ Кс. Ур байтисомъ окрещенъ младенецъ именемъ Іо сифъ со всѣми обря дами таинства.",
+    "parents": "Дворянъ Адольфа и Маріи урожд: Ку дрыковшы Судовиней зак-: пр: сынъ родившійся 23 Дека бря 1899 года въ дер: Имканцяхъ Ретовскаго приихода",
+    "godparents": "Воспріемни камми были ддамъ брадьвскій всъ Саннела евою упругою."
+   }
+  },
+  {
+   "row_id": "0011_R1",
+   "register_year": 1899,
+   "scan": 11,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0011_R1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 28,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Ро Урбайтисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9454
+    },
+    "child_name": {
+     "value": "Барбара",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9986
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "township": {
+     "value": "Жоранской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    },
+    "maiden_and_surname": {
+     "value": "тронеліи урожд:Ян сувны Бублевскихъ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "Адама",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9958
+    },
+    "mother": {
+     "value": "Петронеліи",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9768,
+     "alt": {
+      "value": "Пе",
+      "by": "rules"
+     }
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9597
+    },
+    "birth_day": {
+     "value": 2,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9597
+    },
+    "godparents": {
+     "value": "Викентій Бублевскій съ Емилею Бублевского дѣвицею",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-28",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-02",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9597
+    },
+    "maiden_name": {
+     "value": "Ян сувны",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9372,
+     "alt": {
+      "value": "тронеліи урожд:Ян сувны",
+      "by": "rules"
+     }
+    },
+    "family_surname": {
+     "value": "Бублевскихъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.918
+    },
+    "village": {
+     "value": "Росонтлавках",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9872
+    },
+    "godfather": {
+     "value": "Викентій Бублевскій",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9972
+    },
+    "godmother": {
+     "value": "Емилею Бублевского",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9844
+    },
+    "godmother_status": {
+     "value": "дѣвицею",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ д вяносто девятаго года Декабря двадцати весьмого дня въ Ре товскомъ Р.К. приход скомъ костелѣ мѣст нымъ Викарнымъ Ро Урбайтисомъ окре щенъ младенецъ име немъ Барбара со всѣми обрядами та инства.",
+    "parents": "Крестьянъ Жоранской волости Адама и Пе тронеліи урожд:Ян сувны Бублевскихъ зак: суп: дочьд родившаяся 2 Декабря 1899 года въ дер: Росонтлавках Ретовс каго прихода.",
+    "godparents": "Воспріемни ками были Викентій Бублевскій съ Емилею Бублевского дѣвицею"
+   }
+  },
+  {
+   "row_id": "0011_R2",
+   "register_year": 1899,
+   "scan": 11,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0011_R2.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": 29,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбайши сомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.985
+    },
+    "child_name": {
+     "value": "Антонъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.996
+    },
+    "estate": {
+     "value": "Крестьяии",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9987
+    },
+    "township": {
+     "value": "Лабардзо ской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9926
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "F",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9391
+    },
+    "birth_day": {
+     "value": 4,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9391
+    },
+    "village": {
+     "value": "Ветумахъ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9902,
+     "alt": {
+      "value": "тумахъ Ретовс каго",
+      "by": "rules"
+     }
+    },
+    "godparents": {
+     "value": "Антолъ Анковскій я съ Бабарою Адамовсичч дѣвица",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": "1899-12-29",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-04",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9391
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "mother": {
+     "value": "МаряяниГалувни",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9328
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "godfather": {
+     "value": "Антолъ Анковскій",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9968
+    },
+    "godmother": {
+     "value": "Бабарою Адамовсичч",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9847
+    },
+    "godmother_status": {
+     "value": "дѣвица",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9957
+    }
+   },
+   "text": {
+    "baptism": "ысяча восемьсотъ де вянесто девятаго года Декабря двадцать еватаго дня въ Ре товскомъ Р.К. прискомъ Костелѣ мѣстнымъ викар нымъ Кс. Урбайши сомъ окрещенъ мла денецъ именемъ Антонъ со всѣми обрядами таинства",
+    "parents": "Крестьяии Лабардзо ской волости Ма ряяни Галувни незаконнорожденная дочь родивша ся2 4 Декабря 1899 года въ дер: Ветумахъ Ретовс каго прихода.",
+    "godparents": "Воспріемни ками были: Антолъ Анковскій я съ Бабарою Адамовсичч дѣвица"
+   }
+  },
+  {
+   "row_id": "0011_R3",
+   "register_year": 1899,
+   "scan": 11,
+   "page": "R",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0011_R3.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": 12,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "priest": {
+     "value": "Урбан тисомъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9841
+    },
+    "child_name": {
+     "value": "Іосинъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9971
+    },
+    "estate": {
+     "value": "Крестьянъ",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9998
+    },
+    "township": {
+     "value": "Лабардзевской",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9993
+    },
+    "maiden_and_surname": {
+     "value": "Іани трожд: Делиту тусла вни Люшкусовъ съ",
+     "source": "model",
+     "by": "rules"
+    },
+    "father": {
+     "value": "КамІосифа",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9609
+    },
+    "mother": {
+     "value": "Анны",
+     "source": "model",
+     "by": "rules",
+     "conf": 0.7643,
+     "alt": {
+      "value": "АнныІани",
+      "by": "tagger",
+      "conf": 0.7643
+     }
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": 12,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9513
+    },
+    "birth_day": {
+     "value": 30,
+     "source": "model",
+     "by": "both",
+     "conf": 0.9513
+    },
+    "village": {
+     "value": "ирана",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9675,
+     "alt": {
+      "value": "овскаго",
+      "by": "rules"
+     }
+    },
+    "godparents": {
+     "value": "Анною Ченкартаса супризаюои",
+     "source": "model",
+     "by": "rules"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "rules",
+     "conf": 0.9999
+    },
+    "birth_date": {
+     "value": "1899-12-30",
+     "source": "model",
+     "by": "both",
+     "conf": 0.9513
+    },
+    "maiden_name": {
+     "value": "Делиту тусла вни",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.9683,
+     "alt": {
+      "value": "Іани трожд: Делиту тусла вни Люшкусовъ",
+      "by": "rules"
+     }
+    },
+    "family_surname": {
+     "value": "Люшкусовъ съ",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.6762,
+     "alt": {
+      "value": "съ",
+      "by": "rules"
+     }
+    },
+    "godfather": {
+     "value": "Анною Ченкартаса",
+     "source": "model",
+     "by": "tagger",
+     "conf": 0.889,
+     "alt": {
+      "value": "Анною Ченкартаса супризаюои",
+      "by": "rules"
+     }
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.4964,
+     "alt": {
+      "value": "изаюо",
+      "by": "tagger",
+      "conf": 0.4964
+     }
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.4287,
+     "alt": {
+      "value": "супр",
+      "by": "tagger",
+      "conf": 0.4287
+     }
+    }
+   },
+   "text": {
+    "baptism": "Тысяча восемьсотъ девяносто девятаго го да Декабря трими течя дсаваго дня въ Ретовскомъ Р. Ко приходскомъ Кос телъ мѣстнымъ въ нымъ Кс. Урбан тисомъ окрещенъ младенецъ именемъ Іосинъ со всѣми обря дами таинства -",
+    "parents": "Крестьянъ Лабардзевской волости Кам Іосифа и Анны Іани трожд: Делиту тусла вни Люшкусовъ съ зак: сул: сынъ Шаис родившійся 30 Декабря 1899 года въ дер: ирана Ревновскаго прихода.",
+    "godparents": "Воспрімни ибыли Анною Ченкартаса супризаюои"
+   }
+  },
+  {
+   "row_id": "0012_L1",
+   "register_year": 1899,
+   "scan": 12,
+   "page": "L",
+   "expected_entry_no": null,
+   "hand_group": "unknown",
+   "split": "train",
+   "image": "data/rietavas-1828-1-15/processed/rows/0012_L1.jpg",
+   "split_from": null,
+   "heading": null,
+   "heading_month": null,
+   "fields": {
+    "baptism_month": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "priest": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.6613,
+     "alt": {
+      "value": "Реестръ",
+      "by": "tagger",
+      "conf": 0.6613
+     }
+    },
+    "child_name": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "estate": {
+     "value": "за",
+     "source": "model",
+     "by": "rules"
+    },
+    "township": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.3362,
+     "alt": {
+      "value": "Войткусо",
+      "by": "tagger",
+      "conf": 0.3362
+     }
+    },
+    "maiden_and_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "sex": {
+     "value": "M",
+     "source": "model",
+     "by": "rules"
+    },
+    "birth_month": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.5098
+    },
+    "village": {
+     "value": "чевъ Анна 273",
+     "source": "model",
+     "by": "rules",
+     "conf": 0.7583,
+     "alt": {
+      "value": "Домбровскихъ",
+      "by": "tagger",
+      "conf": 0.7583
+     }
+    },
+    "godparents": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_date": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "father": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.4846,
+     "alt": {
+      "value": "Гедвиловъ",
+      "by": "tagger",
+      "conf": 0.4846
+     }
+    },
+    "mother": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.4409,
+     "alt": {
+      "value": "невскихъ",
+      "by": "tagger",
+      "conf": 0.4409
+     }
+    },
+    "maiden_name": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.5771,
+     "alt": {
+      "value": "Гальдикасовъ",
+      "by": "tagger",
+      "conf": 0.5771
+     }
+    },
+    "family_surname": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.4221,
+     "alt": {
+      "value": "Вит",
+      "by": "tagger",
+      "conf": 0.4221
+     }
+    },
+    "godfather": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.4512,
+     "alt": {
+      "value": "ра сненъ",
+      "by": "tagger",
+      "conf": 0.4512
+     }
+    },
+    "godmother": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.6005,
+     "alt": {
+      "value": "обара толодъ",
+      "by": "tagger",
+      "conf": 0.6005
+     }
+    },
+    "godmother_status": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "baptism_day": {
+     "value": null,
+     "source": "model",
+     "by": "none"
+    },
+    "birth_day": {
+     "value": null,
+     "source": "model",
+     "by": "none",
+     "conf": 0.5098
+    }
+   },
+   "text": {
+    "baptism": "Реестръ исовъ Францъ. вскихъ Казимиръ. овъ Адамъ. товъ Барбара товъ Казимиръ. товъ Іоаннъ ичевъ Жерезія римасовъ Анна ловъ Іосифъ. дв. Казимиръ говъ Казимиръ. ъ Брониславъ ихъ Врадиславъ шеовъ Домицелія ихъ Юстинъ. имовъ Анна ндовъ Аеонъ. говъ Бронислава ъ Аодамъ. довъ Михаилъ. рутисовъ Паулина вскихъ Петронелія ъ Антонъ. совъ Машеръ. овъ Констаншинъ шсовной Владиславъ. шовъ Маріяна овной Констанція овъ Казимиръ овъ Петръ ковъ Іозефиіа вичевъ Аитонъ. тримаго въ Анна ариовъ Іозефомъ шиковъ Августинъ говъ Михалъ овъ Адамъ. вскихъ Маріяна рисовъ Павелъ. шсовъ Станислава лисовъ Ремелъ шкамъ Аннцста левскихъ Парбера съ донимъ вичею Анна говъ Іосуфъ насовъ Казимиръ. ичевъ Сиефонъ. ловскихъ Винторъ сиговъ Петръ. исовъ Прулина ловъ Машеутъ овскихъ Константицъ овскихъ Казимиръ. овскихъ Константинъ 66тія шеовъ Станислава шисовъ Францъ. шасовъ Анна кихъ Антонъ. Викентій евъ Станислава Францъ. въ Маріяна овъ Эднаждъ овной Всвѣлія Имашій18 ловскихъ Іосифъ овъ Іосифъ. ъ Домицелія исовъ Барбера въ Іосифъ двнивъ Франц. съ Маріана въ Пеакадія вшчевъ Еылія цеовъ Петронелія киговъ Барбара ловъ Канстаниимъ скихъ Іосифъ. говъ Петръ с3 аріяна Михайзіяца дааниулавъ. невъ Мабрна Мпріяна въ Ста говъ Пелека говъ Аннаицъ кихъ Педеменія дельмъговъ Адамъ. исовъ Павелъ. шсовъ Антонъ. исовъ Иванъ. въ Іосифъ. въ Францъ. нихъ дерониенъ. скихъ Іоаннъ. вичесни Констанція новъ Павелъ. уеовъ Барбара ловъ: Валерія часовъ Іесифъ. имирисовъ Анна ловъ Маріяна. мисовъ Инанонте гею да и",
+    "parents": "за 1899 гий Годъ 24 Витаусовъ По 41. Венцкисовъ Анн 11. Велловиковъ Прон 67. Винтевскихъ Іо 96. Виктосовъ Мар 100. Вазнелисовъ Ани 103. Витневскихъ Вд 135. Валонусовъ Пон 165 Вецисовъ Ма 16. Венцкусовъ По 176. Вайшноровъ Бар 179. Вецкусовъ Авг 209 Вапрусовъ Каси 213 Венцкусовъ Кази 230. Вишкусовъ Ім231. Венцкусовъ Варба 257. Вайсувши Барбар 259 Впрнеинтовъ Р.- 291. Войткусовъ Фер Григаговъ Влади ріоговъ Стани 23. Гальдикасовъ Со 34. Грецісовъ Бар вк. Гедеиитовъ м 89 Генутисовъ И=я 97. Грецісовъ Бар 101 Грядівсовъ Ма 142 Гедвиловъ Мар 14 Рвудетовъ Пацл 81 Грауслкедъ 208. Граманасовъ С 212. Гальдикасовъ Ро 238. Гревисовъ Юоліви 241 Радейкисовъ И 247 Гедвниловъ Пе 246. Грауслисовъ Си 285 Гринцевичей Іонс 307 Галувли: Антонъ 104 Дуилисовъ Баро 12. Дромонтомъ са188. Дромонтовъ Іос 201. Даргисовъ Лю 242. Домбровскихъ Р 43. Димисовъ Бе 13 Езерской Ра 232. Гентисовъ Вок 287. Геуктисовъ Фе д: Суайловъ Фон 10. Страукаговъ Пау 27. Скраблисовъ Роч 28. Стонкусовъ Еи 42. Скрадисовъ Дос 13. Стонкевичевъ А 51. Стонисовъ Петр 61. Саударговъ Та 64. слагурисовъ .п 6ъ. Соболевскихъ Р 71. Стонкусовъ Бу 84. Симантисовъ Сн 189 Содецкихъ Кдзи 111. Станчевны Разеф 115. Саударговъ Кг 33. Страукасо въ 148. Слефановилъ 61. Строжедовсиъ 167 Саударговъ Ма 84. Сгударговъ Бар 186. Сурилисовъ А с. Сапониковъа с3.Стонисовъ Аи.он с. Суонкусовъ Маги К23 Слефановтей 235.остовскихъ 274. дритовшей Це 275. имайтисовъ 280. Сунгайловъ в. 5. Саубаргов 289. Сауборга въ Іо5. Судовшей 25.Томатвскихъ 32. Форантовъ Ве 1с. Тубуншехъ Маи 192. Пиловиковъ Ре . Тамашевскивъ Р219. Тубушисавъ Рес. Дтрекихъ Мар 2с. Немошевскихъ сзи 298 Тупкуговъ Рея 23 4. Антаутисохъ 262. Толисовъ итаи 222 Цтогатиъ Фойне та 0. Шальимприсовъ 164. Шилиисовъ Доми 25К. Шлевиискихъ Маріян 294. Шлявхасовъ Маріли 175. Эйтунгисовъ Викен . Юрынисовъ Анн Буисовъ Павелъ Тк. Гецисовъ Иванъ. 202. Юревнчевъ Анна 273. Юрнисовъ Т. 13. ІЮцисовъ Пе 178 Яковичевъ Санели 2ог. Япушевскихъ Ан 290. Авлисовъ Кази -",
+    "godparents": "елъ славъ сифъ ріяма а резиниріяна велъ абара сненъ. пръ деннотвъ ченъ оа а да цанцъ лавъ ловъ дася арапрняна ары дьяна яна шынія совика аи пронелія канъ. тія грасяца зикъ муенелъ обара толодъ. бера ренцъ нунать стя фв нихъссойдря аря омнія ся к та. да на я е цея Симндемъ къ мат од цюся юня одя якъцси"
+   }
+  }
+ ]
+}

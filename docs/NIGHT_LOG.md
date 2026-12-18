@@ -1094,3 +1094,202 @@ Anna: "can you fix 4, and please do all 1-3 (perhaps check the township name)".
   "włościanin / włościanie" for one drafted word. English faults noticed by the reviewers are listed
   per book under `english_faults` (76 items), not acted on.
 - Six reading pages and the library rebuilt after the fixes; tests 50 OK.
+- **Polish surname flags (9 Dec, evening).** `pipeline/pl_surname_check.py` (changes nothing; writes
+  `processed/translations/pl_surname_flags.json`) flags an entry when its `surname_pl` is rare and within
+  one or two letters of a surname frequent in the book, or is not the family surname of the English
+  sentence after transliteration. Flagged: 1886–90 701 of 1,702; 1896–1902 905 of 2,599; 1902–07 311 of
+  2,028 (1,917 in all). Tested on the ten surname faults the reviewers found: six flagged, four missed
+  (the misses are families whose English is equally misread, or two entries of one couple under two
+  names). Some flags are false (women's -owna forms, bracketed letters). No agents run yet; no fixes.
+
+## 12 December 2026, night: Codex as a reader (Anna: use the Codex allowance before it resets; 5–10 at a time, until the limit)
+
+- **Alsėdžiai looked up (9 Dec, nothing downloaded).** epaveldas has 89 "Alsėdžių RKB" and 75 "Alsėdžių
+  dekanato" records, all catalogue stubs without scans (one placeholder image each; the two tested answer
+  404). No parish birth register of 1849–1915 is catalogued; the deanery's consistory copies of births
+  exist for 1863, 1864, 1875, 1877, 1881, 1905, 1911 (LVIA 669/1). Genmetrika has volunteer photographs:
+  parish 1854–55, 1856, 1857–58 (mixed, incomplete), deanery births 1898 and 1899 (web gallery 1200×800
+  per spread), deanery 1914 and 1915 as DjVu (about 100 MB each).
+- **Reading test** (`codex exec`, gpt-6.2-astra, reasoning high; one entry per session: the row image and
+  its line crops, no draft shown, one text per line id). Ten validation rows of five books, 147 lines that
+  carry an image_checked label: Codex differs from the label by 0.4–3.4% of characters per row (one row of
+  7 lines 8.0%), about 2% pooled; most differences are line-end hyphens, dashes and capitals, some are
+  formula words written out by habit (Костелъ for Костелѣ, именемъ for именами) and two are names. The
+  labels are single Opus readings, so this is agreement between two readers. About 450k input tokens
+  (nearly all cached) and 5k output per entry, 3–5 minutes.
+- **New scripts:** `pipeline/codex_read_tasks.py` (one task folder per entry, copies only, test-split rows
+  never written), `pipeline/codex_pool.py` (runs a queue N at a time, restartable, stops on the usage
+  limit), `pipeline/codex_read_collect.py` (readings → a label round per book in the form
+  `merge_single_reading.py` takes; narrow columns and margin to side.json). Task folders and the queue:
+  `/mnt/nvme1TB/anna/samogitia-codex/` (not in the repository).
+- **Queue started 01:52**, eight sessions at a time, two more from 02:07: (1) 139 entries spread evenly
+  through the seven Rietavas books that have no labels (20 each); (2) the 1,866 entries of Plungė 1886–90,
+  1896–1902 and 1902–07 whose Polish surname is flagged (pl_surname_flags.json; 9 test-split rows and the
+  split "b" rows left out).
+- **Usage limit reached at 02:12**, twenty minutes after the start ("try again at Dec 18th, 2026 11:26 PM").
+  Read by then: 46 entries (42 of the Rietavas label entries, 5–7 per book, and 4 flagged Plungė
+  1896–1902 entries), 1,124 lines, 700 marked sure; with the test about 28M input tokens (26M cached) and
+  0.26M output for 56 entries. Written to each book's `training/labels/round_codex_2026-12-12/`
+  (all_results.json, side.json, usage.json); **not merged** into annotations.json. The recognizer drafts
+  differ from the lines Codex is sure of by 5% (1828/1/2, 1828/1/12), 9% (1828/1/3), 13% (1828/1/8) and
+  17–20% (1828/1/6, 10, 15) of characters: the first measure of draft quality for these books.
+  The queue keeps its place (1,959 entries waiting): after a reset,
+  `nohup python3 -I pipeline/codex_pool.py /mnt/nvme1TB/anna/samogitia-codex/queue.txt -n 8 &`.
+
+## 17 December 2026, 16:20–20:00 (Anna: Codex and many Opus agents until the Claude limit resets at 20:00; "be ambitious")
+
+- **Codex:** answered a test at 16:21, queue restarted with ten sessions, read 5 more entries and hit the
+  usage limit again at 16:23 (8 tasks refused). 51 entries read in all; collected again into
+  `round_codex_2026-12-12` and **merged** into annotations.json of the seven Rietavas books
+  (`merge_single_reading.py`, reviewer "codex gpt-6.2-astra, single blind reading"): 712 image_checked lines.
+- **25 downloaded books sent through run_book.sh** (crnn-ru-v5, field tagger, four at a time; logs in
+  /mnt/nvme1TB/anna/samogitia-runs/): Salantai 1517/1/2, 3, 4, 5, 11, 12, 15, 17; Kartena 1513/1/4, 6, 7;
+  Plateliai 1661/1/5, 7, 8; Kantaučiai 1825/1/13, 16, 19, 20, 23; Telšiai 1480/1/3, 5, 8, 46, 50, 56. Their
+  `processed`, `training` and `rows` folders are symlinks to /mnt/nvme1TB/anna/samogitia-data/<book>/ (the
+  system drive has 34 GB left). `segment_lines.py`: a line whose band is squeezed to nothing between its
+  neighbours is skipped (1517/1/5 stopped on "cannot write empty image").
+- **Opus reading round on the seven unlabelled Rietavas books** (`training/labels/round_2026-12-17/`, 54
+  readers, 141 entries: 24 each of 1828/1/6, 8, 10, 15 and 15 each of 1828/1/2, 3, 12; blind, single reader,
+  instructions adapted from the round of 8 December).
+- **Flagged Plungė entries read by Opus** from the task folders made for Codex
+  (/mnt/nvme1TB/anna/samogitia-codex/read/, order in opus_order.json: the three books interleaved); first
+  tranche 40 readers x 5 entries.
+- **Rietavas 1828/1/2 (1855–1860) sent for translation** from the crnn-ru-v5 draft (Codex-sure lines differ
+  from it by 4.7%): 1,277 entries, 37 chunks of 35, 19 Opus translators, EN + LT + PL in one pass
+  (`processed/translations/round_2026-12-17/`). Priests named in the instructions from single readings:
+  Fortunat Petrowicz, vicar Fedorowicz, Alb. Szadzewicz [?].
+- **Rietavas reading round back** (54 Opus readers, 4.58M tokens, 13 minutes): 3,947 lines, 1,866 marked
+  image_checked, 1,869 draft, 212 rejected. Merged into the seven books' annotations.json (reviewer "claude
+  opus, single blind reading 2026-12-17"; 33 lines of 1828/1/6 that Codex had already read were left as
+  Codex read them, the Opus readings of those are in `all_results_with_codex_overlap.json`).
+- **crnn-ru-v7** trained (same recipe as v5/v6, 30 epochs, the seven newly labelled Rietavas books x2,
+  1828/1/7 x3, Salantai x3): /mnt/ssd240gb/anna/samogitia-htr/models/crnn-ru-v7. Scores on the test lines
+  follow the redrafts. The first training attempt ran out of GPU memory beside four book drafts; run_book.sh
+  and redraft_book.sh now take a lock (`GPU_LOCK`, default /tmp/samogitia-gpu.lock) so that one recognizer
+  run uses the GPU at a time. The four Salantai drafts then in flight (1517/1/2, 3, 4, 11) were stopped; their
+  line crops are kept and they are redrafted at the end of the queue (newbooks2.txt).
+- **Load:** at 17:07 the load average was 71 (three redrafts, four layouts and the agents' own image work);
+  the new-book jobs were paused (SIGSTOP; pids in samogitia-runs/paused.pids) until the Rietavas redrafts end.
+- **Flagged Plungė entries, first tranche back** (40 readers, 200 entries, 4.47M tokens, 14 minutes); second
+  tranche of 600 entries with 120 readers started 16:40.
+- **Rietavas 1828/1/2 translated** (19 translators, 5.85M tokens, 41 minutes): 1,277 of 1,277 entries, EN +
+  LT + PL, no Cyrillic, merged with the new `pipeline/merge_round3.py` into
+  `translations_v5_rietavas2.json`. The priests are written many ways (Fedorowicz about 320; one man as
+  Boretejko / Borstejg / Boreteis / Buretejko about 250; Stabrowski about 200; Majewski / Maewski about 95;
+  Szadzewicz about 110; Nugarewicz about 65; Petrowicz about 45; Gerubowicz / Perubowicz about 27), and
+  "Алб." in my instructions is probably "Алт." (altarist), not a given name: an Opus agent is reading the
+  priests on the page (samogitia-runs/clergy2/) before one form each is put through the file.
+- **1828/1/10 redrafted with v7 and sent for translation** (1,385 entries, 40 chunks, 20 translators).
+- **crnn-ru-v7 against crnn-ru-v5 on the test lines of the seven books** (single-reader labels, test split,
+  never trained on; character error, lines): 1828/1/2 12.7% -> 5.7% (49); 1828/1/3 6.3 -> 2.5 (5);
+  1828/1/6 17.1 -> 1.2 (9); 1828/1/8 7.0 -> 3.6 (44); 1828/1/10 11.4 -> 4.9 (32); 1828/1/12 31.2 -> 11.1 (39);
+  1828/1/15 7.8 -> 4.7 (33). Not yet scored on the Plungė and Salantai test lines. All seven books redrafted
+  with v7 (redraft_book.sh, tagger on, 17:09–17:25); 1828/1/3 now files its entries under 1863–1870.
+- **Six Rietavas books sent for translation from the v7 drafts** (EN + LT + PL, chunks of 35, two per
+  translator, `processed/translations/round_2026-12-17/`, instructions per book with the priests seen by the
+  readers): 1828/1/10 1,385 entries (17:10), 1828/1/6 1,566 (17:13), 1828/1/15 1,782 (17:13), 1828/1/8 1,273
+  (17:14), 1828/1/3 1,706 (17:22), 1828/1/12 1,963 (17:25): 9,675 entries, 142 translators.
+- **Priests of 1828/1/2 settled on the page** (one Opus agent, 205k tokens; samogitia-runs/clergy2/clergy.md,
+  replacements.json): "Аль." is Альтаристомъ, never a given name; fixed forms Fedorowicz (Justyn), Majewski,
+  Nugarewicz (Wincenty), Fortunat Petrowicz, Gerubowicz (Michał, parish priest; the "parish priest Petrowicz"
+  of 1859–60 is he), Szadzewicz (Franciszek), Stabrowski (Zygmunt), Boretejko [?] (Adam), Srebalowicz,
+  Lewanowicz. 2,422 replacements applied to baptism_* and godparents_* of translations_v5_rietavas2.json
+  (before: translations_v5_rietavas2.before_clergy-2026-12-17.json).
+- **Flagged Plungė entries:** second tranche back (120 readers, 600 entries, 13.3M tokens, 40 minutes); the
+  last 1,062 entries started 17:20 (213 readers). **Correction round** on the 804 entries read so far
+  (`pipeline/pagefix_chunks.py`, docs/PAGEFIX_INSTRUCTIONS.md, `round_pagefix_2026-12-17/` in each book: the
+  finished translation beside the page reading, 14 Opus correctors, out files not merged yet).
+- New-book jobs resumed at 17:25 (load 7).
+- **First corrections merged** (15 correctors, 5.53M tokens, 22 minutes; `pipeline/merge_pagefix.py`, each
+  entry keeps `page_revision` with the page surname, the notes of what changed and the replaced values;
+  before: `translations_*.before_pagefix-round_pagefix_2026-12-17.json`): 1896–1902 257 entries changed, 14
+  left alone (rows holding two entries), Polish family surname changed in 224 (178 now sure on the page);
+  1902–1907 265 / 2 / 209 (144); 1886–1890 262 / 4 / 223 (108). Correctors' recurring remarks: the Polish
+  round had often formed the surname from the garbled draft where English and Lithuanian were right; "No. N"
+  in some baptism sentences is the baptism day from the narrow column; Гаспаръ drafted as Іосифъ; the vicar
+  of 1896–1902 in several English forms (Kirmin / Kirtin / Kirshin). Second tranche (346 entries) started 17:44.
+- Reading round started on the first two newly drafted Salantai books, 1517/1/12 (1898–1902, 1,445 entries
+  drafted) and 1517/1/5 (1876–1893, 1,234): 12 readers, 30 entries.
+- **Rietavas translations back and merged** (`merge_round3.py`, no Cyrillic, nothing missing unless said):
+  1828/1/10 1,385 entries (20 translators, 6.12M tokens, 37 min) -> translations_v7_rietavas10.json;
+  1828/1/15 1,782 (26, 8.03M, 42 min) -> translations_v7_rietavas15.json; 1828/1/6 1,566 (23, 7.12M, 43 min)
+  -> translations_v7_rietavas6.json; 1828/1/8 1,273 (19, 5.93M, 52 min) -> translations_v7_rietavas8.json;
+  1828/1/3 1,706 (25, 7.94M, 44 min) -> translations_v7_rietavas3.json; 1828/1/12 1,928 of 1,963 ->
+  translations_v7_rietavas12.json (**chunk 056, 35 entries, has no output:** the usage limit).
+  1828/1/8: 39 rows hold three entries run together (the first row of right-hand pages; "STILL TWO ENTRIES"
+  in issues): a layout fault to fix before a re-read.
+- **Weekly Claude limit reached about 18:10** (agents ended with "You've hit your weekly limit · resets 8pm").
+  Cut off: the last chunk of 1828/1/12; the retranslation of 1828/1/2 from the v7 draft (34 of 37 chunks;
+  merged apart as translations_v7_rietavas2.partial.json, 1,172 entries, one Polish sentence with Cyrillic in
+  0142_R4; the reading page still uses the complete v5 file); the last tranche of flagged Plungė readings
+  (1,550 of 1,866 read); the third correction tranche (chunks 17–22 of 1896–1902 and 16–21 of 1886–1890
+  have no output; one stray out file merged); 9 of 30 reader batches on the new books; the clergy agents for
+  1828/1/15 and 1828/1/3 (stopped part-way; samogitia-runs/clergy15 holds an unfinished replacements.json,
+  NOT applied).
+- **Priests of 1828/1/6 settled on the page** (one Opus agent, 255k tokens; samogitia-runs/clergy6/): the
+  vicar is Гедвило / Гедвилло -> Aleksander Giedwiłło without [?]; the altarist of 1871 is Aleksander
+  Lenarski (not Czenarski); Feliks Kontrym; Paszkiewicz's given name is Іосифъ wherever written.
+  `pipeline/apply_clergy.py` (new): 134 rules, 1,264 occurrences, 413 entries changed.
+- **Corrections merged so far:** 1,118 flagged Plungė entries changed against the page readings (1896–1902
+  400, 1902–1907 304 — that book's 306 flagged entries are all done — 1886–1890 414); Polish family surname
+  changed in 933.
+- **New-book readings merged as far as they came** (21 of 30 batches): Salantai 1517/1/12 76 checked lines of
+  225, 1517/1/17 71 of 261, Kartena 1513/1/4 131 of 279; **1517/1/5 1 of 155 with 54 crops rejected and
+  1517/1/15 25 of 272 with 175 rejected: the line cropping of those two books is wrong** and needs work
+  before any more labels. `merge_single_reading.py` no longer follows symlinks when it checks that a round
+  lies inside its book (the new books' training folders are on /mnt/nvme1TB).
+- **All 25 downloaded books drafted** (run_book.sh; the later ones with crnn-ru-v7). Entries and share with a
+  parsed baptism date / child / village / priest: Kantaučiai 1825/1/16 977 (75/96/92/96), 1/20 1,425
+  (79/98/88/99), 1/23 1,141 (92/98/96/99); Plateliai 1661/1/5 1,142 (75/95/95/95), 1/7 1,463 (70/93/94/94),
+  1/8 1,503 (49/89/91/91); Salantai 1517/1/2 1,952 (75/92/90/92), 1/3 1,454 (78/96/93/90), 1/4 1,383
+  (86/98/95/96), 1/11 924 (58/90/90/85), 1/12 1,445 (55/87/87/91, v5), 1/15 1,322 (35/77/78/77, v5), 1/17
+  1,208 (39/81/85/84, v5), 1/5 1,234 (36/80/83/73, v5); Kartena 1513/1/4 1,794 (49/83/81/81, v5), 1/6 658
+  (41/87/89/84, v5: rows merged), 1/7 376 (19/75/70/59). **Not usable as drafted:** Telšiai 1480/1/3, 5, 8,
+  46, 50, 56 (single-page scans: dates parsed in 0–4% of rows), Kantaučiai 1825/1/13 (75 rows) and 1/19 (368
+  rows, 5%). The year ranges printed by infer_years are unchecked for all of these.
+- **Reading pages built locally** (site/, served on :8751, not committed, not on the public site) for all
+  eight Rietavas books: rietavas-1855-1860 (1,291 entries placed, v5 draft and translation), 1863-1870
+  (1,708), 1870-1877 (1,566), 1882-1887 (1,276), 1887-1892 (1,393), 1892-1899 (1,963; 35 entries without a
+  translation), 1899-1905 (1,781); 1877-1882 as before. Checked: data.js and page images are served; one
+  headless Firefox screenshot of 1887-1892 (caught mid page-turn). Tests: 50 OK (unittest).
+- Opus use of the afternoon: about 72M tokens in the workflows and agents that reported a total; the runs the
+  limit cut off (1828/1/12, the 1828/1/2 retranslation, the last readings and corrections, the new-book
+  readers, two clergy agents) reported none. System drive 19 GB free
+  (~/.claude/projects/-home-anna-projects-samogitia-parishes is 16 GB of agent transcripts).
+- **After the reset (20:00): the cut-off workflows resumed by themselves** (they retry refused agents) and
+  ran on the new week's allowance without a decision from Anna. By 20:22: flagged Plungė readings 1,864 of
+  1,866 (314 entries read after the reset); the third correction tranche finished (7 correctors, 3.2M tokens
+  in all) and is merged: **1,471 flagged entries corrected, Polish family surname changed in 1,232**
+  (1896–1902 579 entries, 1902–1907 304, 1886–1890 588). Still open then: one chunk of 1828/1/12, one of the
+  1828/1/2 retranslation, 9 reader batches, and about 390 read entries not yet cut into correction chunks.
+- **1828/1/2 retranslated from the v7 draft** (19 translators, 5.83M tokens, finished after the reset): 1,277
+  of 1,277 entries -> translations_v7_rietavas2.json, with the settled clergy in the instructions (Fedorowicz
+  325, Boretejko [?] 244, Stabrowski 204, Szadzewicz 135, Majewski 97, Nugarewicz 81, Gerubowicz 44, Petrowicz
+  29: one form each without a replacement pass). The reading page rietavas-1855-1860 now shows the v7 draft
+  and this translation; translations_v5_rietavas2.json is kept beside it.
+- **Flagged Plungė readings finished** (third tranche: 213 readers, 24.56M tokens, part before and part after
+  the reset): readings.json in all 1,866 task folders (Codex 4, Opus the rest). Not yet collected into label
+  rounds for the three Plungė books (codex_read_collect.py would do it).
+- **1828/1/12 complete** (29 translators, 9.25M tokens; chunk 056 came back after the reset): 1,963 of 1,963
+  entries in translations_v7_rietavas12.json, reading page rebuilt. Many entries of this book are drafted
+  from badly cut columns and are marked "HALF COLUMN" in issues (247 of the 1,963 begin their note that way; translators of some chunks put it later, so the true number is higher); the book needs
+  its layout redone before those entries can be read. Zowkiewicz is written "Настоятелемъ Кс. Каноникомъ"
+  here (parish priest and canon).
+- **New-book reader workflows ended** (2.53M tokens in all): 21 of 30 batches returned and are merged; 9
+  failed after the reset with "Login reached its time limit" (1517/1/12 train-1 and test-1; 1517/1/5 train-1,
+  2, 3; 1517/1/15 train-1; 1517/1/17 train-1; Kartena 1513/1/4 train-2 and validation-1). Readers' findings on
+  the crops: (1) **printed column-heading rows are cut as entries** in 1517/1/12 and 1517/1/15 (0102_R1,
+  0157_L1, 0190_L1, 0148_L1, 0253_L1: their "image_checked" lines are print, not handwriting, and should
+  come out of the training lines); (2) **1517/1/15 right-hand pages: the column windows sit about half a
+  column too far right**, so each crop holds the tail of one column and the start of the next; (3) some
+  1517/1/12 entries start partway through (first lines filed with the row above). No agent or workflow is
+  running after 20:40.
+- Correction to the entry above: the nine "failed" reader batches had written their result files before the
+  login error; all 30 batches (1,875 lines) are in and merged. Checked lines: 1517/1/12 105 of 355, 1517/1/5
+  32 of 441 (192 crops rejected), 1517/1/15 29 of 364 (240 rejected), 1517/1/17 95 of 318, Kartena 1513/1/4
+  191 of 397. The printed-heading "checked" lines are still among them.
+- **Stopped here at Anna's word (about 20:45), the new week's allowance being in use.** Nothing is running.
+  Not started: corrections for the last 355 read Plungė entries (272 of 1896–1902, 83 of 1886–1890); the two
+  clergy agents for 1828/1/3 and 1828/1/15 (stopped part-way, nothing applied); collecting the 1,862 Opus
+  readings of flagged Plungė entries into label rounds; crnn-ru-v8; translating any new parish. Nothing
+  committed or pushed today.

@@ -16,6 +16,7 @@ rejected crop. One reader, so independent_verification is false. Existing ids ar
 with --replace.
 """
 import argparse
+import os
 import json
 import sys
 from collections import Counter
@@ -63,11 +64,13 @@ def main():
     ap.add_argument('--replace', action='store_true')
     ap.add_argument('--dry-run', action='store_true')
     args = ap.parse_args()
-    book = (args.book if args.book.is_absolute() else ROOT / args.book).resolve()
-    rnd = (args.round if args.round.is_absolute() else ROOT / args.round).resolve()
+    # paths are made absolute without following symlinks: a new book's training folder may live on another drive
+    book = Path(os.path.abspath(args.book if args.book.is_absolute() else ROOT / args.book))
+    rnd = Path(os.path.abspath(args.round if args.round.is_absolute() else ROOT / args.round))
     if not (book / 'training').is_dir():
         raise SystemExit(f'Not a book folder: {book}')
-    if book not in rnd.parents:
+    # a book's training folder may be a symlink to another drive: the round must lie inside the book's (resolved) training folder
+    if book not in rnd.parents and (book / 'training').resolve() not in rnd.parents:
         raise SystemExit(f'Round {rnd} is not inside book {book}')
     props = {p['id']: p for p in json.loads((book / args.proposals).read_text())}
     results = json.loads((rnd / 'all_results.json').read_text())
