@@ -1293,3 +1293,11 @@ Anna: "can you fix 4, and please do all 1-3 (perhaps check the township name)".
   clergy agents for 1828/1/3 and 1828/1/15 (stopped part-way, nothing applied); collecting the 1,862 Opus
   readings of flagged Plungė entries into label rounds; crnn-ru-v8; translating any new parish. Nothing
   committed or pushed today.
+- **Published at Anna's word (about 21:00):** committed (eb82c2ae and this entry); page images of the eight
+  Rietavas books uploaded to the Hugging Face dataset brezgis/samogita-records (pages/rietavas-1828-1-2, 3,
+  6, 7, 8, 10, 12, 15: 3,556 WebP files, counts checked against site/*/img/pages; card table extended);
+  crnn-ru-v7 uploaded to brezgis/samogitia-plunge-htr with its card section (Rietavas test figures; stated
+  as not yet scored on the 490 lines of the eight earlier books); main pushed to GitHub, which puts the
+  eight Rietavas books on samogitia.brezgis.com. The 25 draft-only books (Salantai, Kartena, Plateliai,
+  Kantaučiai, Telšiai) are not in the repository: their processed/training/rows folders are symlinks to
+  /mnt/nvme1TB/anna/samogitia-data/.
