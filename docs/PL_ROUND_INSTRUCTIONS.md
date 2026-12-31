@@ -27,7 +27,7 @@ Each chunk file named in your task is a JSON object:
   [..] or [?] in the same place. Do not read more out of the draft than the English did, and do
   not leave out what the English kept.
 - **The Polish glossary decides every Polish word and every name form.** Read
-  /home/anna/projects/samogitia-parishes/docs/PL_GLOSSARY.md completely before you start: the
+  docs/PL_GLOSSARY.md completely before you start: the
   revision notes at the top, sections 1–9, and section 11. The three formula changes at the top
   ("w kościele parafialnym rzymskokatolickim w Płungianach", "z dopełnieniem wszystkich obrzędów
   sakramentu chrztu", the child first in the parents field: "Syn / Córka włościan, prawowitych
@@ -56,7 +56,7 @@ Each chunk file named in your task is a JSON object:
 
 ## Examples
 
-Read /home/anna/projects/samogitia-parishes/docs/PL_EXAMPLES_book18.json: six finished entries of
+Read docs/PL_EXAMPLES_book18.json: six finished entries of
 the book of 1849–1854 (source, English, Polish) in the current wording. Use the same sentence
 patterns.
 

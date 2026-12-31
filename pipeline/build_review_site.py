@@ -3,7 +3,7 @@
 Usage: .venv/bin/python -I pipeline/build_review_site.py processed/entries_<...>.json [more years ...]
 
 Writes site/review/data.json and links rows/ and pages/ to the scans. Serve locally, e.g.
-  python3 -m http.server 8741 --bind 100.107.252.39 --directory site/review
+  python3 -m http.server 8741 --bind 127.0.0.1 --directory site/review
 The page shows machine drafts: every value is unverified unless marked "checked".
 """
 import json

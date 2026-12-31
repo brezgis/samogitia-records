@@ -7,7 +7,7 @@ translation, model training ... as you can"). Entries are appended as work compl
 - Book 1827/1/23 (1886–1890), 202 scans downloaded. 1888: 434 entries; other years: 1,247
   entries (1886: 362, 1887: 398, 1889: 386, 1890: 101).
 - Model v2 (validation CER 8.0%; 1886–87 hand 15.3%). Labels: 634 train / 147 val / 123 test.
-- Review site http://100.107.252.39:8741/ (EN/LT interface; 1888 only so far).
+- Review site http://localhost:8741/ (EN/LT interface; 1888 only so far).
 
 ## Progress
 - Reading round 2 (33 agents, ~3.0M tokens): 24 more 1886–87 entries + 9 from 1889–90.
@@ -76,7 +76,7 @@ translation, model training ... as you can"). Entries are appended as work compl
   drafts and translations (it pointed at a file moved earlier tonight), takes Lithuanian from
   the full translations, shows the side columns (margin surname, No., sex, days, later notes)
   in the entry popover and the seven printed column headings in EN/LT/RU; its "how this was
-  read" text updated to the current method. Served at http://100.107.252.39:8742/.
+  read" text updated to the current method. Served at http://localhost:8742/.
 - Model v4 (both books): validation CER 6.6% (1886–90), 9.1% (1896–1902; v3 15.8%). Book 24
   redrafted with v4: 2,582 entries; parser learnt "дер." and the later village formula.
 - Book 24 translated EN+LT: 2,582/2,582 (66 agents, ~3.5M tokens); review shows only scattered
@@ -86,7 +86,7 @@ translation, model training ... as you can"). Entries are appended as work compl
   media query: half-width page, black half, misplaced ribbon; pre-existing), translated column
   headers placed from the layout's measured header band and shown only on hover/tap, narrow
   columns vertical; ribbon .webp now served as image/webp (site/serve.py).
-- Book 24 GUI: http://100.107.252.39:8743/ (site/book-1896-1902).
+- Book 24 GUI: http://localhost:8743/ (site/book-1896-1902).
 - Pushed to GitHub brezgis/samogitia-records (first commit; images excluded) and released the
   v4 model as release `htr-v4`. Hugging Face not touched: waiting for Anna to confirm repo names.
 - Hugging Face: model brezgis/samogitia-plunge-htr (v4) and dataset brezgis/samogitia-plunge-lines
@@ -184,7 +184,7 @@ translation, model training ... as you can"). Entries are appended as work compl
   neighbouring books; notes rebuilt; names note (recorded form / rendering / no identity claims,
   also in README); page turn rebuilt as a bending leaf of hinged strips; a cover cloth and ribbon
   per volume (11 more National Museum of Lithuania textiles, CC BY, in site/textiles/); two-page
-  form shown across both pages (1854–1857). Local: http://100.107.252.39:8750/library.html.
+  form shown across both pages (1854–1857). Local: http://localhost:8750/library.html.
 - **Book 1827/1/20 (Oct 1854 – Aug 1857):** reading round 227 checked lines (hard hand: 129 of
   587 lines agreed blind); v7 trained on six books (file 20 validation CER 5.4% -> 3.1%, other
   books level with v6); redrafted with v7: 790 entries, margin columns read (786 surnames).
@@ -291,7 +291,7 @@ translation, model training ... as you can"). Entries are appended as work compl
   book (random between 1886–1890 and 1896–1902, the two with published scans) instead of the shelf; an
   opening riffle of six leaves to a random spread (~1.8 s, skippable, fade on phones / reduced motion,
   none on deep links); an "Other books" dialog in the book; phone layout fixes. Preview on
-  http://100.107.252.39:8971/. Animation smoothness and real clicks not verified (headless only).
+  http://localhost:8971/. Animation smoothness and real clicks not verified (headless only).
 - **Live site images**: the site's own page images for all six books are 1.69 GB (two books, 625 MB,
   are published); GitHub Pages allows about 1 GB. WebP at the same size would be 54–64% of that
   (0.9–1.1 GB): not enough room without shrinking the pages. Undecided: see the message to Anna.
@@ -364,9 +364,9 @@ translation, model training ... as you can"). Entries are appended as work compl
   held-out Salantai lines (1,103 characters) see the figures in the message to Anna; candidate weights
   /mnt/ssd240gb/anna/samogitia-htr/models/crnn-ru-v4-candidate.pt (not adopted, not uploaded).
 - **Lidar pilots** (outside this repository). Latvia, Taurene parish (the scene in
-  /mnt/ssd240gb/brezgi-lidar is Latvian, around Brežģis): page http://100.107.252.39:8815/, files in
+  /mnt/ssd240gb/brezgi-lidar is Latvian, around Brežģis): page http://localhost:8815/, files in
   /mnt/ssd240gb/anna/lidar-farmsteads/. Lithuania, a 6x6 km block south of Plungė (Luknėnai, Stalgas):
-  /home/anna/research/lidar-plunge/, images on http://100.107.252.39:8816/. Findings: traces survive
+  ~/research/lidar-plunge/, images on http://localhost:8816/. Findings: traces survive
   under trees and are mostly erased in drained fields; the 1944 German air photograph is the real
   evidence of lost farmsteads; nothing ground-checked; lidar licence terms unread.
 - **Labels merged, assembly fixed, crnn-ru-v4** (agent, evening of 2026-11-15). `pipeline/merge_single_reading.py`
@@ -867,7 +867,7 @@ translation, model training ... as you can"). Entries are appended as work compl
   Petronaitis 400, Dobkiewicz 331, Zowkiewicz 171. Chunks 25–34 (1881–1882, 348 entries) not translated.
 - **Local reading page for Rietavas 1877–1882** (`site/rietavas-1877-1882`, crnn-ru-v5 drafts): 207
   spreads, 1,212 entries placed, page images cut and WebP copies made (63 MB, local only, not on Hugging
-  Face). Loads in headless Firefox at http://100.107.252.39:8751/rietavas-1877-1882/ (seen: the book
+  Face). Loads in headless Firefox at http://localhost:8751/rietavas-1877-1882/ (seen: the book
   opens on scan 73 with the year bar; entries not inspected in the browser). library.json unchanged;
   make_library.py now lists the book as open. Not committed, not pushed, not on the public site.
 - **From the Rietavas translators (not acted on):**
