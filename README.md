@@ -110,7 +110,7 @@ not overwrite transcriptions or automatically confirm a place.
 - The base models are PP-OCRv6 small for kraken (Zenodo 10.5281/zenodo.21788405) and
   [achimrabus/crnn-ctc-russian](https://huggingface.co/achimrabus/crnn-ctc-russian), both Apache-2.0.
 - The gazetteer uses data © OpenStreetMap contributors, ODbL 1.0.
-- The code may be reused under the MIT licence.
+- The code is [MIT licensed](LICENSE). That licence does not cover the data or the models.
 
 [LICENSE-DATA.md](LICENSE-DATA.md) has the full terms and the attribution to use. Please keep the provenance and the source
 licences with anything you derive.
