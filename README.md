@@ -1,3 +1,5 @@
+<div align="center">
+
 # Samogitia parish registers
 
 These are baptism registers of the Roman Catholic diocese of Samogitia (Telšiai), read by machine from scans of the
@@ -6,14 +8,16 @@ corner of Lithuania.
 
 **Open a register at [samogitia.brezgis.com](https://samogitia.brezgis.com).**
 
-![Turning the pages of a register and reading an entry in translation beside the handwriting](docs/demo.webp)
+<img src="docs/demo.webp" alt="Turning the pages of a register and reading an entry in translation beside the handwriting" width="100%">
+
+</div>
 
 The site opens on one of fifteen books, at a random spread. They come from three parishes, Plungė, Rietavas and
 Salantai, cover the years 1849 to 1907 with gaps, and hold 23,826 entries. The registers were written in Russian. You
 can turn the pages, read each entry beside the scan it came from, switch between English, Lithuanian and Polish
 translations, and search by name, village or date.
 
-![Searching for Plungė 1890 and finding the baptisms that match](docs/search.webp)
+<p align="center"><img src="docs/search.webp" alt="Searching for Plungė 1890 and finding the baptisms that match" width="100%"></p>
 
 ## How far to trust it
 
