@@ -54,6 +54,9 @@ publishes the data and the model for anyone working on historical handwriting.
 LVIA is the Lithuanian State Historical Archives. The margins, which hold the surname, the entry number and later notes,
 have been read for Plungė and Salantai but not yet for Rietavas.
 
+Rietavas 1892–1899 is the least reliable book here: its columns were cut wrongly before they were read, so many of its
+names are wrong. It is being read and translated again.
+
 ## How far to trust it
 
 **The scan is the record, and everything else is a reading of it.** The transcriptions are machine drafts and the
@@ -132,11 +135,12 @@ a CRNN fine-tuned from [achimrabus/crnn-ctc-russian](https://huggingface.co/achi
 
 | Version | Character error rate | Measured on |
 |---|---|---|
-| `crnn-ru-v7`, for Rietavas | 1.2% to 11.1%, by book | 211 held-out lines from seven Rietavas books, each labelled by one reader |
-| `crnn-ru-v5` | 3.7% | 490 held-out lines from eight books |
+| `crnn-ru-v9`, the current model | 3.9% | 785 held-out lines from nineteen books |
+| `crnn-ru-v7` | 4.7% | the same lines |
 
-These figures measure agreement with AI labels, and names are read less well than the set phrases around them. The model
-card has the results by book, the training data and the known weaknesses.
+By parish, `crnn-ru-v9` makes 3.5% character errors on Plungė, 4.2% on Rietavas and 5.5% on Salantai; a few books are
+read slightly better by the earlier model. These figures measure agreement with AI labels, and names are read less well
+than the set phrases around them. The model card has the results by book, the training data and the known weaknesses.
 
 ## How it works
 
