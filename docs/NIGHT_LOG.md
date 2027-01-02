@@ -1301,3 +1301,81 @@ Anna: "can you fix 4, and please do all 1-3 (perhaps check the township name)".
   eight Rietavas books on samogitia.brezgis.com. The 25 draft-only books (Salantai, Kartena, Plateliai,
   Kantaučiai, Telšiai) are not in the repository: their processed/training/rows folders are symlinks to
   /mnt/nvme1TB/anna/samogitia-data/.
+
+## 2026-12-23 (evening): Plungė corrections finished, Rietavas clergy, crnn-ru-v8
+
+- **Last Plungė corrections** (355 entries, 7 Opus correctors, 1.75M tokens, 17 minutes; same round folder as
+  17 Dec): 1896–1902 263 entries changed, 1886–1890 83; Polish family surname changed in 291. All 1,866
+  flagged entries that were read have now been through correction. 47 rows of these two books (and 2 of 1902–1907) were left alone
+  because they hold two or more entries (NOT CORRECTED in `changes`; the later entries do have their own records, e.g. 0004_R1b):
+  see the round of 23 Dec below. The correctors' judgement calls are in the out files' `changes`.
+- **Priests of 1828/1/3 (1863–1870) and 1828/1/15 (1899–1905) settled on the page** (two Opus agents;
+  runs/clergy3/, clergy15/: clergy.md, replacements.json). Applied with apply_clergy.py: 2,227
+  occurrences in 714 entries and 4,353 in 1,423, both equal to the expected totals. Main changes: Wowrewicz [?]
+  -> Hieronim Wawrewicz; Berestewicz [?] -> Paweł Beresniewicz; Kiszmas [?] -> Klimas (Feliks); Bikin [?] ->
+  Bikinas (Józef). I looked at 20-odd crops of these names myself; they agree.
+- **Two forms fixed on 17 Dec were wrong:** the altarist of 1855–1865 is **Borstejko** (Борстей- with с; the
+  drafts of 1828/1/2 have -к- 45 times, -г- 14), not Boretejko [?]; the altarist of 1871 in 1828/1/6 is
+  **Aleksander Leparski**, not Lenarski. Changed in 1828/1/2 (268 entries, and six mechanical forms such as
+  Worsteicz read on the page), 1828/1/3 and 1828/1/6. Before: `*.before_clergy-2026-12-23.json`, and git.
+- **English priest names of Plungė 1896–1902** brought to the fixed forms the Lithuanian already had
+  (`pipeline/unify_priests_en.py`, new): 1,339 sentences. "Petkiewicz" of that book is Lenkiewicz (seven
+  crops); 0280_L1 is Bikinas [?], the Rietavas vicar.
+- **Labels:** the 1,863 whole-entry readings of flagged Plungė entries collected
+  (`round_opus_2026-12-17`, single Opus reader) and merged without replacing any label: +14,575 checked lines
+  in 1896–1902, +3,772 in 1902–1907, +9,355 in 1886–1890 (train 22,146, validation 2,869, test 2,687).
+  Where a line already had a label, 345 of 489 sure readings were identical; most of the differences I saw were hyphens and
+  full stops. 37 printed heading lines of Salantai 1517/1/12 taken out of the labels.
+- **crnn-ru-v7 on the older books at last** (character error, 785 test lines that existed before today):
+  4.72%; Plungė 3.61% (445), Rietavas 4.76% (262), Salantai 11.6% (63), Kartena 7.5% (15). On the 2,687 new
+  Plungė test lines (flagged, so harder entries): 5.21%. Test ids: runs/v8/frozen_test_ids.json;
+  score.py there.
+- **crnn-ru-v8** (same recipe as v7, 30 epochs of about 90 s; the small books repeated 2-4 times;
+  models/crnn-ru-v8). Character error, v7 -> v8: the 785 older test lines 4.72% -> **3.98%** (Plungė 3.61 ->
+  3.50, 445 lines; Rietavas 4.76 -> 4.58, 262; Salantai 11.63 -> 5.08, 63; Kartena 7.49 -> 4.87, 15); the 2,687
+  new Plungė test lines 5.21% -> **3.05%**. By book it is not better everywhere: 1827/1/20 2.38 -> 3.33 (26
+  lines), 1828/1/8 3.48 -> 4.12 (44), Salantai 1517/1/1 0.93 -> 1.86 (18). The working model from here.
+- **Rows holding several Plungė entries** (49 rows, 104 records; 2 Opus agents): the page reading divided among the
+  records and all 104 corrected (round_pagefix_2026-12-23). No entry of those rows is without a record.
+- **The corrections of 17 Dec had never reached the reading pages** of 1886-1890, 1896-1902 and 1902-1907: the
+  translation files were committed, the pages not rebuilt. Rebuilt now, with today's; not published yet.
+- **"Контовцкаго / Кантовцкаго прихода" is Kantaučiai**: six entries in four books; both glossaries.
+- **New layout step** `pipeline/layout_register.py` (Opus agent): finds the printed heading by matching it to one
+  reference heading per book (REFS), follows the four text-cell rules down the page, accepts a row rule only
+  where it crosses the cells and carries almost no writing. 40 random sides per book not used for tuning,
+  columns right / rows right, before -> after: Rietavas 1828/1/12 8 -> 38 of 38, 26 -> 39 of 40; Salantai
+  1517/1/15 5 -> 34 of 34, 12 -> 39; 1517/1/5 0 -> 33 of 33, 17 -> 38 (new layout judged by eye by its author; I
+  looked at four pages, all right). Known failures with scan numbers: runs/layout_fix/ and the
+  agent's list (guessed cuts are unreliable on the Salantai books: `start_guessed`).
+  `segment_lines.py` now uses a row's own `text_cols` where the layout has them; other books are unaffected.
+  `pipeline/relay_book.py` (new) sets up data/<book>-relaid (on the data drive) beside the original, whose
+  crops are training labels. The three books were cut again there (Rietavas 2,206 rows, before 2,423;
+  row_map.json gives old row -> new row).
+- **Reading round on Kantaučiai 1825/1/23**: 18 entries, 688 lines, six Opus readers.
+
+### 2026-12-24 (night): lines lost on tight pages, Kantaučiai re-laid, crnn-ru-v9
+
+- **Lines lost by the line finder.** `segment_lines.py` asked for 35 px between two lines. Rietavas 1893 (scans 18–34) is
+  written at 34–37 px, so every second or third line was dropped, often the one with the priest or the surname. The distance
+  now follows the cell's own line spacing when that is under 42 px (`line_distance`); other cells are cut as before. Six
+  cells checked by eye. A sample of 24 scans per book: most books unaffected; cells gaining lines: Rietavas 1828/1/10
+  (published) 5.4%, Salantai 1/2 31.8% (12.9% more lines), 1/12 18.4%, 1/11 11.9%, 1/3 6.3%, Telšiai 1/46 5.3%.
+  **To do:** cut and repair 1828/1/10; cut the Salantai books again before they are drafted.
+- **Kantaučiai 1825/1/23 laid out again** with `layout_register.py` (reference heading scan 20 L): 1,167 rows. The old
+  layout had skipped whole sides and cut others through entries; an agent found 30 entries missing by the entry numbers.
+  107 strips under 450 px at page ends dropped (12 viewed: empty, month headings, dean's notes). 1903 has 50
+  entries = the register's last number. The book is `kantauciai-1825-1-23-relaid`.
+- **Rietavas 1828/1/12-relaid**: sides 76L and 213L had their godparents column clipped at the gutter; index pages removed
+  (45R, 87L row 1, 126R rows 1–2, 215R row 1); 23L row 3 split into two entries. All 277 entries of 1893 now have a priest.
+- **Labels after a new cutting**: `pipeline/carry_labels.py` moves labels to the new line ids by position on the page.
+- **Parsing**: years "девять сотаго", "девятсот перваго", "восмаго"; births "сего года и Мца 5 дня" (month of the baptism)
+  and "сего года Мца и дня" (day of the baptism). Finished books were not parsed again.
+- **Labels**: 1,225 new checked lines (Kantaučiai 536, Rietavas 1892–1899 386, Salantai 1/15 157, 1/5 146), single reader.
+- **crnn-ru-v9** (v8 → v9, character error): 785 older test lines 3.98 → 3.86%; Kantaučiai 6.09 → 4.70% (77 lines); Rietavas
+  1892–1899 2.87 → 2.77% (58); Salantai 1/5 9.82 → 8.00% (40); Salantai 1/15 4.12 → 4.60% (23); older Salantai 5.08 → 5.54% (63).
+- **Names settled on the page** for both books: run folders `names_k23`, `names_r12`. Rietavas: "Pukasz" is
+  Pluk; "Greński" almost certainly Gugis. Open: glossary villages resting on misread drafts (Викахъ = Элкахъ, Іомонтлавкахъ =
+  Гомонтлавкахъ, Авнянахъ = Явпянахъ, Руделяхъ = Гуделяхъ, Плунгянахъ = Плункянахъ) and "Krawczun" = Krawczelun in the
+  finished Rietavas books 1882–1892.
+- **Rietavas 1892–1899 is to be translated anew as a whole**: of 1,963 old translations only 6 agree with the new
+  reading to within one name.

@@ -1358,3 +1358,6 @@ Polish name from the identified Russian spelling.
   names that read as real names.
 - Симеонъ / Сымеонъ: Symeon (section 6), also where the English has Szymon.
 - A fragment inserted or appended in the draft: "[niejasny wtręt: …]" / "[dopisane na końcu: …]".
+
+### Kantaučiai parish (added 2026-12-23)
+"Контовцкаго / Кантовцкаго прихода" = Kantaučiai; Polish form provisional: "parafii Kontowcie [?]" (after the Latin title Kontovcensis; not checked in SGKP).

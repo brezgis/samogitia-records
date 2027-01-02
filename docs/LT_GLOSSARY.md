@@ -1378,3 +1378,6 @@ Lithuanian mechanically with [?], English romanised from the draft with [?].
 - A third clerk writes from about scan 199 (May 1882): no "Р.К.", "окрещена дочь", the parish often left
   out after the village. In the hand of 1881–1882 the plural locative -ахъ / -яхъ is drafted -амъ, -алъ,
   -ялъ; Андреевской is drafted Лодреевской / Ладревской; Жоранской as Моранской / Мыранской.
+
+### Kantaučiai parish (added 2026-12-23)
+"Контовцкаго / Кантовцкаго прихода" is the parish of **Kantaučiai** (its own register, fond 1825, writes "въ Контовцкомъ Р.К. Приходскомъ Костелѣ"): English "Kantaučiai parish", Lithuanian "Kantaučių parapijos", no [?]. "М. Жлобинахъ / Жлибинахъ" in that parish: Žlibinai [?].
