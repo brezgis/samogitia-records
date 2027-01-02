@@ -578,12 +578,12 @@ def build_index(tr, skip=()):
                     r["surEn"] = " ".join(parts[1:])
                     raw = re.search(r"née(.+?)(?:, lawfully|$)", t["parents_en"])
                     r["surQ"] = bool(raw and "[?]" in raw.group(1).split(parts[0], 1)[-1])
-                if not r.get("surEn"):
-                    hit = surname_by_polish(t["parents_en"], t.get("surname_pl"))
-                    if hit:
-                        r["surEn"], r["surQ"] = hit
                 r["en"] = " ".join(clean(n.split("->", 1)[1]) for n in t["names"] if "->" in n)
             reconcile_surname(r, surn.get(e["row_id"]))
+            if t and not r.get("surEn"):          # neither the margin nor the usual sentence gives one
+                hit = surname_by_polish(t["parents_en"], t.get("surname_pl"))
+                if hit:
+                    r["surEn"], r["surQ"] = hit
             out.append({k: v for k, v in r.items() if v not in ("", None)})
     return out
 

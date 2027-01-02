@@ -1396,5 +1396,6 @@ Anna: "can you fix 4, and please do all 1-3 (perhaps check the township name)".
   baptisms have their own records, and one crossed-out space.
 - **Page builder**: a hidden row still lends its lines to the entry split from it (six baptisms had dropped out). The English
   surname is now also found in "of Jan Shakis and Domicela née Prontsk", by the Polish surname of the same record: on 18,908
-  entries with a known answer it found a name in 93% and the right one in 99.6% of those. Kantaučiai 850 -> 1,159 surnames. The
-  other books still have about 5,400 blank surnames that a rebuild would fill.
+  entries with a known answer it found a name in 93% and the right one in 99.6% of those. Kantaučiai 850 -> 1,159 surnames. It is used only
+  where neither the margin nor the usual sentence gives a surname. Thirteen other books rebuilt: 1,633 blank surnames filled,
+  no other field changed (compared entry by entry). Rietavas 1892–1899 was left out, since it is being translated again.
