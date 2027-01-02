@@ -187,6 +187,27 @@ def reconcile_surname(r, sn):
     r["surEn"], r["surLt"] = sn["en"], sn["lt"]
     r["surQ"] = "?" in sn["margin_ru"] or sn["status"] == "conflict" or bool(tr_sur)
 
+_SAME = (("szcz", "s"), ("shch", "s"), ("sz", "s"), ("sh", "s"), ("cz", "c"), ("ch", "c"), ("ts", "c"), ("kh", "h"), ("zh", "z"), ("rz", "z"),
+         ("w", "v"), ("j", "i"), ("y", "i"), ("ii", "i"), ("ł", "l"), ("ż", "z"), ("ź", "z"), ("ń", "n"), ("ó", "o"), ("ś", "s"), ("ć", "c"),
+         ("š", "s"), ("ž", "z"), ("č", "c"), ("ė", "e"), ("ę", "e"), ("ą", "a"), ("ų", "u"), ("ū", "u"), ("į", "i"))
+
+def surname_by_polish(parents_en, surname_pl):
+    """The word of the English parents sentence that is the family surname the Polish record names, and whether it
+    is marked uncertain; None without a clear match. For sentences that do not say "née X, SURNAME": "of Jan Shakis
+    and Domicela née Prontsk", "daughter of Marianna Stonaitsevna"."""
+    def key(s):
+        s = re.sub(r"[^a-ząćęłńóśźżčėįšųūž]", "", s.lower())
+        for a, b in _SAME:
+            s = s.replace(a, b)
+        return s
+    want = key(re.sub(r"\[.*?\]", "", surname_pl or ""))
+    if len(want) < 3:
+        return None
+    head = re.split(r", lawfully|, born| born |, a peasant|, peasant", parents_en)[0]
+    best = max(((difflib.SequenceMatcher(None, key(m.group(1)), want).ratio(), m.start(), m) for m in
+                re.finditer(r"(?<![\w\]])(?!Son\b|Daughter\b|Illegitimate\b|Twin)([A-ZŁŚŻŹČŠŽ]\w{2,})(?![\w\[])(\s*\[\?\])?", head)), default=None)
+    return (best[2].group(1), bool(best[2].group(2))) if best and best[0] >= .8 else None
+
 SPLIT_TOL = 15   # px: a line whose centre lies this far above an entry's opening line still belongs to that entry
 
 def derive_geometry(per_scan, cells, line_boxes, skip, queue, folded_rows=()):
@@ -218,7 +239,9 @@ def derive_geometry(per_scan, cells, line_boxes, skip, queue, folded_rows=()):
                         offs[e["page"]][c + "_gap"].append(b[0] - cells[(row, CELLS[i - 1])][2])
     for scan, recs in per_scan.items():
         for side in ("L", "R"):
-            here = {r: e for r, e in recs.items() if e["page"] == side and r not in skip}
+            # a skipped row that holds a split entry (a dean's note above a baptism) still lends it its lines
+            lends = {e["split_from"] for e in recs.values() if e.get("split_from") in skip}
+            here = {r: e for r, e in recs.items() if e["page"] == side and (r not in skip or r in lends)}
             # 0. a layout row folded into the entry above (assemble_drafts.py) has lines but no record: its
             #    lines belong to the box of the real row above it, unless that row has pseudo-rows (step 2
             #    shares the lines out among them). A row with nothing above it on its side (a printed heading,
@@ -555,6 +578,10 @@ def build_index(tr, skip=()):
                     r["surEn"] = " ".join(parts[1:])
                     raw = re.search(r"née(.+?)(?:, lawfully|$)", t["parents_en"])
                     r["surQ"] = bool(raw and "[?]" in raw.group(1).split(parts[0], 1)[-1])
+                if not r.get("surEn"):
+                    hit = surname_by_polish(t["parents_en"], t.get("surname_pl"))
+                    if hit:
+                        r["surEn"], r["surQ"] = hit
                 r["en"] = " ".join(clean(n.split("->", 1)[1]) for n in t["names"] if "->" in n)
             reconcile_surname(r, surn.get(e["row_id"]))
             out.append({k: v for k, v in r.items() if v not in ("", None)})

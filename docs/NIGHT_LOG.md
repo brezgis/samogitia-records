@@ -1379,3 +1379,22 @@ Anna: "can you fix 4, and please do all 1-3 (perhaps check the township name)".
   finished Rietavas books 1882–1892.
 - **Rietavas 1892–1899 is to be translated anew as a whole**: of 1,963 old translations only 6 agree with the new
   reading to within one name.
+
+## 2027-01-01 (evening): corrections published, crnn-ru-v9 released, Kantaučiai and Rietavas translation
+
+- **Published:** the Plungė corrections and Rietavas clergy of 23 December (site, data) and crnn-ru-v9 (Hugging Face, with
+  its figures by parish in the model card). Four pages compared on the live site: identical to the repository.
+- **Label check** (`htr_dataset.checked_labels`): each page scan is loaded once instead of once per line; the test suite
+  takes about half a minute when its parts run side by side.
+- **Kantaučiai 1888–1903** (round_2026-12-24): the last five chunks, one translator each, about 230k tokens per chunk.
+  Before merging: one Polish form for the church (w Kontowciach [?]); twelve entries whose register year differs from
+  the year in the text (0056_L1 to 0057_L3, 0172_L1, 0172_L2, 0185_R3). The margins carry the family surname and are unread.
+- **Rietavas 1892–1899 anew** (round_2026-12-24, 63 chunks, 2,195 entries): started, two chunks per translator, at most
+  five translators at once. A finished chunk is an out_NNN.json beside its chunk_NNN.json.
+- **Kantaučiai 1888–1903 on the site**: 1,163 entries (translations_v9_kantauciai23.json). The twelve register years corrected
+  from the text and those years assembled again; no drafted text changed. Seven layout rows hidden: six of the dean's notes, whose
+  baptisms have their own records, and one crossed-out space.
+- **Page builder**: a hidden row still lends its lines to the entry split from it (six baptisms had dropped out). The English
+  surname is now also found in "of Jan Shakis and Domicela née Prontsk", by the Polish surname of the same record: on 18,908
+  entries with a known answer it found a name in 93% and the right one in 99.6% of those. Kantaučiai 850 -> 1,159 surnames. The
+  other books still have about 5,400 blank surnames that a rebuild would fill.
