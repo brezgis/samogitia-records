@@ -7,6 +7,7 @@ import hashlib
 import json
 import shutil
 from collections import Counter
+from functools import lru_cache
 from pathlib import Path
 from PIL import Image
 
@@ -48,6 +49,12 @@ def combined_sha(paths):
 
 def checked_labels(annotations, root=ROOT):
     result=[]; ids=set(); image_splits={}; source_splits={}
+    # Many lines come from one page: its hash and its decoded pixels are kept while they are needed.
+    source_sha=lru_cache(maxsize=None)(sha)
+    @lru_cache(maxsize=4)
+    def source_page(path):
+        with Image.open(path) as im:
+            im.load(); return im.copy()
     for item in annotations:
         ident=book_prefix(item.get('_book',''))+item['id']
         if ident in ids: raise ValueError(f'Duplicate annotation id: {ident}')
@@ -65,15 +72,15 @@ def checked_labels(annotations, root=ROOT):
             path=root/item[path_key]
             if '..' in Path(item[path_key]).parts or Path(item[path_key]).is_absolute():
                 raise ValueError(f'Path outside project: {ident}')
-            if sha(path)!=item[hash_key]: raise ValueError(f'Image changed since review: {ident}')
-        with Image.open(root/item['source_image']) as source:
-            x0,y0,x1,y1=item['bbox']
-            if not (0<=x0<x1<=source.width and 0<=y0<y1<=source.height):
-                raise ValueError(f'Invalid source box: {ident}')
-            with Image.open(root/item['image']) as crop:
-                if crop.size != (x1-x0,y1-y0): raise ValueError(f'Crop/box mismatch: {ident}')
-                if not crop_matches_source(crop, source.crop(tuple(item['bbox'])), item.get('mask_fill')):
-                    raise ValueError(f'Crop is not the recorded source pixels: {ident}')
+            if (source_sha if path_key=='source_image' else sha)(path)!=item[hash_key]: raise ValueError(f'Image changed since review: {ident}')
+        source=source_page(root/item['source_image'])
+        x0,y0,x1,y1=item['bbox']
+        if not (0<=x0<x1<=source.width and 0<=y0<y1<=source.height):
+            raise ValueError(f'Invalid source box: {ident}')
+        with Image.open(root/item['image']) as crop:
+            if crop.size != (x1-x0,y1-y0): raise ValueError(f'Crop/box mismatch: {ident}')
+            if not crop_matches_source(crop, source.crop(tuple(item['bbox'])), item.get('mask_fill')):
+                raise ValueError(f'Crop is not the recorded source pixels: {ident}')
         for table,key in [(image_splits,item['image_sha256']),(source_splits,item['source_sha256'])]:
             if key in table and table[key]!=split: raise ValueError(f'Data leakage: {ident}')
             table[key]=split

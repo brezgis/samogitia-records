@@ -89,6 +89,16 @@ def valley(profile,a,b):
     return a+(lo+hi)//2
 
 
+def line_distance(profile):
+    """Least distance between two line peaks: 35 px, or less in a cell written so tightly that its
+    clear lines stand under 42 px apart (Rietavas 1893: 34-37 px, where 35 px lost every second
+    or third line)."""
+    clear,_=find_peaks(profile,distance=24,prominence=max(5,profile.max()*.3))
+    if len(clear)<5: return 35
+    pitch=float(np.median(np.diff(clear)))
+    return 35 if pitch>=42 else max(24,int(.7*pitch))
+
+
 def line_bands(gray):
     """Text lines of a cell image. Returns (slope, bands); each band is a dict with the line's
     rows at the centre column: top `a`, bottom `b`, the body of the letters `c0`..`c1` and its
@@ -98,14 +108,15 @@ def line_bands(gray):
     slope=writing_slope(P,xs,w)
     raw=sheared_profile(P,xs,slope)
     profile=gaussian_filter1d(raw,4)
-    peaks,_=find_peaks(profile,distance=35,prominence=max(5,profile.max()*.14))
+    apart=line_distance(profile)
+    peaks,_=find_peaks(profile,distance=apart,prominence=max(5,profile.max()*.14))
     if not len(peaks): return slope,[]
     # A short line (an entry's last word or two) is a low peak. It counts when it stands
     # where a line would: at least three quarters of the usual line spacing from every other.
     pitch=float(np.median(np.diff(peaks))) if len(peaks)>2 else 0
     strong=set(int(p) for p in peaks)
     if pitch:
-        faint,_=find_peaks(profile,distance=35,prominence=max(5,profile.max()*.05))
+        faint,_=find_peaks(profile,distance=apart,prominence=max(5,profile.max()*.05))
         for p in faint:
             if np.abs(peaks-p).min()>=.75*pitch: peaks=np.sort(np.append(peaks,p))
     cuts=[0]+[valley(profile,a,b) for a,b in zip(peaks[:-1],peaks[1:])]+[h]
@@ -171,7 +182,11 @@ def main():
         cols=pg.get('cols',[])
         # Three major text cells have ~650px gaps. Printed subcolumns may have extras.
         spans=[(a,b) for a,b in zip(cols[:-1],cols[1:]) if b-a>500]
-        if len(pg.get('text_cols') or [])==4:
+        own=(pg.get('rows') or [{}])[min(row.get('row_index',1),len(pg.get('rows') or [1]))-1].get('text_cols') or []
+        if len(own)==4:
+            # layout_register.py: the four rules followed down the page, at this row's own height.
+            x0,x1,x2,x3=own
+        elif len(pg.get('text_cols') or [])==4:
             # The book's column template (layout_template.py): the four rules of the three text cells.
             x0,x1,x2,x3=pg['text_cols']
         elif len(spans)>=2:

@@ -614,7 +614,7 @@ def parse(entry):
             if mr:
                 before = P.orig[k:P.map[mr[0]]]
                 after = P.orig[P.map[mr[1]]:]
-                db = re.search(r'(?<!\d)(\d{1,2})\W*$', before)
+                db = re.search(r'(?<!\d)(\d{1,2})(?:-?г?о)?\W*$', before)      # "16 Іюня", "29го Декабря"
                 # "Февра|гмя 12 дня": a leftover of the name before the day, not after a three-letter name
                 # ("Ная бря 10" is not May 10)
                 left = r'[а-яёѣіъ]{0,4}' if all(len(strip(nm)) > 3 for nm in MONTHS[m]) else ''
@@ -638,7 +638,13 @@ def parse(entry):
                     d = day_in_words(near)
                 if d and 1 <= d <= 31:
                     out['birth_day'] = d
-    if not (out.get('birth_month') and out.get('birth_day')) and (syn or doch):
+    same = SAME_MONTH.search(P.orig)
+    if same and 1 <= int(same.group(1)) <= 31:
+        # "родившійся сего года и Мца 5 дня": the month of the baptism (set_dates fills it in)
+        out['birth_month'], out['birth_day'], out['birth_same_month'] = None, int(same.group(1)), True
+    elif not same and SAME_DAY.search(P.orig):
+        out['birth_month'], out['birth_day'], out['birth_same_day'] = None, None, True
+    if not (out.get('birth_month') and out.get('birth_day')) and (syn or doch) and not (same or out.get('birth_same_day')):
         # "... Супруговъ дочь 20 Ноября родилась въ деревни ...": the date straight after "сынъ" / "дочь"
         kid = syn if out.get('sex') == 'M' or not doch else doch
         m, mr = month_after(P, kid[1], window=6)
@@ -692,6 +698,16 @@ def parse(entry):
     return out
 
 
+# "сего года и Мца 5 дня", "сего года, Мѣсяца 5. дня", "тогожъ Мца 5 дня"; "сего года Мца и дня" is the day of the
+# baptism itself. The drafts misread "Мца" as "Муб", "мна", "ина": such a form counts only after "года и", since
+# without the "и" it may be a clipped "Мая".
+_THIS = r'(?:сего|тогож?ъ?|того\s*же)[\s-]*'
+_MONTH = (r'(?:' + _THIS + r'го\s*да?[\s.,-]*и[\s.,-]*(?!ма[яійр]|ію)[ми][а-яѣі]{1,3}'
+          r'|' + _THIS + r'(?:го\s*да?[\s.,-]*)?(?:и[\s.,-]*)?м(?:[цщ]а|ѣ[а-яѣі]?|ѣс[а-яѣі]{0,4}))(?:[сц]яца)?')
+SAME_MONTH = re.compile(_MONTH + r'\W*(\d{1,2})\W*(?:го\s*)?[до]', re.I)
+SAME_DAY = re.compile(_MONTH + r'\s*и\s*дня', re.I)
+
+
 def set_dates(out, register_year):
     """baptism_date / birth_date from the months and days in `out`: the baptism falls in the register
     year; a birth in a later month than the baptism (e.g. December birth, January baptism) belongs to
@@ -699,6 +715,10 @@ def set_dates(out, register_year):
     ry = register_year or 1888
     bm, bd = out.get('baptism_month'), out.get('baptism_day')
     out['baptism_date'] = f'{ry}-{bm:02d}-{bd:02d}' if bm and bd else None
+    if out.get('birth_same_day') and bm and bd:
+        out['birth_month'], out['birth_day'] = bm, bd
+    if out.get('birth_same_month') and bm and not (bd and out['birth_day'] > bd):
+        out['birth_month'] = bm
     m, d = out.get('birth_month'), out.get('birth_day')
     if m and d:
         year = ry - 1 if bm and m > bm else ry

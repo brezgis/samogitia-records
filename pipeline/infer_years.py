@@ -29,7 +29,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BOOK = ROOT / __import__('os').environ.get('SAMOGITIA_BOOK', 'data/plunge-1886-1890')
-UNITS = {'сем': 7, 'перв': 1, 'втор': 2, 'трет': 3, 'четверт': 4, 'пят': 5, 'шест': 6, 'седьм': 7, 'восьм': 8, 'осьм': 8, 'девят': 9}
+UNITS = {'сем': 7, 'перв': 1, 'втор': 2, 'трет': 3, 'четверт': 4, 'пят': 5, 'шест': 6, 'седьм': 7, 'восьм': 8, 'восм': 8, 'восем': 8, 'осьм': 8, 'девят': 9}
 
 
 def flat(s):
@@ -42,10 +42,10 @@ def word_year(text):
     "...шестьдесятаго года" (a round year), "...пятьдесятъ семаго года" (семаго for седьмаго)."""
     s = re.sub(r'[-=]', '', flat(text))        # a year word divided at the line end: "ше-" / "стаго"
     units = '|'.join(u for u in UNITS if u != 'сем') + '|(?<!во)сем'     # "семаго" for седьмаго (not the "сем" of "восемь")
-    m = re.search(r'девятьсот(' + units + r')', s)
+    m = re.search(r'девят[ьи]?сот(' + units + r')', s)     # also "девятсот перваго"
     if m:
         return 1900 + UNITS[m.group(1)]
-    if re.search(r'девятисотаг', s):
+    if re.search(r'девят[ьи]?сотаг', s):     # "девятисотаго", "девять сотаго", "девятсотаго"
         return 1900
     m = re.search(r'девяност[оа]?(' + units + r')', s)
     if m:

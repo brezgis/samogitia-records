@@ -348,11 +348,33 @@ class YearInference(unittest.TestCase):
         self.assertEqual(iy.digit_year('родившаяся 18 89 года'), 1889)
         self.assertIsNone(iy.digit_year('Мая 12го дня'))
 
+    def test_birth_in_the_month_of_the_baptism(self):
+        """"сего года и Мца 5 дня" gives the day; the month is that of the baptism."""
+        pe = module('parse_entries')
+        for text, day in (('родившаяся сего года и Мца 5 дня, въ деревни', '5'),
+                          ('родившійся сего года и Муб12 дня, въ деревни', '12'),
+                          ('родившійся сего года Мѣсяца 18 дня въ деревни', '18'),
+                          ('родившаяся сего года, Мца 21. дня въ мкъ', '21'), ('родившаяся сего года и ина 21 дня въ дер.', '21')):
+            self.assertEqual(pe.SAME_MONTH.search(text).group(1), day)
+        for text in ('родившійся сего года Мая 5 дня', 'родившійся сего года и Марта 5 дня', 'сего года Ма 20 дня'):
+            self.assertIsNone(pe.SAME_MONTH.search(text))
+        self.assertTrue(pe.SAME_DAY.search('родившшеся сего года Мца и дня Именіи'))
+        self.assertIsNone(pe.SAME_DAY.search('родившійся сего года Мая 5 дня'))
+        out = {'baptism_month': 7, 'baptism_day': 9, 'birth_month': None, 'birth_day': 5, 'birth_same_month': True}
+        pe.set_dates(out, 1902)
+        self.assertEqual(out['birth_date'], '1902-07-05')
+        out = {'baptism_month': 7, 'baptism_day': 2, 'birth_month': None, 'birth_day': 25, 'birth_same_month': True}
+        pe.set_dates(out, 1902)
+        self.assertIsNone(out.get('birth_date'))        # born after the baptism: a misreading, left open
+
     def test_year_words_beyond_1890(self):
         iy = module('infer_years')
         self.assertEqual(iy.word_year('Тысяча восемьсотъ девяносто перваго года'), 1891)
         self.assertEqual(iy.word_year('Тысяча восемьсотъ девяносто пятаго года Мая'), 1895)
         self.assertEqual(iy.word_year('Тысяча девятисотаго года'), 1900)
+        self.assertEqual(iy.word_year('Тысяча восемсотъ восемдесятъ восмаго года'), 1888)
+        self.assertEqual(iy.word_year('Тысяча девять сотаго года'), 1900)
+        self.assertEqual(iy.word_year('Тысяча девятсот перваго года'), 1901)
         self.assertEqual(iy.word_year('Тысяча девятьсотъ третьяго года'), 1903)
         self.assertEqual(iy.word_year('Тысяча восемьсотъ семьдесятъ девятаго года'), 1879)
         self.assertEqual(iy.digit_year('родившійся 1893 года'), 1893)
