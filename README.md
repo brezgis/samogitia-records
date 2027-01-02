@@ -15,7 +15,7 @@ scans of the original handwriting, translated into three languages, and made sea
 
 </div>
 
-If your family came from around Plungė, Rietavas, Salantai or Kantaučiai, their baptisms may be in here: 24,989 entries from
+If your family came from around Plungė, Rietavas, Salantai or Kantaučiai, their baptisms may be in here: 25,221 entries from
 sixteen books, 1849 to 1907. The registers were kept in Russian, in nineteenth-century handwriting, whatever language the family
 spoke, which puts them out of reach of most of the people who are looking for them. This project makes them readable, and
 publishes the data and the model for anyone working on historical handwriting.
@@ -47,16 +47,14 @@ publishes the data and the model for anyone working on historical handwriting.
 | Rietavas | 1877–1882 | LVIA 1828/1/7 | 1,212 |
 | Rietavas | 1882–1887 | LVIA 1828/1/8 | 1,276 |
 | Rietavas | 1887–1892 | LVIA 1828/1/10 | 1,393 |
-| Rietavas | 1892–1899 | LVIA 1828/1/12 | 1,963 |
+| Rietavas | 1892–1899 | LVIA 1828/1/12 | 2,195 |
 | Rietavas | 1899–1905 | LVIA 1828/1/15 | 1,781 |
 | Salantai | 1856–1862 | LVIA 1517/1/1 | 711 |
 | Kantaučiai | 1888–1903 | LVIA 1825/1/23 | 1,163 |
 
 LVIA is the Lithuanian State Historical Archives. The margins, which hold the surname, the entry number and later notes,
-have been read for Plungė and Salantai but not yet for Rietavas or Kantaučiai.
-
-Rietavas 1892–1899 is the least reliable book here: its columns were cut wrongly before they were read, so many of its
-names are wrong. It is being read and translated again.
+have been read for Plungė, Salantai and Rietavas 1892–1899 (there without the later notes), but not yet for the other
+Rietavas books or Kantaučiai.
 
 ## How far to trust it
 
@@ -80,7 +78,7 @@ Dates are as written, in the Julian calendar: twelve days behind the modern one,
 
 | Dataset | What it holds | Size | Licence |
 |---|---|---|---|
-| [Entries](site) (this repository) | Russian readings, translations, names, dates and the place of each entry on its page | 24,989 entries | CC BY-NC 4.0 |
+| [Entries](site) (this repository) | Russian readings, translations, names, dates and the place of each entry on its page | 25,221 entries | CC BY-NC 4.0 |
 | [samogitia-plunge-lines](https://huggingface.co/datasets/brezgis/samogitia-plunge-lines) (Hugging Face) | Images of single handwritten lines with checked transcriptions, for training handwriting recognition | 1,726 lines | CC BY-NC 4.0 |
 | [samogita-records](https://huggingface.co/datasets/brezgis/samogita-records) (Hugging Face) | Reading copies of every page, 1,300 pixels wide, greyscale | 6,950 images | NoC-NC |
 

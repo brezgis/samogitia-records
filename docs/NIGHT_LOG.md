@@ -1399,3 +1399,16 @@ Anna: "can you fix 4, and please do all 1-3 (perhaps check the township name)".
   entries with a known answer it found a name in 93% and the right one in 99.6% of those. Kantaučiai 850 -> 1,159 surnames. It is used only
   where neither the margin nor the usual sentence gives a surname. Thirteen other books rebuilt: 1,633 blank surnames filled,
   no other field changed (compared entry by entry). Rietavas 1892–1899 was left out, since it is being translated again.
+- **Rietavas 1892–1899 translated again** from the re-cut columns and the crnn-ru-v9 drafts: 63 chunks, 2,195 entries (1,963 before), all
+  placed on their pages. No format problems.
+- **Margins read for the whole book**, from strips of the surname and the day columns, without sight of the translations. Where they
+  disagreed the entry was compared again, on the page for most cases, and corrected: 456 family names, 126 birth days, 97 birth years
+  and 17 months (June and July are easily confused). Of 2,154 birth days read with confidence in the margin, 2,138 now agree with the
+  translation; the rest are mostly conflicts in the register itself, and the notes of those entries say so.
+- **Kept as the clerk wrote them, marked as slips**: baptism years in 0097_R4, 0128_L2, 0128_R4 and 0129_R4; 30 February in 0091_L3 and
+  29 February 1899 in 0264_R1; births dated after the baptism in 0115_R3 and 0175_R1.
+- 0100_L3: the parents were corrected twice by consistory decrees of 1911. The final text is translated; the notes give the earlier ones.
+- One spelling for English surnames in this book (Iu-, Ia-, -skii) and for five recurring villages. The other books still mix -ski and -skii.
+- **Known weakness**: mothers' maiden names and godparents have the same kind of misread letters, and the margin cannot catch them. About 50
+  were corrected where a page was open anyway; the rest have not been checked. The later Lithuanian notes in the margins are not read.
+- Checks: 51 tests pass; 30 openings checked in the browser in four languages, no layout problems.
