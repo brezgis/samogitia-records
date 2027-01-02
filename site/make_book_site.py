@@ -5,6 +5,7 @@ Usage: python3 site/make_book_site.py FIRST_YEAR LAST_YEAR ARCHIVE_FILE START_SC
 Copies site/book's index.html, app.js, vendor/ and textiles into the book's folder (the name it
 has in site/library.json, else site/book-FIRST-LAST). The pages are identical for every book:
 book.js, written by site/make_library.py, says which parish, years and archive file this is.
+The woven masthead (site/sash.js, site/sash-glyphs.js) is shared by all the books and is not copied.
 ARCHIVE_FILE and START_SCAN are kept for compatibility; library.json is what counts.
 Data is built separately:
   SAMOGITIA_BOOK=data/<book> BOOK_OUT=site/book-FIRST-LAST BOOK_MODEL=<model> \

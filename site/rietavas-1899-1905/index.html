@@ -274,26 +274,8 @@ button,input{font:inherit;color:inherit}
 .desk a{color:inherit}
 
 .desk h2 .u{font:inherit}
-/* notes under the book: there if you want them */
-.notes{max-width:1480px;margin:calc(6.5vw + 34px) auto 0;padding-top:26px;border-top:1px solid var(--rule);
   display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:34px 48px;color:var(--room-soft)}
-.n-about{grid-column:span 4} .n-read{grid-column:span 4} .n-cols{grid-column:span 4}
-.n-names{grid-column:span 5;padding-top:26px;border-top:1px solid var(--rule)}
-.n-cloth{grid-column:span 7;padding-top:26px;border-top:1px solid var(--rule)}
-.n-names h2+p+h2{margin-top:26px}
-.notes h2{font:400 23px/1.15 var(--serif);margin:0 0 10px;color:var(--room-ink)}
-.notes p{font:400 16.5px/1.55 var(--serif);margin:0 0 12px;max-width:46ch}
-.notes .src{font:400 13.5px/1.5 var(--sans);margin:0 0 8px;max-width:52ch}
-.notes a{color:inherit}
-.notes ol.cols{font:400 15px/1.5 var(--serif);margin:0;padding-left:1.3em;max-width:46ch}
-.notes ol.cols li{margin-bottom:6px}
 .slip .side,.slip .side-note{font:400 13px/1.45 var(--sans);opacity:.85;margin-top:8px}
-.things{display:flex;gap:18px;align-items:flex-start;margin-top:4px}
-.things figure{margin:0;flex:1 1 0;min-width:0}
-.things img{display:block;width:100%;height:clamp(150px,15vw,230px);object-fit:cover;border-radius:2px}
-.things figcaption{font:400 13px/1.45 var(--sans);margin-top:7px}
-@media (max-width:1100px){.n-about,.n-read{grid-column:span 6} .n-cols,.n-names,.n-cloth{grid-column:span 12}}
-@media (max-width:860px){.notes{grid-template-columns:1fr} .notes>div{grid-column:auto}}
 
 /* try-on bar: prototype only */
 .tryon{position:fixed;z-index:60;left:0;right:0;bottom:0;background:var(--field);border-top:1px solid var(--rule);
@@ -334,40 +316,93 @@ button,input{font:inherit;color:inherit}
 }
 .turn{display:none;margin:0 0 10px;border:1px solid var(--rule);background:none;border-radius:3px;padding:6px 11px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* woven masthead */
+.mast{display:block;max-width:none;padding:10px 0 0;margin:0 calc(-1*clamp(12px,2vw,36px))}
+.sash{min-height:clamp(65px,calc(100vw / 17.6),87px);position:relative;line-height:0;box-shadow:0 5px 9px -6px rgba(20,24,20,.6)}
+.sash canvas{display:block} .sash canvas[hidden]{display:none} .sash #sashB{margin-top:8px}
+.mast h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#scrub{position:absolute;margin:0;-webkit-appearance:none;appearance:none;background:none;cursor:ew-resize}
+#scrub::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:60px;background:none;border:0}
+#scrub::-webkit-slider-runnable-track{background:none;height:100%}
+#scrub::-moz-range-thumb{width:12px;height:60px;background:none;border:0;border-radius:0}
+#scrub::-moz-range-track,#scrub::-moz-range-progress{background:none}
+#scrub:focus-visible{outline:2px solid var(--madder);outline-offset:-3px}
+.bar{max-width:1480px;margin:0 auto;padding:12px 0;display:flex;align-items:center;gap:8px 14px;width:calc(100% - 2*clamp(12px,2vw,36px))}
+.bar .leafnav{margin:0 0 0 8px;gap:6px;max-width:none} .leafnav output{min-width:0;text-align:center;font-variant-numeric:tabular-nums}
+.bar .leafnav button{border-color:transparent}
+.bar .find{width:min(100%,300px)} .bar .find input[type=search]{padding:6px 11px}
+.bar .langs{margin:0} .bar .langs span{padding:3px 7px}
+.bar .pick,.bar .leafnav{white-space:nowrap} .bar .pickwrap,.bar .leafnav,.bar .langs,#lens{flex:none} .bar .find{flex:0 1 300px;min-width:150px} #sub{flex:0 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:860px){.bar{flex-wrap:wrap} #sub{display:none} .bar .langs{margin-left:auto} .bar .find{order:5;flex:1 0 100%} .bar .leafnav{margin:0}}
+@media (max-width:460px){.bar{gap:8px 4px} .bar .leafnav{gap:0} .bar .leafnav button{padding:4px 7px} .bar .langs span{padding:3px 5px}}
+
+.reader{position:absolute;z-index:8;display:none;grid-template-columns:minmax(0,.75fr) minmax(0,1.35fr) minmax(0,1.35fr) minmax(0,1fr);gap:0;padding:0;grid-template-rows:1fr;
+  background:#f7f4ea;color:var(--ink);font:400 17px/1.42 var(--serif);border-top:3px solid var(--madder);box-shadow:0 0 0 1px rgba(60,40,25,.25),0 16px 30px -12px rgba(20,12,6,.6);pointer-events:none}
+.reader.on{display:grid} .reader.over{border-top:0;border-bottom:3px solid var(--madder)} .reader.held{pointer-events:auto}
+.reader.onrow{border:0;font-size:clamp(14px,1.15vw,17px);line-height:1.36;box-shadow:0 0 0 2.5px var(--madder),0 14px 26px -12px rgba(20,12,6,.55)}
+.reader h3{font:500 12.5px/1.3 var(--sans);color:#6a5d4f;margin:0 0 5px} .reader b{font-weight:700}
+.reader small{display:block;font:400 12px/1.35 var(--sans);color:#6a5d4f;margin-top:6px}
+.reader>div{padding:10px 11px 11px;min-width:0;overflow-wrap:break-word} .reader>div+div{border-left:1px solid rgba(60,40,25,.38)}
+.reader.headstrip>div{display:flex;flex-direction:column;justify-content:center} .reader.headstrip p{margin:0} .reader.headstrip p+p{margin-top:5px}
+.headzone{cursor:pointer}
+.book.turning .reader,.book.riffling .reader{visibility:hidden}
+.reader .later{grid-column:1/-1;margin:0;padding:7px 11px;border-top:1px solid rgba(60,40,25,.38);font-size:.92em}
+.reader .acts{grid-column:1/-1;display:flex;gap:8px;margin:0;padding:9px 11px;border-top:1px solid rgba(60,40,25,.38)}
+.reader .acts button{font:400 13.5px/1.3 var(--sans);border:1px solid rgba(60,40,25,.35);background:none;border-radius:3px;padding:5px 11px;cursor:pointer}
+.reader .acts button:hover{border-color:var(--ink)}
+.band:hover::before{background:none} .band.lit::before{inset:0;background:none;box-shadow:0 0 0 2.5px var(--madder)}
+.band[aria-pressed="true"]::before{box-shadow:0 0 0 2.5px var(--madder)}
+.glass{position:fixed;left:0;top:0;z-index:65;width:330px;height:124px;border-radius:14px;pointer-events:none;opacity:0;transition:opacity .12s;background:#fff no-repeat;
+  box-shadow:0 0 0 2px #231d1a,0 0 0 5px #e9e4d3,0 0 0 6px rgba(0,0,0,.35),0 14px 26px -8px rgba(0,0,0,.6)}
+.glass.on{opacity:1}
+#lens{border:1px solid transparent;background:none;border-radius:3px;padding:5px 7px;line-height:0;cursor:pointer;color:var(--room-soft)}
+#lens svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round} #lens[aria-pressed="true"]{color:var(--room-ink);border-color:var(--rule)}
+@media (min-width:861px){body{padding-bottom:70px} body:has(.desk.open){padding-bottom:calc(32vh + 40px)}}
+@media (hover:none){#lens{display:none}}
+.foot{max-width:1480px;margin:calc(6.5vw + 34px) auto 0;padding-top:28px;border-top:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1.25fr);gap:36px 0;font-size:14px;line-height:1.5;color:var(--room-soft)}
+.foot>div+div{border-left:1px solid var(--rule);padding-left:32px} .foot>div:not(:last-child){padding-right:32px}
+.foot a{color:var(--room-ink)} .foot p{margin:0}
+.foot h2,#caveat{font:400 20px/1.45 var(--serif);color:var(--room-ink);margin:0} .foot h2{margin-bottom:10px} #caveat{max-width:56ch}
+.foot ul{list-style:none;margin:0;padding:0} .foot li{margin-bottom:9px} .foot li a{font-size:15px} .foot li span{display:block;font-size:13px}
+.foot summary{cursor:pointer;color:var(--room-ink);width:max-content;max-width:100%;font-size:15px;margin-top:16px}
+.foot details>div{padding-left:14px}
+.foot details p{font:400 17px/1.55 var(--serif);margin:12px 0 0;color:var(--room-ink);max-width:62ch}
+#credit p{font-size:13.5px;margin-bottom:10px} #credit b{font-weight:500;color:var(--room-ink)}
+@media (max-width:1100px){.foot{grid-template-columns:1fr 1fr} .f-about{grid-column:1/-1} .foot>.f-about+div{border-left:0;padding-left:0}}
+@media (max-width:600px){.foot{grid-template-columns:1fr;gap:28px} .foot>div+div{border-left:0;padding-left:0}}
+@media (max-width:860px){.reader{grid-template-columns:1fr!important;font-size:16px} .reader>div+div{border-left:0;border-top:1px solid rgba(60,40,25,.25)}}
 </style>
 </head>
 <body data-read="one" data-paper="film" data-room="day">
 
 <header class="mast">
-  <div>
-    <h1 id="title">Žemaičių metrikai</h1>
-    <div class="line"><div class="pickwrap"><button type="button" class="pick" id="pick" aria-haspopup="true" aria-expanded="false" aria-controls="menu" hidden><span id="pickT"></span><svg viewBox="0 0 9 6" aria-hidden="true"><path d="M1 1l3.5 3.5L8 1"/></svg></button>
-      <nav class="menu" id="menu" hidden></nav></div><p id="sub"></p></div>
-  </div>
-  <div class="find">
-    <fieldset class="langs"><legend>Language</legend>
-      <label><input type="radio" name="lang" value="lt"><span lang="lt">Lietuvių</span></label>
-      <label><input type="radio" name="lang" value="en"><span lang="en">English</span></label>
-      <label><input type="radio" name="lang" value="pl"><span lang="pl">Polski</span></label>
-      <label><input type="radio" name="lang" value="ru"><span lang="ru">Русский</span></label>
-    </fieldset>
-    <input id="q" type="search" placeholder="" aria-label="" autocomplete="off">
-    <div class="drop" id="drop">
-      <div class="scope"><select id="scope"></select>
-        <label><span id="yearsT"></span><input id="y0" type="number" inputmode="numeric"> – <input id="y1" type="number" inputmode="numeric"></label></div>
-      <ul class="hits" id="hits" hidden></ul>
+  <div class="sash" id="sash"><h1 id="title">Žemaičių metrikai</h1><canvas id="sashA" aria-hidden="true"></canvas><canvas id="sashB" aria-hidden="true" hidden></canvas>
+    <input type="range" id="scrub" min="1" max="202" step="1" aria-label="Scan"></div>
+  <div class="bar">
+    <div class="pickwrap"><button type="button" class="pick" id="pick" aria-haspopup="true" aria-expanded="false" aria-controls="menu" hidden><span id="pickT"></span><svg viewBox="0 0 9 6" aria-hidden="true"><path d="M1 1l3.5 3.5L8 1"/></svg></button>
+      <nav class="menu" id="menu" hidden></nav></div>
+    <p id="sub"></p>
+    <nav class="leafnav" aria-label="Pages"><button type="button" id="prev">←</button><output id="where"></output><button type="button" id="next">→</button></nav>
+    <button type="button" id="lens" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.7 12.7L17.5 17.5"/></svg></button>
+    <div class="find">
+      <input id="q" type="search" placeholder="" aria-label="" autocomplete="off">
+      <div class="drop" id="drop">
+        <div class="scope"><select id="scope"></select>
+          <label><span id="yearsT"></span><input id="y0" type="number" inputmode="numeric"> – <input id="y1" type="number" inputmode="numeric"></label></div>
+        <ul class="hits" id="hits" hidden></ul>
+      </div>
     </div>
+    <fieldset class="langs"><legend>Language</legend>
+      <label title="Lietuvių"><input type="radio" name="lang" value="lt" aria-label="Lietuvių"><span>LT</span></label>
+      <label title="English"><input type="radio" name="lang" value="en" aria-label="English"><span>EN</span></label>
+      <label title="Polski"><input type="radio" name="lang" value="pl" aria-label="Polski"><span>PL</span></label>
+      <label title="Русский"><input type="radio" name="lang" value="ru" aria-label="Русский"><span>RU</span></label>
+    </fieldset>
   </div>
 </header>
 
 <main>
-  <nav class="leafnav" aria-label="Pages">
-    <button type="button" id="prev">←</button>
-    <div class="years" id="years"></div>
-    <input type="range" id="scrub" min="1" max="202" step="1" aria-label="Scan">
-    <output id="where"></output>
-    <button type="button" id="next">→</button>
-  </nav>
   <button class="turn" id="turn" type="button">Show the right-hand page</button>
   <div class="book" id="book">
     <div class="cover" id="cover">
@@ -377,13 +412,11 @@ button,input{font:inherit;color:inherit}
     </div>
   </div>
 
-  <section class="notes" aria-labelledby="aboutH">
-    <div class="n-about"><h2 id="aboutH"></h2><p id="about1"></p><p id="about2"></p></div>
-    <div class="n-read"><h2 id="readH"></h2><p id="read1"></p><p id="read2"></p></div>
-    <div class="n-cols"><h2 id="colsH"></h2><ol class="cols" id="cols"></ol></div>
-    <div class="n-names"><h2 id="namesH"></h2><p id="names1"></p>
-      <h2 id="sourcesH"></h2><p class="src" id="register"></p><p class="src" id="dataLine"></p></div>
-    <div class="n-cloth"><h2 id="clothH"></h2><p id="cloth1"></p><div class="things" id="things"></div></div>
+  <section class="foot">
+    <div class="f-about"><p id="caveat"></p>
+      <details><summary id="moreT"></summary><div id="aboutP"></div><div id="trustP"></div></details></div>
+    <div><h2 id="openH"></h2><ul id="open"></ul></div>
+    <div><h2 id="sourcesH"></h2><div id="credit"></div></div>
   </section>
 </main>
 
@@ -421,6 +454,8 @@ button,input{font:inherit;color:inherit}
 <script src="../library.js"></script>
 <script src="book.js"></script>
 <script src="data.js"></script>
+<script src="../sash-glyphs.js"></script>
+<script src="../sash.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

@@ -317,25 +317,7 @@ function buildPages(late) {      // late: the scans may not be here yet (the fir
       (pages[e.cellSide && e.cellSide[c]] || p).append(l); rowLeaves[e.row].push(l);
     }
   }
-  for (const side of ['L', 'R']) {               // translated printed column headings at the top of the page
-    const hs = (S.heads && S.heads[side]) || [];
-    if (!hs.length) continue;
-    // the translated header shows only while the pointer is over the printed header (tap toggles on touch)
-    const zone = el('div', 'headzone');
-    const top = Math.min(...hs.map(h => h[3])), bot = Math.max(...hs.map(h => h[4]));
-    zone.style.top = top + '%'; zone.style.height = (bot - top) + '%';
-    const heads = [];
-    for (const [k, x0, x1, y0, y1] of hs) {
-      const l = el('div', 'leaf head' + (x1 - x0 < 7 ? ' narrow' : '')); l.dataset.head = k;
-      l.style.left = x0 + '%'; l.style.top = y0 + '%'; l.style.width = (x1 - x0) + '%'; l.style.height = (y1 - y0) + '%';
-      pages[side].append(l); heads.push(l);
-    }
-    const show = on => heads.forEach(l => l.classList.toggle('on', on));
-    zone.addEventListener('mouseenter', () => show(true));
-    zone.addEventListener('mouseleave', () => show(false));
-    zone.addEventListener('click', () => show(!heads[0].classList.contains('on')));
-    pages[side].append(zone);
-  }
+  headZones();
   slip = el('div', 'slip'); block.append(slip);
   fillLeaves();
 }
@@ -357,7 +339,7 @@ function fillLeaves() {          // after a spread is built or the language chan
 const fullName = e => lang === 'ru' || !e.child ? esc([e.childRu, e.surnameRu].filter(Boolean).join(' ') || t().noName)
   : esc(lang === 'pl' && e.childPl || e.child) + (e.surname ? ` <span class="${e.surnameQ ? 'u' : ''}">${esc(lang === 'lt' && e.surnameLt || lang === 'pl' && e.surnamePl || e.surname)}</span>` : '');
 const plain = h => h.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
-const current = () => hovered || pinned;
+const current = () => pinned || hovered;      // a held entry stays until it is let go
 
 function sideHtml(e) {           // printed columns 1-3: margin surname, No., sex, days, later notes
   const c = e.sideCols, L = t();
@@ -384,14 +366,14 @@ function render(now) {
   book.classList.toggle('has-pick', !!cur);
   if ((mode === 'every') !== litAll) { litAll = !litAll; lit = null; for (const r in rowLeaves) setOn(r, litAll); }
   if (!litAll) {
-    const want = mode === 'one' && e ? cur : null;
+    const want = null;
     if (want !== lit) { setOn(lit, false); setOn(want, true); lit = want; }
   }
   if (pinned !== pressed) {
     for (const r of [pressed, pinned]) for (const b of rowBands[r] || []) b.setAttribute('aria-pressed', String(r === pinned));
     pressed = pinned;
   }
-  drawSlip(mode === 'slip' ? e : null);
+  drawSlip(mode === 'slip' ? e : null); drawReader(mode === 'one' ? e : null);
   $('.ribbon').classList.toggle('tucked', marked.scan !== S.scan);
   syncDesk(now);
 }
@@ -423,8 +405,8 @@ function chrome() {            // everything around the pages that depends on wh
     when = a === b ? showDate(a) : showDate(a, true) + L.to + showDate(b);
   }
   $('#sub').textContent = L.sub(when);
-  $('#where').textContent = L.where(S.scan, SPREADS.length);
-  $('#scrub').value = i + 1;
+  $('#where').textContent = L.where(S.scan, SPREADS.length); $('#scrub').setAttribute('aria-valuetext', `${when}. ${L.where(S.scan, SPREADS.length)}`);
+  $('#scrub').value = i + 1; drawSash();
   $('#prev').disabled = $('#edgeL').disabled = i === 0; $('#next').disabled = $('#edgeR').disabled = i === SPREADS.length - 1;
   book.classList.toggle('at-first', i === 0); book.classList.toggle('at-last', i === SPREADS.length - 1);
   $('#prev').setAttribute('aria-label', L.prev); $('#next').setAttribute('aria-label', L.next);
@@ -699,7 +681,7 @@ block.addEventListener('click', ev => { const b = ev.target.closest('.band'); if
 document.addEventListener('keydown', ev => {
   if (menuOpen() && ev.key !== 'Escape') return;   // the menu of books has the keys while it is open
   const a = document.activeElement, typing = a && /INPUT|TEXTAREA|SELECT/.test(a.tagName);
-  if (ev.key === 'Escape') { pinned = hovered = null; closeHits(); showMenu(false); render(true); chrome(); }
+  if (ev.key === 'Escape') { pinned = hovered = null; stirred = false; lay = null; closeHits(); showMenu(false); render(true); chrome(); }
   // (the key is taken: a leaf in the air reaches past the window's edge, and the arrow would slide the whole page sideways)
   if (!typing && !ev.altKey && !ev.metaKey && !ev.ctrlKey && (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft')) { ev.preventDefault(); step(ev.key === 'ArrowRight' ? 1 : -1); }
   if ((ev.key === 'ArrowDown' || ev.key === 'ArrowUp') && a.classList.contains('band')) {
@@ -729,11 +711,6 @@ $('#scrub').addEventListener('change', ev => go(SPREADS[ev.target.value - 1].sca
 const span = b => b.years[0] === b.years[1] ? `${b.years[0]}` : `${b.years[0]}–${b.years[1]}`;
 const YEARS = [...new Set(SPREADS.map(m => m.y).filter(Boolean))].sort();
 const toYear = y => go(SPREADS.find(m => m.y === +y).scan);
-for (const y of YEARS) {
-  const b = el('button', '', y); b.type = 'button'; b.dataset.y = y;
-  b.onclick = () => toYear(y);
-  $('.years').append(b);
-}
 $('#ribbonBtn').onclick = () => go(marked.scan, marked.row).then(() => { if (S.scan === marked.scan && byRow[marked.row]) pick(marked.row, true); });
 /* Choosing a book: a plain menu on the subtitle line. Every parish's books by their years; the open
    book also lists its years; books not read yet are named but cannot be opened. */
@@ -827,14 +804,15 @@ function shutDesk() {
 const linger = () => { stay(); leaving = setTimeout(() => { if (!byRow[current()] && !desk.contains(document.activeElement)) shutDesk(); }, LINGER); };
 function syncDesk(now) {
   const e = byRow[current()];
-  if (pinned && deskClosed) deskClosed = false;
+  if (!pinned) deskWanted = false;
+  deskClosed = !(pinned && deskWanted);
   stay();
   if (e) hintOff(true);
   if (e && !deskClosed) { fillDesk(e); desk.classList.add('open'); return; }
   if (!desk.classList.contains('open')) return;
   if (now || deskClosed) shutDesk(); else if (!desk.matches(':hover')) linger();
 }
-$('#deskX').onclick = () => { deskClosed = true; pinned = hovered = null; render(true); chrome(); };
+$('#deskX').onclick = () => { deskWanted = false; render(true); };
 desk.addEventListener('pointerenter', stay);
 desk.addEventListener('pointerleave', ev => {      // back to the book: the entry is still open; anywhere else lets it go
   if (hovered && !block.contains(ev.relatedTarget)) { hovered = null; render(); }
@@ -870,21 +848,33 @@ function applyLook() {
   document.documentElement.style.setProperty('--sheer', form.elements.sheer.value / 100);
   document.documentElement.dataset.room = body.dataset.room;
 }
+
+const FT = {
+  en: { more: 'About this register', open: 'Open data', warn: 'These transcriptions and translations were produced automatically and have not been systematically verified. The original manuscript should be considered authoritative.', model: 'Handwriting model', lines: 'Training lines', pages: 'Page images', code: 'Code, readings and translations',
+    trust: 'The pages were transcribed by a handwriting recognition model and translated by language models. Ordinary words are generally reliable; personal names and place names are frequently misread and should be compared with the page image. Entries that share a name do not necessarily refer to the same person.' },
+  lt: { more: 'Apie šią knygą', open: 'Atvirieji duomenys', warn: 'Transkripcijos ir vertimai parengti automatiškai ir nebuvo sistemingai patikrinti. Patikimu šaltiniu laikytinas originalus rankraštis.', model: 'Rašto atpažinimo modelis', lines: 'Mokymo eilutės', pages: 'Puslapių vaizdai', code: 'Kodas, perskaityti tekstai ir vertimai' },
+  pl: { more: 'O tej księdze', open: 'Otwarte dane', warn: 'Transkrypcje i tłumaczenia sporządzono automatycznie i nie zostały one systematycznie zweryfikowane. Za źródło rozstrzygające należy uznać oryginalny rękopis.', model: 'Model rozpoznawania pisma', lines: 'Wiersze treningowe', pages: 'Obrazy stron', code: 'Kod, odczyty i tłumaczenia' },
+  ru: { more: 'Об этой книге', open: 'Открытые данные', warn: 'Расшифровки и переводы выполнены автоматически и не прошли систематической проверки. Достоверным источником следует считать оригинальную рукопись.', model: 'Модель распознавания почерка', lines: 'Обучающие строки', pages: 'Изображения страниц', code: 'Код, расшифровки и переводы' } };
+function drawFoot() {
+  const L = t(), F = FT[lang], HF = 'https://huggingface.co/', bare = s => s.replace(/^[^:]+:\s*/, '').replace(/^./, c => c.toUpperCase());
+  const link = (u, n, w) => `<li><a href="${u}">${n}</a> <span>${w}</span></li>`;
+  $('#open').innerHTML = link(HF + 'brezgis/samogitia-plunge-htr', F.model, 'Hugging Face') + link(HF + 'datasets/brezgis/samogitia-plunge-lines', F.lines, 'Hugging Face')
+    + link(HF + 'datasets/brezgis/samogita-records', F.pages, 'Hugging Face') + link('https://github.com/brezgis/samogitia-records', F.code, 'GitHub');
+  $('#openH').textContent = F.open; $('#sourcesH').textContent = L.sources; $('#moreT').textContent = F.more; $('#caveat').textContent = $('#warn').textContent = F.warn;
+  $('#aboutP').innerHTML = [L.about1, L.about2].map(x => `<p>${x}</p>`).join('');
+  $('#trustP').innerHTML = (F.trust ? [F.trust] : [L.read2, L.names1]).map(x => `<p>${x}</p>`).join('');
+  const made = (x, id) => { const k = x.indexOf(':'); return `<p><b>${x.slice(0, k)}</b><br>${bare(x).replace(/\.$/, '')}. <a href="https://www.limis.lt/valuables/e/805191/${id}">${L.museum}</a>, CC BY 4.0.</p>`; };
+  $('#credit').innerHTML = `<p><b>${{ en: 'Register', lt: 'Metrikų knyga', pl: 'Księga metrykalna', ru: 'Метрическая книга' }[lang]}</b><br>${L.register}</p>` + made(L.cloth[CLOTH], LIMIS[CLOTH]) + made(L.ribbon[RIBBON], LIMIS[RIBBON]);
+}
 function setLang(l) {
   lang = l; store.set('lang', l); document.documentElement.lang = l;
   document.querySelectorAll('input[name=lang]').forEach(r => r.checked = r.value === l);
   const L = t();
   document.title = `${L.title}: ${PARISH.names[l].name}, ${BK.years[0]}–${BK.years[1]}`; $('#title').textContent = L.title;
   drawScope();
-  $('#key').innerHTML = L.key; $('#warn').textContent = L.warn; $('#register').innerHTML = L.register;
-  for (const k of ['aboutH', 'about1', 'about2', 'readH', 'read1', 'read2', 'clothH', 'cloth1', 'namesH', 'names1']) $('#' + k).textContent = L[k];
-  $('#sourcesH').textContent = L.sources; $('#dataLine').innerHTML = L.dataLine;
-  $('#colsH').textContent = L.colsH;
-  $('#cols').innerHTML = L.cols.map(([ru, x]) => `<li><span lang="ru">${esc(ru)}</span> — ${esc(x)}</li>`).join('');
-  const cr = [[L.cloth[CLOTH], LIMIS[CLOTH]], [L.ribbon[RIBBON], LIMIS[RIBBON]]];
-  $('#things').innerHTML = cr.map(([txt, id]) => `<figure><img src="../textiles/src/${id}.jpg" alt="" loading="lazy"><figcaption>${txt.replace(/^[^:]+:\s*/, '').replace(/^./, c => c.toUpperCase())}. <a href="https://www.limis.lt/valuables/e/805191/${id}">${L.museum}</a>, CC BY 4.0.</figcaption></figure>`).join('');
+  $('#key').innerHTML = L.key; $('#warn').textContent = L.warn;
   $('#deskX').setAttribute('aria-label', L.shelfX); $('#deskX').title = L.shelfX;
-  drawMenu();
+  drawMenu(); if (typeof syncLens === 'function') syncLens(); syncTurn(); drawFoot();
   if (S) { fillLeaves(); syncTurn(); render(); chrome(); }
   if (hintOf && hint.classList.contains('on')) hint.textContent = hintOf();
   if ($('#q').value.trim() && !hits.hidden) runSearch();
@@ -1018,6 +1008,126 @@ for (const id of ['#y0', '#y1']) $(id).addEventListener('input', runSearch);
 $('#q').addEventListener('input', runSearch);
 $('#q').addEventListener('focus', () => { for (const d in failed) delete failed[d]; runSearch(); });      // an index that failed is asked for again
 document.addEventListener('click', ev => { if (!ev.target.closest('.find')) closeHits(); });
+
+/* One reading strip per entry, under (or over) its row, and a glass for the handwriting.
+   Uses app.js's globals: block, S, byRow, rowBands, pinned, hovered, lang, t, heading, render... */
+const RT = {
+  en: { more: 'Russian text and notes', less: 'Hide the notes', lens: 'Magnifier', from: 'From the entry itself: the margin of this book has not been read yet.', close: 'Close' },
+  lt: { more: 'Rusiškas tekstas ir pastabos', less: 'Slėpti pastabas', lens: 'Didinamasis stiklas', from: 'Iš paties įrašo: šios knygos paraštė dar neperskaityta.', close: 'Uždaryti' },
+  pl: { more: 'Tekst rosyjski i uwagi', less: 'Ukryj uwagi', lens: 'Lupa', from: 'Z samego wpisu: margines tej księgi nie został jeszcze odczytany.', close: 'Zamknij' },
+  ru: { more: 'Перевод и примечания', less: 'Скрыть примечания', lens: 'Лупа', from: 'Из самой записи: поля этой книги ещё не прочитаны.', close: 'Закрыть' } };
+let lensOn = false, reader = null, readerKey = '', deskWanted = false;
+function drawReader(e) {
+  if (!reader || !reader.isConnected) { reader = el('div', 'reader'); $('#cover').append(reader);   /* in the cover, not the pages: the ribbon lies over the pages */ readerKey = ''; }
+  reader.classList.toggle('on', !!e); reader.classList.toggle('held', !!e && pinned === e.row);
+  for (const r in rowBands) for (const b of rowBands[r]) b.classList.toggle('lit', !!e && r === e.row);
+  if (!e) { readerKey = ''; return; }
+  const key = [e.row, lang, pinned === e.row, deskWanted].join('|'); if (key === readerKey) return;
+  readerKey = key;
+  const L = t(), R = RT[lang], s = shown(e), h = e.html[s], own = h.side || e.html.ru.side;
+  const sur = lang === 'ru' ? e.surnameRu : lang === 'lt' && e.surnameLt || lang === 'pl' && e.surnamePl || e.surname || e.surnameRu;
+  const made = [sur && `<b>${esc(sur)}</b>`, e.n && `${L.sideNo} ${esc(String(e.n))}`, e.born && `${L.sideBorn} ${showDate(e.born)}`, e.date && `${L.sideBapt} ${showDate(e.date)}`].filter(Boolean).join('<br>');
+  const col = (k, x) => `<div class="c-${k}"><h3>${esc(L.heads[k])}</h3><div>${x || '–'}</div></div>`;
+  reader.lang = s;
+  reader.innerHTML = col('margin', own || made + (made ? `<small>${R.from}</small>` : '')) + ['baptism', 'parents', 'godparents'].map(c => col(c, h[c] || e.html.ru[c])).join('')
+    + (pinned === e.row ? `<p class="acts"><button type="button" data-do="more" aria-expanded="${deskWanted}">${deskWanted ? R.less : R.more}</button><button type="button" data-do="close">${R.close}</button></p>` : '');
+  const notes = [...reader.querySelectorAll('.c-margin .ed')];      // later notes in the margin: a line of their own, the full width
+  if (notes.length) {
+    const p = el('p', 'later'); notes.forEach(n => { const br = n.previousSibling; if (br && br.nodeName === 'BR') br.remove(); p.append(n, ' '); });
+    reader.insertBefore(p, reader.querySelector('.acts'));
+  }
+  drafts(reader);
+  place(e);
+}
+/* the strip's columns on the clerk's own ruled columns, where the page gives them and they are wide enough to read */
+function ruled(strip, e, left, width) {
+  const at = ['baptism', 'parents', 'godparents'].map(c => { const k = e && e.cells[c], p = k && pages[(e.cellSide && e.cellSide[c]) || e.side]; if (!p) return NaN; const r = p.getBoundingClientRect(); return r.left + r.width * k[0] / 100 - left; });
+  const edges = [0, ...at, width], w = edges.slice(1).map((v, i) => v - edges[i]);
+  strip.style.gridTemplateColumns = w.every(v => v >= 92) ? w.map(v => v.toFixed(1) + 'px').join(' ').replace(/[^ ]+$/, 'minmax(0,1fr)') : '';
+}
+function place(e) {
+  const B = block.getBoundingClientRect(), b = rowBands[e.row][0].getBoundingClientRect(), two = twoPages();
+  const onRow = !lensOn && two;                    // glass away: the text lies on the row itself; glass out: beside it
+  reader.classList.toggle('onrow', onRow);
+  const wide = onRow && !e.band2 ? Math.min(B.width, Math.max(pages[e.side].getBoundingClientRect().width, 600)) : e.band2 || !two ? B.width : Math.min(B.width, Math.max(B.width / 2, 940));
+  reader.style.width = wide + 'px';
+  reader.style.left = block.offsetLeft + (e.side === 'R' && two ? B.width - wide : 0) + 'px';
+  if (onRow) ruled(reader, e, e.side === 'R' && !e.band2 ? B.right - wide : B.left, wide); else reader.style.gridTemplateColumns = '';
+  reader.style.minHeight = onRow ? b.height + 'px' : '';
+  const h = reader.offsetHeight, floor = innerHeight - (deskWanted && pinned ? desk.offsetHeight : 0) - 8;
+  const over = b.bottom + 6 + h > floor && b.top - 6 - h > 0;
+  reader.classList.toggle('over', over && !onRow);
+  if (onRow) { reader.style.top = Math.max(0, Math.min(b.top, Math.max(floor - h, b.bottom - h)) - B.top + block.offsetTop) + 'px'; return; }
+  reader.style.top = block.offsetTop + (over ? b.top - B.top - h - 6 : b.bottom - B.top + 6) + 'px';
+}
+addEventListener('resize', () => { const e = S && byRow[current()]; if (e && reader && reader.classList.contains('on')) place(e); });
+$('#cover').addEventListener('click', ev => {
+  const b = ev.target.closest('.reader button'); if (!b) return;
+  ev.stopPropagation();
+  if (b.dataset.do === 'more') { deskWanted = !deskWanted; render(!deskWanted); const m = reader.querySelector('[data-do=more]'); if (m) m.focus({ preventScroll: true }); place(byRow[pinned]); }
+  else { deskWanted = false; pinned = hovered = null; stirred = false; lay = [ev.screenX, ev.screenY]; render(true); chrome(); }   // the pointer now rests on a row: that opens nothing until it moves
+});
+
+/* the glass: the page's own scan, enlarged, under the pointer */
+const lensBtn = $('#lens'), glass = el('div', 'glass'), ZOOM = 2.1; lensOn = store.get('glass') === '1';
+document.body.append(glass);
+const syncLens = () => { lensBtn.setAttribute('aria-pressed', String(lensOn)); lensBtn.title = RT[lang].lens; lensBtn.setAttribute('aria-label', RT[lang].lens); if (!lensOn) glass.classList.remove('on'); };
+lensBtn.onclick = () => { lensOn = !lensOn; store.set('glass', lensOn ? '1' : '0'); syncLens(); const e = S && byRow[current()]; if (e) place(e); };
+document.addEventListener('pointermove', ev => {
+  const b = ev.target.closest && ev.target.closest('.band, .headzone'), pg = b && b.closest('.page'), im = pg && pg.querySelector('img');
+  const on = lensOn && ev.pointerType === 'mouse' && im && !turning && !endRiffle;
+  glass.classList.toggle('on', !!on); if (!on) return;
+  const r = im.getBoundingClientRect(), w = glass.offsetWidth, h = glass.offsetHeight, x = ev.clientX - r.left, y = ev.clientY - r.top;
+  glass.style.transform = `translate(${ev.clientX - w / 2}px,${ev.clientY - h / 2}px)`;
+  const src = `url("${im.currentSrc || im.src}")`; if (glass.dataset.src !== src) { glass.style.backgroundImage = src; glass.dataset.src = src; }
+  glass.style.backgroundSize = `${r.width * ZOOM}px ${r.height * ZOOM}px`;
+  glass.style.backgroundPosition = `${w / 2 - x * ZOOM}px ${h / 2 - y * ZOOM}px`;
+});
+let settled = null;                       // the strip was placed for the window as it was: once a scroll has settled, it goes back to its row
+addEventListener('scroll', () => {
+  glass.classList.remove('on'); clearTimeout(settled);
+  settled = setTimeout(() => { const e = S && byRow[current()]; if (e && reader && reader.classList.contains('on')) place(e); }, 120);
+}, { passive: true });
+
+/* a click anywhere off the book and its panels lets a held entry go */
+document.addEventListener('click', ev => {
+  if (!pinned || turning || !ev.target.isConnected || ev.target.closest('.cover, .desk, .mast')) return;
+  deskWanted = false; pinned = hovered = null; render(true); chrome();
+});
+
+/* The printed column headings, in the same strip as the entries. The place is the head of the page
+   above its first entry: measured where the layout found the printed head, else the usual height. */
+let headStrip = null;
+const headOff = () => { if (headStrip) headStrip.classList.remove('on'); };
+function headZones() {
+  headOff();
+  const E = S.entries, spread = E.some(e => e.band2);
+  for (const side of ['L', 'R']) {
+    const tops = E.flatMap(e => [e.side === side ? e.band[0] : null, e.band2 && e.band2.side === side ? e.band2.band[0] : null]).filter(v => v != null);
+    if (!tops.length) continue;
+    const hs = (S.heads && S.heads[side]) || [], first = Math.min(...tops);
+    const y0 = hs.length ? Math.min(...hs.map(h => h[3])) : Math.max(.4, first - 9), y1 = hs.length ? Math.min(first, Math.max(...hs.map(h => h[4]))) : first - .2;
+    if (y1 - y0 < 3) continue;                       // the entries start at the top of the page: no printed head
+    const zone = el('div', 'headzone'); zone.style.top = y0 + '%'; zone.style.height = y1 - y0 + '%';
+    const show = () => {
+      if (turning && !zone.isConnected) return;
+      if (hovered) { hovered = null; render(true); }
+      if (!headStrip) { headStrip = el('div', 'reader headstrip'); $('#cover').append(headStrip); }
+      const H = t().heads, P = (...k) => `<div>${k.map(x => `<p>${esc(H[x])}</p>`).join('')}</div>`;
+      headStrip.lang = lang; headStrip.innerHTML = P('margin', 'no', 'dates') + P('baptism') + P('parents') + P('godparents', 'sign');
+      const B = block.getBoundingClientRect(), z = zone.getBoundingClientRect(), two = twoPages(), beside = lensOn && two, w = two && !spread ? Math.min(B.width, Math.max(pages[side].getBoundingClientRect().width, 600)) : B.width;
+      headStrip.classList.add('on', 'onrow');
+      const first = E.filter(e => spread ? e.band2 : e.side === side && !e.half).sort((a, b) => a.band[0] - b.band[0])[0];
+      if (beside) headStrip.style.gridTemplateColumns = ''; else ruled(headStrip, first, side === 'R' && !spread ? B.right - w : B.left, w);
+      Object.assign(headStrip.style, { width: w + 'px', minHeight: beside ? '' : z.height + 'px', left: block.offsetLeft + (two && !spread && side === 'R' ? B.width - w : 0) + 'px',
+        top: block.offsetTop + (beside ? z.bottom + 6 : z.top) - B.top + 'px' });
+    };
+    zone.addEventListener('pointerenter', ev => { if (ev.pointerType === 'mouse') show(); });
+    zone.addEventListener('pointerleave', ev => { if (ev.pointerType === 'mouse') headOff(); });
+    zone.addEventListener('click', ev => { if (ev.detail && matchMedia('(hover:none)').matches) headStrip && headStrip.classList.contains('on') ? headOff() : show(); });
+    pages[side].append(zone);
+  }
+}
 
 lang = T[params.get('lang')] ? params.get('lang') : T[store.get('lang')] ? store.get('lang') : 'en';
 closeHits(); applyLook(); setLang(lang);
