@@ -1409,6 +1409,13 @@ Anna: "can you fix 4, and please do all 1-3 (perhaps check the township name)".
   29 February 1899 in 0264_R1; births dated after the baptism in 0115_R3 and 0175_R1.
 - 0100_L3: the parents were corrected twice by consistory decrees of 1911. The final text is translated; the notes give the earlier ones.
 - One spelling for English surnames in this book (Iu-, Ia-, -skii) and for five recurring villages. The other books still mix -ski and -skii.
-- **Known weakness**: mothers' maiden names and godparents have the same kind of misread letters, and the margin cannot catch them. About 50
-  were corrected where a page was open anyway; the rest have not been checked. The later Lithuanian notes in the margins are not read.
+- **Maiden names and godparents read again for the whole book**: for each of the 2,195 entries the names were first read from the page
+  without sight of the translation, then compared with it. The mother's maiden name was wrong in 458 entries and a godparent's name in
+  1,033; 393 more only had a needless [?]. 19 family names, 26 given names and 25 villages were corrected on the way. The notes of each
+  entry give the corrected words as written. Afterwards all 8,578 surnames read were compared with the final text by script; the
+  differences left are mostly spellings that vary on the page itself, and nine were errors and are fixed.
+- **Known weakness**: these names were read once, by a model. In several hands г and ч, or т and ш, have the same shape; there the form used
+  for the same family elsewhere in the book was followed. About 250 entries keep an uncertain name. The other books have had no such check, and
+  since this one had a wrong godparent in nearly half its entries, they should be expected to need it. The later Lithuanian notes in
+  the margins are not read.
 - Checks: 51 tests pass; 30 openings checked in the browser in four languages, no layout problems.

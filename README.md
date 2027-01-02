@@ -60,7 +60,9 @@ Rietavas books or Kantaučiai.
 
 **The scan is the record, and everything else is a reading of it.** The transcriptions are machine drafts and the
 translations are made from them. Most have not been checked by a person who reads these hands, and names in particular
-are often misread. If a name matters to you, look at the page image.
+are often misread. In Rietavas 1892–1899 every parent's and godparent's name was compared with the page a second time,
+also by a model, and nearly half the entries had a godparent's name to correct; the other books have not had that check.
+If a name matters to you, look at the page image.
 
 Spellings in these registers vary, and the same person can appear under several. The project keeps three kinds of
 statement apart.
