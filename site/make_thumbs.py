@@ -1,7 +1,7 @@
 """Small copies of every book's page images, for the opening riffle of the reading book.
 
 Usage: nice -n 15 python3 site/make_thumbs.py [BOOK_DIR ...] [--force]
-  e.g. nice -n 15 python3 site/make_thumbs.py                 # every site/book*/ folder
+  e.g. nice -n 15 python3 site/make_thumbs.py                 # every book's folder
        nice -n 15 python3 site/make_thumbs.py book-1902-1907  # one book
 For each site/<book>/img/pages/NNNN_L.jpg (and _R) it writes site/<book>/img/thumbs/NNNN_L.webp,
 WIDTH pixels wide. A thumbnail that is newer than its page is left alone unless --force is given.
@@ -21,7 +21,7 @@ WIDTH, QUALITY = 300, 10       # about 20 KB a page: seen for half a second, in 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     force = '--force' in sys.argv
-    books = [SITE / a for a in args] or sorted(d for d in SITE.glob('book*') if (d / 'img/pages').is_dir())
+    books = [SITE / a for a in args] or sorted(d for d in SITE.iterdir() if (d / 'img/pages').is_dir())
     for book in books:
         out = book / 'img/thumbs'
         out.mkdir(parents=True, exist_ok=True)
