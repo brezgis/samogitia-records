@@ -862,7 +862,7 @@ function drawFoot() {
   $('#open').innerHTML = link(HF + 'brezgis/samogitia-plunge-htr', F.model, 'Hugging Face') + link(HF + 'datasets/brezgis/samogitia-plunge-lines', F.lines, 'Hugging Face')
     + link(HF + 'datasets/brezgis/samogita-records', F.pages, 'Hugging Face') + link('https://github.com/brezgis/samogitia-records', F.code, 'GitHub');
   $('#openH').textContent = F.open; $('#sourcesH').textContent = L.sources; $('#moreT').textContent = F.more; $('#caveat').textContent = $('#warn').textContent = F.warn;
-  $('#contact').innerHTML = `${F.write} <a href="mailto:anna@brezgis.com">anna@brezgis.com</a>`;
+  $('#contact').textContent = F.write + ' anna [at] brezgis [dot] com';
   $('#aboutP').innerHTML = [L.about1, L.about2].map(x => `<p>${x}</p>`).join('');
   $('#trustP').innerHTML = (F.trust ? [F.trust] : [L.read2, L.names1]).map(x => `<p>${x}</p>`).join('');
   const made = (x, id) => { const k = x.indexOf(':'); return `<p><b>${x.slice(0, k)}</b><br>${bare(x).replace(/\.$/, '')}. <a href="https://www.limis.lt/valuables/e/805191/${id}">${L.museum}</a>, CC BY 4.0.</p>`; };
