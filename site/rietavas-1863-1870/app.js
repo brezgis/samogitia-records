@@ -1013,10 +1013,10 @@ document.addEventListener('click', ev => { if (!ev.target.closest('.find')) clos
 /* One reading strip per entry, under (or over) its row, and a glass for the handwriting.
    Uses app.js's globals: block, S, byRow, rowBands, pinned, hovered, lang, t, heading, render... */
 const RT = {
-  en: { more: 'Russian text and notes', less: 'Hide the notes', lens: 'Magnifier', from: 'From the entry itself: the margin of this book has not been read yet.', close: 'Close' },
-  lt: { more: 'Rusiškas tekstas ir pastabos', less: 'Slėpti pastabas', lens: 'Didinamasis stiklas', from: 'Iš paties įrašo: šios knygos paraštė dar neperskaityta.', close: 'Uždaryti' },
-  pl: { more: 'Tekst rosyjski i uwagi', less: 'Ukryj uwagi', lens: 'Lupa', from: 'Z samego wpisu: margines tej księgi nie został jeszcze odczytany.', close: 'Zamknij' },
-  ru: { more: 'Перевод и примечания', less: 'Скрыть примечания', lens: 'Лупа', from: 'Из самой записи: поля этой книги ещё не прочитаны.', close: 'Закрыть' } };
+  en: { more: 'Russian text and notes', less: 'Hide the notes', lens: 'Magnifier', from: 'Taken from the entry; its margin has not been read.', close: 'Close' },
+  lt: { more: 'Rusiškas tekstas ir pastabos', less: 'Slėpti pastabas', lens: 'Didinamasis stiklas', from: 'Paimta iš įrašo; jo paraštė neperskaityta.', close: 'Uždaryti' },
+  pl: { more: 'Tekst rosyjski i uwagi', less: 'Ukryj uwagi', lens: 'Lupa', from: 'Na podstawie wpisu; jego margines nie został odczytany.', close: 'Zamknij' },
+  ru: { more: 'Перевод и примечания', less: 'Скрыть примечания', lens: 'Лупа', from: 'Взято из записи; её поле не прочитано.', close: 'Закрыть' } };
 let lensOn = false, reader = null, readerKey = '', deskWanted = false;
 function drawReader(e) {
   if (!reader || !reader.isConnected) { reader = el('div', 'reader'); $('#cover').append(reader);   /* in the cover, not the pages: the ribbon lies over the pages */ readerKey = ''; }
