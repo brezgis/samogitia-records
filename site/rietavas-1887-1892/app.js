@@ -213,11 +213,12 @@ let marked = (() => { try { return JSON.parse(store.get(MARK)) || null; } catch 
 const params = new URLSearchParams(location.hash.slice(1));
 const cache = {};
 // Page images live in a Hugging Face dataset (brezgis/samogita-records: pages/<parish>-<archive file>/NNNN_L.webp),
-// not in this repository. A copy of the site that has the images beside it (north, a clone with
-// site/make_pages_webp.py run) uses those: any host that is not the published one, or ?pages=local.
+// not in this repository. A copy of the site that has the images beside it (made with
+// site/make_pages_webp.py) uses those on any other host, or with ?pages=local. On localhost the published images
+// are the default, so that a fresh clone works.
 const PAGES_HF = `https://huggingface.co/datasets/brezgis/samogita-records/resolve/main/pages/${BK.parish}-${BK.archive.replace(/\//g, '-')}/`;
 const PAGES_LOCAL = new URLSearchParams(location.search).get('pages') === 'local' ||
-  (new URLSearchParams(location.search).get('pages') !== 'hf' && !/(^|\.)brezgis\.com$|\.github\.io$/.test(location.hostname));
+  (new URLSearchParams(location.search).get('pages') !== 'hf' && !/(^|\.)brezgis\.com$|\.github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname));
 const pageSrc = img => { const f = img.split('/').pop().replace(/\.jpg$/, '.webp'); return PAGES_LOCAL ? `img/pages/${f}` : PAGES_HF + f; };
 const loadSpread = scan => cache[scan] || (cache[scan] = fetch(`spreads/${pad(scan)}.json`).then(r => r.json()).then(S => {
   for (const s of ['L', 'R']) if (S.pages && S.pages[s]) S.pages[s].img = pageSrc(S.pages[s].img);
@@ -958,7 +959,7 @@ function search(q, dirs) {
   return { w, rows };
 }
 const hits = $('#hits'), LIMIT = 40;
-const closeHits = () => { hits.innerHTML = ''; hits.hidden = true; };
+const closeHits = () => { if (!hits.hidden) { stirred = false; lay = null; }   /* a row under the closing list opens only when the pointer moves */ hits.innerHTML = ''; hits.hidden = true; };
 function describe(w) {
   const L = t(), parts = [];
   if (hasDate(w)) {
